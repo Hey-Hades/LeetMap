@@ -2,7 +2,7 @@
   "name": "Tripadvisor",
   "slug": "Tripadvisor",
   "dataKey": "tripadvisor",
-  "updatedAt": "2026-12-20T02:54:41.714Z",
+  "updatedAt": "2026-12-27T03:32:35.107Z",
   "problems": {
     "1. Thirty Days.csv": [],
     "2. Three Months.csv": [
@@ -48,21 +48,20 @@
       },
       {
         "id": 2,
-        "title": "Ransom Note",
-        "difficulty": "Easy",
+        "title": "Min Stack",
+        "difficulty": "Medium",
         "frequency": 74,
-        "url": "https://leetcode.com/problems/ransom-note",
+        "url": "https://leetcode.com/problems/min-stack",
         "topics": [
-          "Hash Table",
-          "String",
-          "Counting"
+          "Stack",
+          "Design"
         ]
       },
       {
         "id": 3,
         "title": "LRU Cache",
         "difficulty": "Medium",
-        "frequency": 66,
+        "frequency": 55,
         "url": "https://leetcode.com/problems/lru-cache",
         "topics": [
           "Hash Table",
@@ -73,34 +72,23 @@
       },
       {
         "id": 4,
-        "title": "Min Stack",
-        "difficulty": "Medium",
-        "frequency": 66,
-        "url": "https://leetcode.com/problems/min-stack",
+        "title": "Ransom Note",
+        "difficulty": "Easy",
+        "frequency": 47,
+        "url": "https://leetcode.com/problems/ransom-note",
         "topics": [
-          "Stack",
-          "Design"
+          "Hash Table",
+          "String",
+          "Counting"
         ]
       }
     ],
     "5. All.csv": [
       {
         "id": 1,
-        "title": "Valid Parentheses",
-        "difficulty": "Easy",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/valid-parentheses",
-        "topics": [
-          "String",
-          "Stack",
-          "Bracket Sequences"
-        ]
-      },
-      {
-        "id": 2,
         "title": "Find Common Characters",
         "difficulty": "Easy",
-        "frequency": 89,
+        "frequency": 100,
         "url": "https://leetcode.com/problems/find-common-characters",
         "topics": [
           "Array",
@@ -109,22 +97,33 @@
         ]
       },
       {
-        "id": 3,
-        "title": "Ransom Note",
+        "id": 2,
+        "title": "Valid Parentheses",
         "difficulty": "Easy",
-        "frequency": 70,
-        "url": "https://leetcode.com/problems/ransom-note",
+        "frequency": 96,
+        "url": "https://leetcode.com/problems/valid-parentheses",
         "topics": [
-          "Hash Table",
           "String",
-          "Counting"
+          "Stack",
+          "Bracket Sequences"
+        ]
+      },
+      {
+        "id": 3,
+        "title": "Min Stack",
+        "difficulty": "Medium",
+        "frequency": 55,
+        "url": "https://leetcode.com/problems/min-stack",
+        "topics": [
+          "Stack",
+          "Design"
         ]
       },
       {
         "id": 4,
         "title": "LRU Cache",
         "difficulty": "Medium",
-        "frequency": 62,
+        "frequency": 38,
         "url": "https://leetcode.com/problems/lru-cache",
         "topics": [
           "Hash Table",
@@ -135,13 +134,14 @@
       },
       {
         "id": 5,
-        "title": "Min Stack",
-        "difficulty": "Medium",
-        "frequency": 62,
-        "url": "https://leetcode.com/problems/min-stack",
+        "title": "Ransom Note",
+        "difficulty": "Easy",
+        "frequency": 31,
+        "url": "https://leetcode.com/problems/ransom-note",
         "topics": [
-          "Stack",
-          "Design"
+          "Hash Table",
+          "String",
+          "Counting"
         ]
       }
     ]

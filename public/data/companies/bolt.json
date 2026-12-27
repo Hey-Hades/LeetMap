@@ -2,7 +2,7 @@
   "name": "Bolt",
   "slug": "Bolt",
   "dataKey": "bolt",
-  "updatedAt": "2026-12-20T02:54:41.570Z",
+  "updatedAt": "2026-12-27T03:32:34.850Z",
   "problems": {
     "1. Thirty Days.csv": [],
     "2. Three Months.csv": [],
@@ -10,20 +10,35 @@
     "4. More Than Six Months.csv": [
       {
         "id": 1,
-        "title": "Best Time to Buy and Sell Stock",
-        "difficulty": "Easy",
+        "title": "Get Watched Videos by Your Friends",
+        "difficulty": "Medium",
         "frequency": 100,
-        "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock",
+        "url": "https://leetcode.com/problems/get-watched-videos-by-your-friends",
         "topics": [
           "Array",
-          "Dynamic Programming"
+          "Hash Table",
+          "Breadth-First Search",
+          "Graph Theory",
+          "Sorting"
         ]
       },
       {
         "id": 2,
+        "title": "Minimum String Length After Removing Substrings",
+        "difficulty": "Easy",
+        "frequency": 92,
+        "url": "https://leetcode.com/problems/minimum-string-length-after-removing-substrings",
+        "topics": [
+          "String",
+          "Stack",
+          "Simulation"
+        ]
+      },
+      {
+        "id": 3,
         "title": "Subarray Sum Equals K",
         "difficulty": "Medium",
-        "frequency": 90,
+        "frequency": 80,
         "url": "https://leetcode.com/problems/subarray-sum-equals-k",
         "topics": [
           "Array",
@@ -32,15 +47,14 @@
         ]
       },
       {
-        "id": 3,
-        "title": "Minimum String Length After Removing Substrings",
+        "id": 4,
+        "title": "Best Time to Buy and Sell Stock",
         "difficulty": "Easy",
-        "frequency": 90,
-        "url": "https://leetcode.com/problems/minimum-string-length-after-removing-substrings",
+        "frequency": 66,
+        "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock",
         "topics": [
-          "String",
-          "Stack",
-          "Simulation"
+          "Array",
+          "Dynamic Programming"
         ]
       }
     ],
@@ -59,32 +73,23 @@
       },
       {
         "id": 2,
-        "title": "Best Time to Buy and Sell Stock",
-        "difficulty": "Easy",
-        "frequency": 80,
-        "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock",
+        "title": "Get Watched Videos by Your Friends",
+        "difficulty": "Medium",
+        "frequency": 64,
+        "url": "https://leetcode.com/problems/get-watched-videos-by-your-friends",
         "topics": [
           "Array",
-          "Dynamic Programming"
+          "Hash Table",
+          "Breadth-First Search",
+          "Graph Theory",
+          "Sorting"
         ]
       },
       {
         "id": 3,
-        "title": "Subarray Sum Equals K",
-        "difficulty": "Medium",
-        "frequency": 71,
-        "url": "https://leetcode.com/problems/subarray-sum-equals-k",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "Prefix Sum"
-        ]
-      },
-      {
-        "id": 4,
         "title": "Minimum String Length After Removing Substrings",
         "difficulty": "Easy",
-        "frequency": 71,
+        "frequency": 58,
         "url": "https://leetcode.com/problems/minimum-string-length-after-removing-substrings",
         "topics": [
           "String",
@@ -93,17 +98,26 @@
         ]
       },
       {
-        "id": 5,
-        "title": "Get Watched Videos by Your Friends",
+        "id": 4,
+        "title": "Subarray Sum Equals K",
         "difficulty": "Medium",
-        "frequency": 71,
-        "url": "https://leetcode.com/problems/get-watched-videos-by-your-friends",
+        "frequency": 49,
+        "url": "https://leetcode.com/problems/subarray-sum-equals-k",
         "topics": [
           "Array",
           "Hash Table",
-          "Breadth-First Search",
-          "Graph Theory",
-          "Sorting"
+          "Prefix Sum"
+        ]
+      },
+      {
+        "id": 5,
+        "title": "Best Time to Buy and Sell Stock",
+        "difficulty": "Easy",
+        "frequency": 39,
+        "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock",
+        "topics": [
+          "Array",
+          "Dynamic Programming"
         ]
       }
     ]

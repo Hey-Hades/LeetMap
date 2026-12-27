@@ -2,55 +2,30 @@
   "name": "Grammarly",
   "slug": "Grammarly",
   "dataKey": "grammarly",
-  "updatedAt": "2026-12-20T02:54:41.632Z",
+  "updatedAt": "2026-12-27T03:32:34.944Z",
   "problems": {
-    "1. Thirty Days.csv": [],
+    "1. Thirty Days.csv": [
+      {
+        "id": 1,
+        "title": "Two Best Non-Overlapping Events",
+        "difficulty": "Medium",
+        "frequency": 100,
+        "url": "https://leetcode.com/problems/two-best-non-overlapping-events",
+        "topics": [
+          "Array",
+          "Binary Search",
+          "Dynamic Programming",
+          "Sorting",
+          "Heap (Priority Queue)"
+        ]
+      }
+    ],
     "2. Three Months.csv": [
       {
         "id": 1,
-        "title": "Recover a Tree From Preorder Traversal",
-        "difficulty": "Hard",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/recover-a-tree-from-preorder-traversal",
-        "topics": [
-          "String",
-          "Tree",
-          "Depth-First Search",
-          "Binary Tree"
-        ]
-      },
-      {
-        "id": 2,
-        "title": "Word Break",
-        "difficulty": "Medium",
-        "frequency": 90,
-        "url": "https://leetcode.com/problems/word-break",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "String",
-          "Dynamic Programming",
-          "Trie",
-          "Memoization",
-          "Brute-Force Search"
-        ]
-      },
-      {
-        "id": 3,
-        "title": "Search Insert Position",
-        "difficulty": "Easy",
-        "frequency": 90,
-        "url": "https://leetcode.com/problems/search-insert-position",
-        "topics": [
-          "Array",
-          "Binary Search"
-        ]
-      },
-      {
-        "id": 4,
         "title": "Two Best Non-Overlapping Events",
         "difficulty": "Medium",
-        "frequency": 90,
+        "frequency": 100,
         "url": "https://leetcode.com/problems/two-best-non-overlapping-events",
         "topics": [
           "Array",
@@ -61,7 +36,7 @@
         ]
       },
       {
-        "id": 5,
+        "id": 2,
         "title": "Non-overlapping Intervals",
         "difficulty": "Medium",
         "frequency": 90,
@@ -77,19 +52,6 @@
     "3. Six Months.csv": [
       {
         "id": 1,
-        "title": "Non-overlapping Intervals",
-        "difficulty": "Medium",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/non-overlapping-intervals",
-        "topics": [
-          "Array",
-          "Dynamic Programming",
-          "Greedy",
-          "Sorting"
-        ]
-      },
-      {
-        "id": 2,
         "title": "Two Best Non-Overlapping Events",
         "difficulty": "Medium",
         "frequency": 100,
@@ -103,10 +65,23 @@
         ]
       },
       {
+        "id": 2,
+        "title": "Non-overlapping Intervals",
+        "difficulty": "Medium",
+        "frequency": 91,
+        "url": "https://leetcode.com/problems/non-overlapping-intervals",
+        "topics": [
+          "Array",
+          "Dynamic Programming",
+          "Greedy",
+          "Sorting"
+        ]
+      },
+      {
         "id": 3,
         "title": "Recover a Tree From Preorder Traversal",
         "difficulty": "Hard",
-        "frequency": 97,
+        "frequency": 86,
         "url": "https://leetcode.com/problems/recover-a-tree-from-preorder-traversal",
         "topics": [
           "String",
@@ -119,7 +94,7 @@
         "id": 4,
         "title": "Search Insert Position",
         "difficulty": "Easy",
-        "frequency": 87,
+        "frequency": 82,
         "url": "https://leetcode.com/problems/search-insert-position",
         "topics": [
           "Array",
@@ -128,22 +103,9 @@
       },
       {
         "id": 5,
-        "title": "Minimum Substring Partition of Equal Character Frequency",
-        "difficulty": "Medium",
-        "frequency": 87,
-        "url": "https://leetcode.com/problems/minimum-substring-partition-of-equal-character-frequency",
-        "topics": [
-          "Hash Table",
-          "String",
-          "Dynamic Programming",
-          "Counting"
-        ]
-      },
-      {
-        "id": 6,
         "title": "Word Search",
         "difficulty": "Medium",
-        "frequency": 67,
+        "frequency": 76,
         "url": "https://leetcode.com/problems/word-search",
         "topics": [
           "Array",
@@ -154,10 +116,10 @@
         ]
       },
       {
-        "id": 7,
+        "id": 6,
         "title": "Word Break",
         "difficulty": "Medium",
-        "frequency": 67,
+        "frequency": 68,
         "url": "https://leetcode.com/problems/word-break",
         "topics": [
           "Array",
@@ -167,6 +129,30 @@
           "Trie",
           "Memoization",
           "Brute-Force Search"
+        ]
+      },
+      {
+        "id": 7,
+        "title": "Minimum Substring Partition of Equal Character Frequency",
+        "difficulty": "Medium",
+        "frequency": 67,
+        "url": "https://leetcode.com/problems/minimum-substring-partition-of-equal-character-frequency",
+        "topics": [
+          "Hash Table",
+          "String",
+          "Dynamic Programming",
+          "Counting"
+        ]
+      },
+      {
+        "id": 8,
+        "title": "Copy List with Random Pointer",
+        "difficulty": "Medium",
+        "frequency": 56,
+        "url": "https://leetcode.com/problems/copy-list-with-random-pointer",
+        "topics": [
+          "Hash Table",
+          "Linked List"
         ]
       }
     ],
@@ -187,7 +173,7 @@
         "id": 2,
         "title": "Remove All Adjacent Duplicates In String",
         "difficulty": "Easy",
-        "frequency": 97,
+        "frequency": 91,
         "url": "https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string",
         "topics": [
           "String",
@@ -196,20 +182,34 @@
       },
       {
         "id": 3,
-        "title": "Remove All Adjacent Duplicates in String II",
+        "title": "Vowel Spellchecker",
         "difficulty": "Medium",
-        "frequency": 96,
-        "url": "https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string-ii",
+        "frequency": 91,
+        "url": "https://leetcode.com/problems/vowel-spellchecker",
         "topics": [
-          "String",
-          "Stack"
+          "Array",
+          "Hash Table",
+          "String"
         ]
       },
       {
         "id": 4,
+        "title": "Non-overlapping Intervals",
+        "difficulty": "Medium",
+        "frequency": 90,
+        "url": "https://leetcode.com/problems/non-overlapping-intervals",
+        "topics": [
+          "Array",
+          "Dynamic Programming",
+          "Greedy",
+          "Sorting"
+        ]
+      },
+      {
+        "id": 5,
         "title": "Insert Delete GetRandom O(1)",
         "difficulty": "Medium",
-        "frequency": 96,
+        "frequency": 84,
         "url": "https://leetcode.com/problems/insert-delete-getrandom-o1",
         "topics": [
           "Array",
@@ -220,22 +220,10 @@
         ]
       },
       {
-        "id": 5,
-        "title": "Vowel Spellchecker",
-        "difficulty": "Medium",
-        "frequency": 92,
-        "url": "https://leetcode.com/problems/vowel-spellchecker",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "String"
-        ]
-      },
-      {
         "id": 6,
         "title": "Search in Rotated Sorted Array",
         "difficulty": "Medium",
-        "frequency": 90,
+        "frequency": 83,
         "url": "https://leetcode.com/problems/search-in-rotated-sorted-array",
         "topics": [
           "Array",
@@ -244,73 +232,9 @@
       },
       {
         "id": 7,
-        "title": "Repeated DNA Sequences",
-        "difficulty": "Medium",
-        "frequency": 88,
-        "url": "https://leetcode.com/problems/repeated-dna-sequences",
-        "topics": [
-          "Hash Table",
-          "String",
-          "Bit Manipulation",
-          "Sliding Window",
-          "Rolling Hash",
-          "Hash Function",
-          "Z Algorithm",
-          "Boyer–Moore String-Search Algorithm"
-        ]
-      },
-      {
-        "id": 8,
-        "title": "Climbing Stairs",
-        "difficulty": "Easy",
-        "frequency": 88,
-        "url": "https://leetcode.com/problems/climbing-stairs",
-        "topics": [
-          "Math",
-          "Dynamic Programming",
-          "Memoization"
-        ]
-      },
-      {
-        "id": 9,
-        "title": "Generate Parentheses",
-        "difficulty": "Medium",
-        "frequency": 83,
-        "url": "https://leetcode.com/problems/generate-parentheses",
-        "topics": [
-          "String",
-          "Dynamic Programming",
-          "Backtracking",
-          "Bracket Sequences"
-        ]
-      },
-      {
-        "id": 10,
-        "title": "Sqrt(x)",
-        "difficulty": "Easy",
-        "frequency": 83,
-        "url": "https://leetcode.com/problems/sqrtx",
-        "topics": [
-          "Math",
-          "Binary Search",
-          "Newton's Method"
-        ]
-      },
-      {
-        "id": 11,
-        "title": "Perfect Number",
-        "difficulty": "Easy",
-        "frequency": 80,
-        "url": "https://leetcode.com/problems/perfect-number",
-        "topics": [
-          "Math"
-        ]
-      },
-      {
-        "id": 12,
         "title": "Logger Rate Limiter",
         "difficulty": "Easy",
-        "frequency": 77,
+        "frequency": 80,
         "url": "https://leetcode.com/problems/logger-rate-limiter",
         "topics": [
           "Hash Table",
@@ -319,207 +243,10 @@
         ]
       },
       {
-        "id": 13,
-        "title": "Sum of Left Leaves",
-        "difficulty": "Easy",
-        "frequency": 77,
-        "url": "https://leetcode.com/problems/sum-of-left-leaves",
-        "topics": [
-          "Tree",
-          "Depth-First Search",
-          "Breadth-First Search",
-          "Binary Tree"
-        ]
-      },
-      {
-        "id": 14,
-        "title": "Evaluate Reverse Polish Notation",
-        "difficulty": "Medium",
-        "frequency": 68,
-        "url": "https://leetcode.com/problems/evaluate-reverse-polish-notation",
-        "topics": [
-          "Array",
-          "Math",
-          "Stack"
-        ]
-      },
-      {
-        "id": 15,
-        "title": "Search Insert Position",
-        "difficulty": "Easy",
-        "frequency": 68,
-        "url": "https://leetcode.com/problems/search-insert-position",
-        "topics": [
-          "Array",
-          "Binary Search"
-        ]
-      },
-      {
-        "id": 16,
-        "title": "Implement Trie (Prefix Tree)",
-        "difficulty": "Medium",
-        "frequency": 61,
-        "url": "https://leetcode.com/problems/implement-trie-prefix-tree",
-        "topics": [
-          "Hash Table",
-          "String",
-          "Design",
-          "Trie"
-        ]
-      },
-      {
-        "id": 17,
-        "title": "Check If a String Contains All Binary Codes of Size K",
-        "difficulty": "Medium",
-        "frequency": 61,
-        "url": "https://leetcode.com/problems/check-if-a-string-contains-all-binary-codes-of-size-k",
-        "topics": [
-          "Hash Table",
-          "String",
-          "Bit Manipulation",
-          "Rolling Hash",
-          "Hash Function",
-          "Directed Acyclic Graph"
-        ]
-      },
-      {
-        "id": 18,
-        "title": "Number of Islands",
-        "difficulty": "Medium",
-        "frequency": 52,
-        "url": "https://leetcode.com/problems/number-of-islands",
-        "topics": [
-          "Array",
-          "Depth-First Search",
-          "Breadth-First Search",
-          "Union-Find",
-          "Matrix"
-        ]
-      },
-      {
-        "id": 19,
-        "title": "Word Search",
-        "difficulty": "Medium",
-        "frequency": 52,
-        "url": "https://leetcode.com/problems/word-search",
-        "topics": [
-          "Array",
-          "String",
-          "Backtracking",
-          "Depth-First Search",
-          "Matrix"
-        ]
-      },
-      {
-        "id": 20,
-        "title": "Decode the Slanted Ciphertext",
-        "difficulty": "Medium",
-        "frequency": 52,
-        "url": "https://leetcode.com/problems/decode-the-slanted-ciphertext",
-        "topics": [
-          "String",
-          "Simulation"
-        ]
-      },
-      {
-        "id": 21,
-        "title": "Trapping Rain Water",
-        "difficulty": "Hard",
-        "frequency": 52,
-        "url": "https://leetcode.com/problems/trapping-rain-water",
-        "topics": [
-          "Array",
-          "Two Pointers",
-          "Dynamic Programming",
-          "Stack",
-          "Monotonic Stack"
-        ]
-      },
-      {
-        "id": 22,
-        "title": "Unique Paths",
-        "difficulty": "Medium",
-        "frequency": 52,
-        "url": "https://leetcode.com/problems/unique-paths",
-        "topics": [
-          "Math",
-          "Dynamic Programming",
-          "Combinatorics"
-        ]
-      },
-      {
-        "id": 23,
-        "title": "Word Break",
-        "difficulty": "Medium",
-        "frequency": 52,
-        "url": "https://leetcode.com/problems/word-break",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "String",
-          "Dynamic Programming",
-          "Trie",
-          "Memoization",
-          "Brute-Force Search"
-        ]
-      },
-      {
-        "id": 24,
-        "title": "Non-overlapping Intervals",
-        "difficulty": "Medium",
-        "frequency": 52,
-        "url": "https://leetcode.com/problems/non-overlapping-intervals",
-        "topics": [
-          "Array",
-          "Dynamic Programming",
-          "Greedy",
-          "Sorting"
-        ]
-      },
-      {
-        "id": 25,
-        "title": "Two Best Non-Overlapping Events",
-        "difficulty": "Medium",
-        "frequency": 52,
-        "url": "https://leetcode.com/problems/two-best-non-overlapping-events",
-        "topics": [
-          "Array",
-          "Binary Search",
-          "Dynamic Programming",
-          "Sorting",
-          "Heap (Priority Queue)"
-        ]
-      }
-    ],
-    "5. All.csv": [
-      {
-        "id": 1,
-        "title": "Merge Intervals",
-        "difficulty": "Medium",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/merge-intervals",
-        "topics": [
-          "Array",
-          "Sorting",
-          "Quicksort"
-        ]
-      },
-      {
-        "id": 2,
-        "title": "Remove All Adjacent Duplicates In String",
-        "difficulty": "Easy",
-        "frequency": 97,
-        "url": "https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string",
-        "topics": [
-          "String",
-          "Stack"
-        ]
-      },
-      {
-        "id": 3,
+        "id": 8,
         "title": "Remove All Adjacent Duplicates in String II",
         "difficulty": "Medium",
-        "frequency": 96,
+        "frequency": 79,
         "url": "https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string-ii",
         "topics": [
           "String",
@@ -527,74 +254,10 @@
         ]
       },
       {
-        "id": 4,
-        "title": "Insert Delete GetRandom O(1)",
-        "difficulty": "Medium",
-        "frequency": 96,
-        "url": "https://leetcode.com/problems/insert-delete-getrandom-o1",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "Math",
-          "Design",
-          "Randomized"
-        ]
-      },
-      {
-        "id": 5,
-        "title": "Vowel Spellchecker",
-        "difficulty": "Medium",
-        "frequency": 92,
-        "url": "https://leetcode.com/problems/vowel-spellchecker",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "String"
-        ]
-      },
-      {
-        "id": 6,
-        "title": "Search in Rotated Sorted Array",
-        "difficulty": "Medium",
-        "frequency": 90,
-        "url": "https://leetcode.com/problems/search-in-rotated-sorted-array",
-        "topics": [
-          "Array",
-          "Binary Search"
-        ]
-      },
-      {
-        "id": 7,
-        "title": "Non-overlapping Intervals",
-        "difficulty": "Medium",
-        "frequency": 90,
-        "url": "https://leetcode.com/problems/non-overlapping-intervals",
-        "topics": [
-          "Array",
-          "Dynamic Programming",
-          "Greedy",
-          "Sorting"
-        ]
-      },
-      {
-        "id": 8,
-        "title": "Two Best Non-Overlapping Events",
-        "difficulty": "Medium",
-        "frequency": 90,
-        "url": "https://leetcode.com/problems/two-best-non-overlapping-events",
-        "topics": [
-          "Array",
-          "Binary Search",
-          "Dynamic Programming",
-          "Sorting",
-          "Heap (Priority Queue)"
-        ]
-      },
-      {
         "id": 9,
         "title": "Repeated DNA Sequences",
         "difficulty": "Medium",
-        "frequency": 88,
+        "frequency": 79,
         "url": "https://leetcode.com/problems/repeated-dna-sequences",
         "topics": [
           "Hash Table",
@@ -609,9 +272,20 @@
       },
       {
         "id": 10,
+        "title": "Search Insert Position",
+        "difficulty": "Easy",
+        "frequency": 78,
+        "url": "https://leetcode.com/problems/search-insert-position",
+        "topics": [
+          "Array",
+          "Binary Search"
+        ]
+      },
+      {
+        "id": 11,
         "title": "Climbing Stairs",
         "difficulty": "Easy",
-        "frequency": 88,
+        "frequency": 78,
         "url": "https://leetcode.com/problems/climbing-stairs",
         "topics": [
           "Math",
@@ -620,34 +294,10 @@
         ]
       },
       {
-        "id": 11,
-        "title": "Search Insert Position",
-        "difficulty": "Easy",
-        "frequency": 85,
-        "url": "https://leetcode.com/problems/search-insert-position",
-        "topics": [
-          "Array",
-          "Binary Search"
-        ]
-      },
-      {
         "id": 12,
-        "title": "Generate Parentheses",
-        "difficulty": "Medium",
-        "frequency": 83,
-        "url": "https://leetcode.com/problems/generate-parentheses",
-        "topics": [
-          "String",
-          "Dynamic Programming",
-          "Backtracking",
-          "Bracket Sequences"
-        ]
-      },
-      {
-        "id": 13,
         "title": "Sqrt(x)",
         "difficulty": "Easy",
-        "frequency": 83,
+        "frequency": 78,
         "url": "https://leetcode.com/problems/sqrtx",
         "topics": [
           "Math",
@@ -656,45 +306,24 @@
         ]
       },
       {
+        "id": 13,
+        "title": "Two Best Non-Overlapping Events",
+        "difficulty": "Medium",
+        "frequency": 73,
+        "url": "https://leetcode.com/problems/two-best-non-overlapping-events",
+        "topics": [
+          "Array",
+          "Binary Search",
+          "Dynamic Programming",
+          "Sorting",
+          "Heap (Priority Queue)"
+        ]
+      },
+      {
         "id": 14,
-        "title": "Recover a Tree From Preorder Traversal",
-        "difficulty": "Hard",
-        "frequency": 83,
-        "url": "https://leetcode.com/problems/recover-a-tree-from-preorder-traversal",
-        "topics": [
-          "String",
-          "Tree",
-          "Depth-First Search",
-          "Binary Tree"
-        ]
-      },
-      {
-        "id": 15,
-        "title": "Perfect Number",
-        "difficulty": "Easy",
-        "frequency": 80,
-        "url": "https://leetcode.com/problems/perfect-number",
-        "topics": [
-          "Math"
-        ]
-      },
-      {
-        "id": 16,
-        "title": "Logger Rate Limiter",
-        "difficulty": "Easy",
-        "frequency": 76,
-        "url": "https://leetcode.com/problems/logger-rate-limiter",
-        "topics": [
-          "Hash Table",
-          "Design",
-          "Data Stream"
-        ]
-      },
-      {
-        "id": 17,
         "title": "Sum of Left Leaves",
         "difficulty": "Easy",
-        "frequency": 76,
+        "frequency": 71,
         "url": "https://leetcode.com/problems/sum-of-left-leaves",
         "topics": [
           "Tree",
@@ -704,10 +333,20 @@
         ]
       },
       {
-        "id": 18,
+        "id": 15,
+        "title": "Perfect Number",
+        "difficulty": "Easy",
+        "frequency": 70,
+        "url": "https://leetcode.com/problems/perfect-number",
+        "topics": [
+          "Math"
+        ]
+      },
+      {
+        "id": 16,
         "title": "Minimum Substring Partition of Equal Character Frequency",
         "difficulty": "Medium",
-        "frequency": 72,
+        "frequency": 64,
         "url": "https://leetcode.com/problems/minimum-substring-partition-of-equal-character-frequency",
         "topics": [
           "Hash Table",
@@ -717,10 +356,321 @@
         ]
       },
       {
+        "id": 17,
+        "title": "Recover a Tree From Preorder Traversal",
+        "difficulty": "Hard",
+        "frequency": 64,
+        "url": "https://leetcode.com/problems/recover-a-tree-from-preorder-traversal",
+        "topics": [
+          "String",
+          "Tree",
+          "Depth-First Search",
+          "Binary Tree"
+        ]
+      },
+      {
+        "id": 18,
+        "title": "Evaluate Reverse Polish Notation",
+        "difficulty": "Medium",
+        "frequency": 63,
+        "url": "https://leetcode.com/problems/evaluate-reverse-polish-notation",
+        "topics": [
+          "Array",
+          "Math",
+          "Stack"
+        ]
+      },
+      {
         "id": 19,
+        "title": "Generate Parentheses",
+        "difficulty": "Medium",
+        "frequency": 61,
+        "url": "https://leetcode.com/problems/generate-parentheses",
+        "topics": [
+          "String",
+          "Dynamic Programming",
+          "Backtracking",
+          "Bracket Sequences"
+        ]
+      },
+      {
+        "id": 20,
+        "title": "Check If a String Contains All Binary Codes of Size K",
+        "difficulty": "Medium",
+        "frequency": 58,
+        "url": "https://leetcode.com/problems/check-if-a-string-contains-all-binary-codes-of-size-k",
+        "topics": [
+          "Hash Table",
+          "String",
+          "Bit Manipulation",
+          "Rolling Hash",
+          "Hash Function",
+          "Directed Acyclic Graph"
+        ]
+      },
+      {
+        "id": 21,
+        "title": "Number of Islands",
+        "difficulty": "Medium",
+        "frequency": 44,
+        "url": "https://leetcode.com/problems/number-of-islands",
+        "topics": [
+          "Array",
+          "Depth-First Search",
+          "Breadth-First Search",
+          "Union-Find",
+          "Matrix"
+        ]
+      },
+      {
+        "id": 22,
+        "title": "Word Search",
+        "difficulty": "Medium",
+        "frequency": 43,
+        "url": "https://leetcode.com/problems/word-search",
+        "topics": [
+          "Array",
+          "String",
+          "Backtracking",
+          "Depth-First Search",
+          "Matrix"
+        ]
+      },
+      {
+        "id": 23,
+        "title": "Trapping Rain Water",
+        "difficulty": "Hard",
+        "frequency": 42,
+        "url": "https://leetcode.com/problems/trapping-rain-water",
+        "topics": [
+          "Array",
+          "Two Pointers",
+          "Dynamic Programming",
+          "Stack",
+          "Monotonic Stack"
+        ]
+      },
+      {
+        "id": 24,
+        "title": "Unique Paths",
+        "difficulty": "Medium",
+        "frequency": 28,
+        "url": "https://leetcode.com/problems/unique-paths",
+        "topics": [
+          "Math",
+          "Dynamic Programming",
+          "Combinatorics"
+        ]
+      }
+    ],
+    "5. All.csv": [
+      {
+        "id": 1,
+        "title": "Two Best Non-Overlapping Events",
+        "difficulty": "Medium",
+        "frequency": 100,
+        "url": "https://leetcode.com/problems/two-best-non-overlapping-events",
+        "topics": [
+          "Array",
+          "Binary Search",
+          "Dynamic Programming",
+          "Sorting",
+          "Heap (Priority Queue)"
+        ]
+      },
+      {
+        "id": 2,
+        "title": "Non-overlapping Intervals",
+        "difficulty": "Medium",
+        "frequency": 99,
+        "url": "https://leetcode.com/problems/non-overlapping-intervals",
+        "topics": [
+          "Array",
+          "Dynamic Programming",
+          "Greedy",
+          "Sorting"
+        ]
+      },
+      {
+        "id": 3,
+        "title": "Merge Intervals",
+        "difficulty": "Medium",
+        "frequency": 89,
+        "url": "https://leetcode.com/problems/merge-intervals",
+        "topics": [
+          "Array",
+          "Sorting",
+          "Quicksort"
+        ]
+      },
+      {
+        "id": 4,
+        "title": "Search Insert Position",
+        "difficulty": "Easy",
+        "frequency": 88,
+        "url": "https://leetcode.com/problems/search-insert-position",
+        "topics": [
+          "Array",
+          "Binary Search"
+        ]
+      },
+      {
+        "id": 5,
+        "title": "Recover a Tree From Preorder Traversal",
+        "difficulty": "Hard",
+        "frequency": 86,
+        "url": "https://leetcode.com/problems/recover-a-tree-from-preorder-traversal",
+        "topics": [
+          "String",
+          "Tree",
+          "Depth-First Search",
+          "Binary Tree"
+        ]
+      },
+      {
+        "id": 6,
+        "title": "Remove All Adjacent Duplicates In String",
+        "difficulty": "Easy",
+        "frequency": 81,
+        "url": "https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string",
+        "topics": [
+          "String",
+          "Stack"
+        ]
+      },
+      {
+        "id": 7,
+        "title": "Vowel Spellchecker",
+        "difficulty": "Medium",
+        "frequency": 80,
+        "url": "https://leetcode.com/problems/vowel-spellchecker",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "String"
+        ]
+      },
+      {
+        "id": 8,
+        "title": "Insert Delete GetRandom O(1)",
+        "difficulty": "Medium",
+        "frequency": 74,
+        "url": "https://leetcode.com/problems/insert-delete-getrandom-o1",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "Math",
+          "Design",
+          "Randomized"
+        ]
+      },
+      {
+        "id": 9,
+        "title": "Minimum Substring Partition of Equal Character Frequency",
+        "difficulty": "Medium",
+        "frequency": 73,
+        "url": "https://leetcode.com/problems/minimum-substring-partition-of-equal-character-frequency",
+        "topics": [
+          "Hash Table",
+          "String",
+          "Dynamic Programming",
+          "Counting"
+        ]
+      },
+      {
+        "id": 10,
+        "title": "Word Search",
+        "difficulty": "Medium",
+        "frequency": 73,
+        "url": "https://leetcode.com/problems/word-search",
+        "topics": [
+          "Array",
+          "String",
+          "Backtracking",
+          "Depth-First Search",
+          "Matrix"
+        ]
+      },
+      {
+        "id": 11,
+        "title": "Search in Rotated Sorted Array",
+        "difficulty": "Medium",
+        "frequency": 73,
+        "url": "https://leetcode.com/problems/search-in-rotated-sorted-array",
+        "topics": [
+          "Array",
+          "Binary Search"
+        ]
+      },
+      {
+        "id": 12,
+        "title": "Logger Rate Limiter",
+        "difficulty": "Easy",
+        "frequency": 70,
+        "url": "https://leetcode.com/problems/logger-rate-limiter",
+        "topics": [
+          "Hash Table",
+          "Design",
+          "Data Stream"
+        ]
+      },
+      {
+        "id": 13,
+        "title": "Remove All Adjacent Duplicates in String II",
+        "difficulty": "Medium",
+        "frequency": 70,
+        "url": "https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string-ii",
+        "topics": [
+          "String",
+          "Stack"
+        ]
+      },
+      {
+        "id": 14,
+        "title": "Repeated DNA Sequences",
+        "difficulty": "Medium",
+        "frequency": 69,
+        "url": "https://leetcode.com/problems/repeated-dna-sequences",
+        "topics": [
+          "Hash Table",
+          "String",
+          "Bit Manipulation",
+          "Sliding Window",
+          "Rolling Hash",
+          "Hash Function",
+          "Z Algorithm",
+          "Boyer–Moore String-Search Algorithm"
+        ]
+      },
+      {
+        "id": 15,
+        "title": "Climbing Stairs",
+        "difficulty": "Easy",
+        "frequency": 69,
+        "url": "https://leetcode.com/problems/climbing-stairs",
+        "topics": [
+          "Math",
+          "Dynamic Programming",
+          "Memoization"
+        ]
+      },
+      {
+        "id": 16,
+        "title": "Sqrt(x)",
+        "difficulty": "Easy",
+        "frequency": 68,
+        "url": "https://leetcode.com/problems/sqrtx",
+        "topics": [
+          "Math",
+          "Binary Search",
+          "Newton's Method"
+        ]
+      },
+      {
+        "id": 17,
         "title": "Word Break",
         "difficulty": "Medium",
-        "frequency": 67,
+        "frequency": 66,
         "url": "https://leetcode.com/problems/word-break",
         "topics": [
           "Array",
@@ -733,24 +683,33 @@
         ]
       },
       {
-        "id": 20,
-        "title": "Word Search",
-        "difficulty": "Medium",
-        "frequency": 67,
-        "url": "https://leetcode.com/problems/word-search",
+        "id": 18,
+        "title": "Sum of Left Leaves",
+        "difficulty": "Easy",
+        "frequency": 62,
+        "url": "https://leetcode.com/problems/sum-of-left-leaves",
         "topics": [
-          "Array",
-          "String",
-          "Backtracking",
+          "Tree",
           "Depth-First Search",
-          "Matrix"
+          "Breadth-First Search",
+          "Binary Tree"
         ]
       },
       {
-        "id": 21,
+        "id": 19,
+        "title": "Perfect Number",
+        "difficulty": "Easy",
+        "frequency": 61,
+        "url": "https://leetcode.com/problems/perfect-number",
+        "topics": [
+          "Math"
+        ]
+      },
+      {
+        "id": 20,
         "title": "Evaluate Reverse Polish Notation",
         "difficulty": "Medium",
-        "frequency": 67,
+        "frequency": 54,
         "url": "https://leetcode.com/problems/evaluate-reverse-polish-notation",
         "topics": [
           "Array",
@@ -759,23 +718,23 @@
         ]
       },
       {
-        "id": 22,
-        "title": "Implement Trie (Prefix Tree)",
+        "id": 21,
+        "title": "Generate Parentheses",
         "difficulty": "Medium",
-        "frequency": 60,
-        "url": "https://leetcode.com/problems/implement-trie-prefix-tree",
+        "frequency": 52,
+        "url": "https://leetcode.com/problems/generate-parentheses",
         "topics": [
-          "Hash Table",
           "String",
-          "Design",
-          "Trie"
+          "Dynamic Programming",
+          "Backtracking",
+          "Bracket Sequences"
         ]
       },
       {
-        "id": 23,
+        "id": 22,
         "title": "Check If a String Contains All Binary Codes of Size K",
         "difficulty": "Medium",
-        "frequency": 60,
+        "frequency": 50,
         "url": "https://leetcode.com/problems/check-if-a-string-contains-all-binary-codes-of-size-k",
         "topics": [
           "Hash Table",
@@ -787,10 +746,21 @@
         ]
       },
       {
+        "id": 23,
+        "title": "Copy List with Random Pointer",
+        "difficulty": "Medium",
+        "frequency": 46,
+        "url": "https://leetcode.com/problems/copy-list-with-random-pointer",
+        "topics": [
+          "Hash Table",
+          "Linked List"
+        ]
+      },
+      {
         "id": 24,
         "title": "Number of Islands",
         "difficulty": "Medium",
-        "frequency": 51,
+        "frequency": 37,
         "url": "https://leetcode.com/problems/number-of-islands",
         "topics": [
           "Array",
@@ -802,20 +772,9 @@
       },
       {
         "id": 25,
-        "title": "Decode the Slanted Ciphertext",
-        "difficulty": "Medium",
-        "frequency": 51,
-        "url": "https://leetcode.com/problems/decode-the-slanted-ciphertext",
-        "topics": [
-          "String",
-          "Simulation"
-        ]
-      },
-      {
-        "id": 26,
         "title": "Trapping Rain Water",
         "difficulty": "Hard",
-        "frequency": 51,
+        "frequency": 35,
         "url": "https://leetcode.com/problems/trapping-rain-water",
         "topics": [
           "Array",
@@ -826,10 +785,10 @@
         ]
       },
       {
-        "id": 27,
+        "id": 26,
         "title": "Unique Paths",
         "difficulty": "Medium",
-        "frequency": 51,
+        "frequency": 22,
         "url": "https://leetcode.com/problems/unique-paths",
         "topics": [
           "Math",

@@ -2,7 +2,7 @@
   "name": "Publicis Sapient",
   "slug": "Publicis Sapient",
   "dataKey": "publicis_sapient",
-  "updatedAt": "2026-12-20T02:54:41.696Z",
+  "updatedAt": "2026-12-27T03:32:35.059Z",
   "problems": {
     "1. Thirty Days.csv": [],
     "2. Three Months.csv": [],
@@ -36,24 +36,10 @@
       },
       {
         "id": 2,
-        "title": "Trapping Rain Water",
-        "difficulty": "Hard",
-        "frequency": 88,
-        "url": "https://leetcode.com/problems/trapping-rain-water",
-        "topics": [
-          "Array",
-          "Two Pointers",
-          "Dynamic Programming",
-          "Stack",
-          "Monotonic Stack"
-        ]
-      },
-      {
-        "id": 3,
-        "title": "Longest Substring Without Repeating Characters",
+        "title": "Longest Repeating Character Replacement",
         "difficulty": "Medium",
-        "frequency": 88,
-        "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters",
+        "frequency": 87,
+        "url": "https://leetcode.com/problems/longest-repeating-character-replacement",
         "topics": [
           "Hash Table",
           "String",
@@ -61,10 +47,10 @@
         ]
       },
       {
-        "id": 4,
+        "id": 3,
         "title": "Longest Common Prefix",
         "difficulty": "Easy",
-        "frequency": 88,
+        "frequency": 59,
         "url": "https://leetcode.com/problems/longest-common-prefix",
         "topics": [
           "Array",
@@ -73,11 +59,11 @@
         ]
       },
       {
-        "id": 5,
-        "title": "Longest Repeating Character Replacement",
+        "id": 4,
+        "title": "Longest Substring Without Repeating Characters",
         "difficulty": "Medium",
-        "frequency": 88,
-        "url": "https://leetcode.com/problems/longest-repeating-character-replacement",
+        "frequency": 50,
+        "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters",
         "topics": [
           "Hash Table",
           "String",
@@ -100,21 +86,34 @@
       },
       {
         "id": 2,
-        "title": "Longest Common Prefix",
-        "difficulty": "Easy",
-        "frequency": 77,
-        "url": "https://leetcode.com/problems/longest-common-prefix",
+        "title": "Minimum Deletions to Make String Balanced",
+        "difficulty": "Medium",
+        "frequency": 66,
+        "url": "https://leetcode.com/problems/minimum-deletions-to-make-string-balanced",
         "topics": [
-          "Array",
           "String",
-          "Trie"
+          "Dynamic Programming",
+          "Stack"
         ]
       },
       {
         "id": 3,
+        "title": "Largest Palindromic Number",
+        "difficulty": "Medium",
+        "frequency": 64,
+        "url": "https://leetcode.com/problems/largest-palindromic-number",
+        "topics": [
+          "Hash Table",
+          "String",
+          "Greedy",
+          "Counting"
+        ]
+      },
+      {
+        "id": 4,
         "title": "Minimum Sideway Jumps",
         "difficulty": "Medium",
-        "frequency": 77,
+        "frequency": 62,
         "url": "https://leetcode.com/problems/minimum-sideway-jumps",
         "topics": [
           "Array",
@@ -123,36 +122,10 @@
         ]
       },
       {
-        "id": 4,
-        "title": "Trapping Rain Water",
-        "difficulty": "Hard",
-        "frequency": 68,
-        "url": "https://leetcode.com/problems/trapping-rain-water",
-        "topics": [
-          "Array",
-          "Two Pointers",
-          "Dynamic Programming",
-          "Stack",
-          "Monotonic Stack"
-        ]
-      },
-      {
         "id": 5,
-        "title": "Longest Substring Without Repeating Characters",
-        "difficulty": "Medium",
-        "frequency": 68,
-        "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters",
-        "topics": [
-          "Hash Table",
-          "String",
-          "Sliding Window"
-        ]
-      },
-      {
-        "id": 6,
         "title": "Longest Repeating Character Replacement",
         "difficulty": "Medium",
-        "frequency": 68,
+        "frequency": 54,
         "url": "https://leetcode.com/problems/longest-repeating-character-replacement",
         "topics": [
           "Hash Table",
@@ -161,10 +134,22 @@
         ]
       },
       {
+        "id": 6,
+        "title": "Longest Common Prefix",
+        "difficulty": "Easy",
+        "frequency": 49,
+        "url": "https://leetcode.com/problems/longest-common-prefix",
+        "topics": [
+          "Array",
+          "String",
+          "Trie"
+        ]
+      },
+      {
         "id": 7,
         "title": "Container With Most Water",
         "difficulty": "Medium",
-        "frequency": 68,
+        "frequency": 39,
         "url": "https://leetcode.com/problems/container-with-most-water",
         "topics": [
           "Array",
@@ -174,27 +159,25 @@
       },
       {
         "id": 8,
-        "title": "Valid Parentheses",
-        "difficulty": "Easy",
-        "frequency": 68,
-        "url": "https://leetcode.com/problems/valid-parentheses",
+        "title": "Longest Substring Without Repeating Characters",
+        "difficulty": "Medium",
+        "frequency": 28,
+        "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters",
         "topics": [
+          "Hash Table",
           "String",
-          "Stack",
-          "Bracket Sequences"
+          "Sliding Window"
         ]
       },
       {
         "id": 9,
-        "title": "Largest Palindromic Number",
-        "difficulty": "Medium",
-        "frequency": 68,
-        "url": "https://leetcode.com/problems/largest-palindromic-number",
+        "title": "Move Zeroes",
+        "difficulty": "Easy",
+        "frequency": 28,
+        "url": "https://leetcode.com/problems/move-zeroes",
         "topics": [
-          "Hash Table",
-          "String",
-          "Greedy",
-          "Counting"
+          "Array",
+          "Two Pointers"
         ]
       }
     ]

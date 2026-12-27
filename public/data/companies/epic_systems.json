@@ -2,7 +2,7 @@
   "name": "Epic Systems",
   "slug": "Epic Systems",
   "dataKey": "epic_systems",
-  "updatedAt": "2026-12-20T02:54:41.594Z",
+  "updatedAt": "2026-12-27T03:32:34.899Z",
   "problems": {
     "1. Thirty Days.csv": [],
     "2. Three Months.csv": [
@@ -33,9 +33,21 @@
     "3. Six Months.csv": [
       {
         "id": 1,
-        "title": "Additive Number",
+        "title": "Letter Combinations of a Phone Number",
         "difficulty": "Medium",
         "frequency": 100,
+        "url": "https://leetcode.com/problems/letter-combinations-of-a-phone-number",
+        "topics": [
+          "Hash Table",
+          "String",
+          "Backtracking"
+        ]
+      },
+      {
+        "id": 2,
+        "title": "Additive Number",
+        "difficulty": "Medium",
+        "frequency": 97,
         "url": "https://leetcode.com/problems/additive-number",
         "topics": [
           "String",
@@ -43,22 +55,10 @@
         ]
       },
       {
-        "id": 2,
-        "title": "Valid Parentheses",
-        "difficulty": "Easy",
-        "frequency": 84,
-        "url": "https://leetcode.com/problems/valid-parentheses",
-        "topics": [
-          "String",
-          "Stack",
-          "Bracket Sequences"
-        ]
-      },
-      {
         "id": 3,
         "title": "Spiral Matrix",
         "difficulty": "Medium",
-        "frequency": 84,
+        "frequency": 74,
         "url": "https://leetcode.com/problems/spiral-matrix",
         "topics": [
           "Array",
@@ -70,160 +70,6 @@
     "4. More Than Six Months.csv": [
       {
         "id": 1,
-        "title": "Spiral Matrix",
-        "difficulty": "Medium",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/spiral-matrix",
-        "topics": [
-          "Array",
-          "Matrix",
-          "Simulation"
-        ]
-      },
-      {
-        "id": 2,
-        "title": "Additive Number",
-        "difficulty": "Medium",
-        "frequency": 98,
-        "url": "https://leetcode.com/problems/additive-number",
-        "topics": [
-          "String",
-          "Backtracking"
-        ]
-      },
-      {
-        "id": 3,
-        "title": "Valid Parentheses",
-        "difficulty": "Easy",
-        "frequency": 92,
-        "url": "https://leetcode.com/problems/valid-parentheses",
-        "topics": [
-          "String",
-          "Stack",
-          "Bracket Sequences"
-        ]
-      },
-      {
-        "id": 4,
-        "title": "Letter Combinations of a Phone Number",
-        "difficulty": "Medium",
-        "frequency": 89,
-        "url": "https://leetcode.com/problems/letter-combinations-of-a-phone-number",
-        "topics": [
-          "Hash Table",
-          "String",
-          "Backtracking"
-        ]
-      },
-      {
-        "id": 5,
-        "title": "Word Search",
-        "difficulty": "Medium",
-        "frequency": 68,
-        "url": "https://leetcode.com/problems/word-search",
-        "topics": [
-          "Array",
-          "String",
-          "Backtracking",
-          "Depth-First Search",
-          "Matrix"
-        ]
-      },
-      {
-        "id": 6,
-        "title": "Angle Between Hands of a Clock",
-        "difficulty": "Medium",
-        "frequency": 68,
-        "url": "https://leetcode.com/problems/angle-between-hands-of-a-clock",
-        "topics": [
-          "Math"
-        ]
-      },
-      {
-        "id": 7,
-        "title": "Count Primes",
-        "difficulty": "Medium",
-        "frequency": 68,
-        "url": "https://leetcode.com/problems/count-primes",
-        "topics": [
-          "Array",
-          "Math",
-          "Enumeration",
-          "Number Theory",
-          "Primality Test",
-          "Sieve Theory",
-          "Prime Number Sieve"
-        ]
-      },
-      {
-        "id": 8,
-        "title": "Two Sum",
-        "difficulty": "Easy",
-        "frequency": 59,
-        "url": "https://leetcode.com/problems/two-sum",
-        "topics": [
-          "Array",
-          "Hash Table"
-        ]
-      },
-      {
-        "id": 9,
-        "title": "Permutations",
-        "difficulty": "Medium",
-        "frequency": 59,
-        "url": "https://leetcode.com/problems/permutations",
-        "topics": [
-          "Array",
-          "Backtracking"
-        ]
-      },
-      {
-        "id": 10,
-        "title": "Longest Palindromic Substring",
-        "difficulty": "Medium",
-        "frequency": 59,
-        "url": "https://leetcode.com/problems/longest-palindromic-substring",
-        "topics": [
-          "Two Pointers",
-          "String",
-          "Dynamic Programming",
-          "Manacher"
-        ]
-      },
-      {
-        "id": 11,
-        "title": "Palindromic Substrings",
-        "difficulty": "Medium",
-        "frequency": 59,
-        "url": "https://leetcode.com/problems/palindromic-substrings",
-        "topics": [
-          "Two Pointers",
-          "String",
-          "Dynamic Programming"
-        ]
-      },
-      {
-        "id": 12,
-        "title": "Longest Increasing Path in a Matrix",
-        "difficulty": "Hard",
-        "frequency": 59,
-        "url": "https://leetcode.com/problems/longest-increasing-path-in-a-matrix",
-        "topics": [
-          "Array",
-          "Dynamic Programming",
-          "Depth-First Search",
-          "Breadth-First Search",
-          "Graph Theory",
-          "Topological Sort",
-          "Memoization",
-          "Matrix",
-          "Directed Acyclic Graph"
-        ]
-      }
-    ],
-    "5. All.csv": [
-      {
-        "id": 1,
         "title": "Additive Number",
         "difficulty": "Medium",
         "frequency": 100,
@@ -237,7 +83,7 @@
         "id": 2,
         "title": "Spiral Matrix",
         "difficulty": "Medium",
-        "frequency": 91,
+        "frequency": 93,
         "url": "https://leetcode.com/problems/spiral-matrix",
         "topics": [
           "Array",
@@ -249,7 +95,7 @@
         "id": 3,
         "title": "Valid Parentheses",
         "difficulty": "Easy",
-        "frequency": 84,
+        "frequency": 86,
         "url": "https://leetcode.com/problems/valid-parentheses",
         "topics": [
           "String",
@@ -271,38 +117,16 @@
       },
       {
         "id": 5,
-        "title": "Stepping Numbers",
-        "difficulty": "Medium",
-        "frequency": 78,
-        "url": "https://leetcode.com/problems/stepping-numbers",
-        "topics": [
-          "Math",
-          "Backtracking",
-          "Breadth-First Search"
-        ]
-      },
-      {
-        "id": 6,
-        "title": "Self Dividing Numbers",
-        "difficulty": "Easy",
-        "frequency": 78,
-        "url": "https://leetcode.com/problems/self-dividing-numbers",
-        "topics": [
-          "Math"
-        ]
-      },
-      {
-        "id": 7,
         "title": "Angle Between Hands of a Clock",
         "difficulty": "Medium",
-        "frequency": 64,
+        "frequency": 71,
         "url": "https://leetcode.com/problems/angle-between-hands-of-a-clock",
         "topics": [
           "Math"
         ]
       },
       {
-        "id": 8,
+        "id": 6,
         "title": "Word Search",
         "difficulty": "Medium",
         "frequency": 59,
@@ -316,23 +140,10 @@
         ]
       },
       {
-        "id": 9,
-        "title": "Longest Palindromic Substring",
-        "difficulty": "Medium",
-        "frequency": 59,
-        "url": "https://leetcode.com/problems/longest-palindromic-substring",
-        "topics": [
-          "Two Pointers",
-          "String",
-          "Dynamic Programming",
-          "Manacher"
-        ]
-      },
-      {
-        "id": 10,
+        "id": 7,
         "title": "Count Primes",
         "difficulty": "Medium",
-        "frequency": 59,
+        "frequency": 58,
         "url": "https://leetcode.com/problems/count-primes",
         "topics": [
           "Array",
@@ -345,18 +156,7 @@
         ]
       },
       {
-        "id": 11,
-        "title": "Two Sum",
-        "difficulty": "Easy",
-        "frequency": 51,
-        "url": "https://leetcode.com/problems/two-sum",
-        "topics": [
-          "Array",
-          "Hash Table"
-        ]
-      },
-      {
-        "id": 12,
+        "id": 8,
         "title": "Palindromic Substrings",
         "difficulty": "Medium",
         "frequency": 51,
@@ -368,10 +168,10 @@
         ]
       },
       {
-        "id": 13,
+        "id": 9,
         "title": "Permutations",
         "difficulty": "Medium",
-        "frequency": 51,
+        "frequency": 49,
         "url": "https://leetcode.com/problems/permutations",
         "topics": [
           "Array",
@@ -379,10 +179,21 @@
         ]
       },
       {
-        "id": 14,
+        "id": 10,
+        "title": "Two Sum",
+        "difficulty": "Easy",
+        "frequency": 43,
+        "url": "https://leetcode.com/problems/two-sum",
+        "topics": [
+          "Array",
+          "Hash Table"
+        ]
+      },
+      {
+        "id": 11,
         "title": "Longest Increasing Path in a Matrix",
         "difficulty": "Hard",
-        "frequency": 51,
+        "frequency": 38,
         "url": "https://leetcode.com/problems/longest-increasing-path-in-a-matrix",
         "topics": [
           "Array",
@@ -397,7 +208,111 @@
         ]
       },
       {
-        "id": 15,
+        "id": 12,
+        "title": "Longest Palindromic Substring",
+        "difficulty": "Medium",
+        "frequency": 21,
+        "url": "https://leetcode.com/problems/longest-palindromic-substring",
+        "topics": [
+          "Two Pointers",
+          "String",
+          "Dynamic Programming",
+          "Manacher"
+        ]
+      }
+    ],
+    "5. All.csv": [
+      {
+        "id": 1,
+        "title": "Additive Number",
+        "difficulty": "Medium",
+        "frequency": 100,
+        "url": "https://leetcode.com/problems/additive-number",
+        "topics": [
+          "String",
+          "Backtracking"
+        ]
+      },
+      {
+        "id": 2,
+        "title": "Stepping Numbers",
+        "difficulty": "Medium",
+        "frequency": 89,
+        "url": "https://leetcode.com/problems/stepping-numbers",
+        "topics": [
+          "Math",
+          "Backtracking",
+          "Breadth-First Search"
+        ]
+      },
+      {
+        "id": 3,
+        "title": "Self Dividing Numbers",
+        "difficulty": "Easy",
+        "frequency": 89,
+        "url": "https://leetcode.com/problems/self-dividing-numbers",
+        "topics": [
+          "Math"
+        ]
+      },
+      {
+        "id": 4,
+        "title": "Spiral Matrix",
+        "difficulty": "Medium",
+        "frequency": 74,
+        "url": "https://leetcode.com/problems/spiral-matrix",
+        "topics": [
+          "Array",
+          "Matrix",
+          "Simulation"
+        ]
+      },
+      {
+        "id": 5,
+        "title": "Letter Combinations of a Phone Number",
+        "difficulty": "Medium",
+        "frequency": 72,
+        "url": "https://leetcode.com/problems/letter-combinations-of-a-phone-number",
+        "topics": [
+          "Hash Table",
+          "String",
+          "Backtracking"
+        ]
+      },
+      {
+        "id": 6,
+        "title": "Valid Parentheses",
+        "difficulty": "Easy",
+        "frequency": 64,
+        "url": "https://leetcode.com/problems/valid-parentheses",
+        "topics": [
+          "String",
+          "Stack",
+          "Bracket Sequences"
+        ]
+      },
+      {
+        "id": 7,
+        "title": "Count and Say",
+        "difficulty": "Medium",
+        "frequency": 55,
+        "url": "https://leetcode.com/problems/count-and-say",
+        "topics": [
+          "String"
+        ]
+      },
+      {
+        "id": 8,
+        "title": "Angle Between Hands of a Clock",
+        "difficulty": "Medium",
+        "frequency": 51,
+        "url": "https://leetcode.com/problems/angle-between-hands-of-a-clock",
+        "topics": [
+          "Math"
+        ]
+      },
+      {
+        "id": 9,
         "title": "Valid Palindrome",
         "difficulty": "Easy",
         "frequency": 51,
@@ -408,15 +323,110 @@
         ]
       },
       {
-        "id": 16,
+        "id": 10,
         "title": "Bulls and Cows",
         "difficulty": "Medium",
-        "frequency": 51,
+        "frequency": 44,
         "url": "https://leetcode.com/problems/bulls-and-cows",
         "topics": [
           "Hash Table",
           "String",
           "Counting"
+        ]
+      },
+      {
+        "id": 11,
+        "title": "Word Search",
+        "difficulty": "Medium",
+        "frequency": 42,
+        "url": "https://leetcode.com/problems/word-search",
+        "topics": [
+          "Array",
+          "String",
+          "Backtracking",
+          "Depth-First Search",
+          "Matrix"
+        ]
+      },
+      {
+        "id": 12,
+        "title": "Count Primes",
+        "difficulty": "Medium",
+        "frequency": 40,
+        "url": "https://leetcode.com/problems/count-primes",
+        "topics": [
+          "Array",
+          "Math",
+          "Enumeration",
+          "Number Theory",
+          "Primality Test",
+          "Sieve Theory",
+          "Prime Number Sieve"
+        ]
+      },
+      {
+        "id": 13,
+        "title": "Longest Palindromic Substring",
+        "difficulty": "Medium",
+        "frequency": 35,
+        "url": "https://leetcode.com/problems/longest-palindromic-substring",
+        "topics": [
+          "Two Pointers",
+          "String",
+          "Dynamic Programming",
+          "Manacher"
+        ]
+      },
+      {
+        "id": 14,
+        "title": "Palindromic Substrings",
+        "difficulty": "Medium",
+        "frequency": 35,
+        "url": "https://leetcode.com/problems/palindromic-substrings",
+        "topics": [
+          "Two Pointers",
+          "String",
+          "Dynamic Programming"
+        ]
+      },
+      {
+        "id": 15,
+        "title": "Permutations",
+        "difficulty": "Medium",
+        "frequency": 33,
+        "url": "https://leetcode.com/problems/permutations",
+        "topics": [
+          "Array",
+          "Backtracking"
+        ]
+      },
+      {
+        "id": 16,
+        "title": "Two Sum",
+        "difficulty": "Easy",
+        "frequency": 29,
+        "url": "https://leetcode.com/problems/two-sum",
+        "topics": [
+          "Array",
+          "Hash Table"
+        ]
+      },
+      {
+        "id": 17,
+        "title": "Longest Increasing Path in a Matrix",
+        "difficulty": "Hard",
+        "frequency": 24,
+        "url": "https://leetcode.com/problems/longest-increasing-path-in-a-matrix",
+        "topics": [
+          "Array",
+          "Dynamic Programming",
+          "Depth-First Search",
+          "Breadth-First Search",
+          "Graph Theory",
+          "Topological Sort",
+          "Memoization",
+          "Matrix",
+          "Directed Acyclic Graph"
         ]
       }
     ]

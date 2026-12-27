@@ -2,20 +2,18 @@
   "name": "Ozon",
   "slug": "Ozon",
   "dataKey": "ozon",
-  "updatedAt": "2026-12-20T02:54:41.689Z",
+  "updatedAt": "2026-12-27T03:32:35.049Z",
   "problems": {
     "1. Thirty Days.csv": [],
     "2. Three Months.csv": [
       {
         "id": 1,
-        "title": "Merge Intervals",
-        "difficulty": "Medium",
+        "title": "Monotonic Array",
+        "difficulty": "Easy",
         "frequency": 100,
-        "url": "https://leetcode.com/problems/merge-intervals",
+        "url": "https://leetcode.com/problems/monotonic-array",
         "topics": [
-          "Array",
-          "Sorting",
-          "Quicksort"
+          "Array"
         ]
       }
     ],
@@ -30,6 +28,16 @@
           "Array",
           "Sorting",
           "Quicksort"
+        ]
+      },
+      {
+        "id": 2,
+        "title": "Monotonic Array",
+        "difficulty": "Easy",
+        "frequency": 94,
+        "url": "https://leetcode.com/problems/monotonic-array",
+        "topics": [
+          "Array"
         ]
       }
     ],
@@ -48,7 +56,7 @@
         "id": 2,
         "title": "Valid Parentheses",
         "difficulty": "Easy",
-        "frequency": 90,
+        "frequency": 99,
         "url": "https://leetcode.com/problems/valid-parentheses",
         "topics": [
           "String",
@@ -58,21 +66,9 @@
       },
       {
         "id": 3,
-        "title": "Merge Intervals",
-        "difficulty": "Medium",
-        "frequency": 83,
-        "url": "https://leetcode.com/problems/merge-intervals",
-        "topics": [
-          "Array",
-          "Sorting",
-          "Quicksort"
-        ]
-      },
-      {
-        "id": 4,
         "title": "Decode String",
         "difficulty": "Medium",
-        "frequency": 83,
+        "frequency": 93,
         "url": "https://leetcode.com/problems/decode-string",
         "topics": [
           "String",
@@ -81,31 +77,45 @@
         ]
       },
       {
-        "id": 5,
-        "title": "Department Top Three Salaries",
-        "difficulty": "Hard",
-        "frequency": 74,
-        "url": "https://leetcode.com/problems/department-top-three-salaries",
+        "id": 4,
+        "title": "Merge Intervals",
+        "difficulty": "Medium",
+        "frequency": 92,
+        "url": "https://leetcode.com/problems/merge-intervals",
         "topics": [
-          "Database"
+          "Array",
+          "Sorting",
+          "Quicksort"
+        ]
+      },
+      {
+        "id": 5,
+        "title": "Min Stack",
+        "difficulty": "Medium",
+        "frequency": 82,
+        "url": "https://leetcode.com/problems/min-stack",
+        "topics": [
+          "Stack",
+          "Design"
         ]
       },
       {
         "id": 6,
-        "title": "Best Time to Buy and Sell Stock",
+        "title": "Squares of a Sorted Array",
         "difficulty": "Easy",
-        "frequency": 74,
-        "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock",
+        "frequency": 76,
+        "url": "https://leetcode.com/problems/squares-of-a-sorted-array",
         "topics": [
           "Array",
-          "Dynamic Programming"
+          "Two Pointers",
+          "Sorting"
         ]
       },
       {
         "id": 7,
         "title": "Valid Anagram",
         "difficulty": "Easy",
-        "frequency": 74,
+        "frequency": 69,
         "url": "https://leetcode.com/problems/valid-anagram",
         "topics": [
           "Hash Table",
@@ -117,7 +127,7 @@
         "id": 8,
         "title": "Longest Substring Without Repeating Characters",
         "difficulty": "Medium",
-        "frequency": 74,
+        "frequency": 67,
         "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters",
         "topics": [
           "Hash Table",
@@ -127,55 +137,33 @@
       },
       {
         "id": 9,
-        "title": "Squares of a Sorted Array",
+        "title": "Best Time to Buy and Sell Stock",
         "difficulty": "Easy",
-        "frequency": 74,
-        "url": "https://leetcode.com/problems/squares-of-a-sorted-array",
+        "frequency": 60,
+        "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock",
         "topics": [
           "Array",
-          "Two Pointers",
-          "Sorting"
+          "Dynamic Programming"
         ]
       },
       {
         "id": 10,
         "title": "Two Sum",
         "difficulty": "Easy",
-        "frequency": 74,
+        "frequency": 52,
         "url": "https://leetcode.com/problems/two-sum",
         "topics": [
           "Array",
           "Hash Table"
-        ]
-      },
-      {
-        "id": 11,
-        "title": "Min Stack",
-        "difficulty": "Medium",
-        "frequency": 74,
-        "url": "https://leetcode.com/problems/min-stack",
-        "topics": [
-          "Stack",
-          "Design"
         ]
       }
     ],
     "5. All.csv": [
       {
         "id": 1,
-        "title": "Monotonic Array",
-        "difficulty": "Easy",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/monotonic-array",
-        "topics": [
-          "Array"
-        ]
-      },
-      {
-        "id": 2,
         "title": "Merge Intervals",
         "difficulty": "Medium",
-        "frequency": 96,
+        "frequency": 100,
         "url": "https://leetcode.com/problems/merge-intervals",
         "topics": [
           "Array",
@@ -184,10 +172,34 @@
         ]
       },
       {
+        "id": 2,
+        "title": "Monotonic Array",
+        "difficulty": "Easy",
+        "frequency": 98,
+        "url": "https://leetcode.com/problems/monotonic-array",
+        "topics": [
+          "Array"
+        ]
+      },
+      {
         "id": 3,
+        "title": "Number of Islands",
+        "difficulty": "Medium",
+        "frequency": 74,
+        "url": "https://leetcode.com/problems/number-of-islands",
+        "topics": [
+          "Array",
+          "Depth-First Search",
+          "Breadth-First Search",
+          "Union-Find",
+          "Matrix"
+        ]
+      },
+      {
+        "id": 4,
         "title": "Valid Parentheses",
         "difficulty": "Easy",
-        "frequency": 87,
+        "frequency": 73,
         "url": "https://leetcode.com/problems/valid-parentheses",
         "topics": [
           "String",
@@ -196,10 +208,10 @@
         ]
       },
       {
-        "id": 4,
+        "id": 5,
         "title": "Decode String",
         "difficulty": "Medium",
-        "frequency": 80,
+        "frequency": 69,
         "url": "https://leetcode.com/problems/decode-string",
         "topics": [
           "String",
@@ -208,21 +220,21 @@
         ]
       },
       {
-        "id": 5,
-        "title": "Two Sum",
-        "difficulty": "Easy",
-        "frequency": 70,
-        "url": "https://leetcode.com/problems/two-sum",
+        "id": 6,
+        "title": "Min Stack",
+        "difficulty": "Medium",
+        "frequency": 60,
+        "url": "https://leetcode.com/problems/min-stack",
         "topics": [
-          "Array",
-          "Hash Table"
+          "Stack",
+          "Design"
         ]
       },
       {
-        "id": 6,
+        "id": 7,
         "title": "Squares of a Sorted Array",
         "difficulty": "Easy",
-        "frequency": 70,
+        "frequency": 55,
         "url": "https://leetcode.com/problems/squares-of-a-sorted-array",
         "topics": [
           "Array",
@@ -231,31 +243,20 @@
         ]
       },
       {
-        "id": 7,
-        "title": "Department Top Three Salaries",
-        "difficulty": "Hard",
-        "frequency": 70,
-        "url": "https://leetcode.com/problems/department-top-three-salaries",
+        "id": 8,
+        "title": "Department Highest Salary",
+        "difficulty": "Medium",
+        "frequency": 50,
+        "url": "https://leetcode.com/problems/department-highest-salary",
         "topics": [
           "Database"
-        ]
-      },
-      {
-        "id": 8,
-        "title": "Best Time to Buy and Sell Stock",
-        "difficulty": "Easy",
-        "frequency": 70,
-        "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock",
-        "topics": [
-          "Array",
-          "Dynamic Programming"
         ]
       },
       {
         "id": 9,
         "title": "Valid Anagram",
         "difficulty": "Easy",
-        "frequency": 70,
+        "frequency": 49,
         "url": "https://leetcode.com/problems/valid-anagram",
         "topics": [
           "Hash Table",
@@ -267,7 +268,7 @@
         "id": 10,
         "title": "Longest Substring Without Repeating Characters",
         "difficulty": "Medium",
-        "frequency": 70,
+        "frequency": 48,
         "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters",
         "topics": [
           "Hash Table",
@@ -277,23 +278,24 @@
       },
       {
         "id": 11,
-        "title": "Min Stack",
-        "difficulty": "Medium",
-        "frequency": 70,
-        "url": "https://leetcode.com/problems/min-stack",
+        "title": "Best Time to Buy and Sell Stock",
+        "difficulty": "Easy",
+        "frequency": 42,
+        "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock",
         "topics": [
-          "Stack",
-          "Design"
+          "Array",
+          "Dynamic Programming"
         ]
       },
       {
         "id": 12,
-        "title": "Department Highest Salary",
-        "difficulty": "Medium",
-        "frequency": 70,
-        "url": "https://leetcode.com/problems/department-highest-salary",
+        "title": "Two Sum",
+        "difficulty": "Easy",
+        "frequency": 36,
+        "url": "https://leetcode.com/problems/two-sum",
         "topics": [
-          "Database"
+          "Array",
+          "Hash Table"
         ]
       }
     ]

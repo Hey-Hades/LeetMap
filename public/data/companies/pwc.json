@@ -2,7 +2,7 @@
   "name": "Pwc",
   "slug": "Pwc",
   "dataKey": "pwc",
-  "updatedAt": "2026-12-20T02:54:41.696Z",
+  "updatedAt": "2026-12-27T03:32:35.068Z",
   "problems": {
     "1. Thirty Days.csv": [],
     "2. Three Months.csv": [],
@@ -10,9 +10,20 @@
     "4. More Than Six Months.csv": [
       {
         "id": 1,
-        "title": "Two Sum",
+        "title": "Valid Palindrome",
         "difficulty": "Easy",
         "frequency": 100,
+        "url": "https://leetcode.com/problems/valid-palindrome",
+        "topics": [
+          "Two Pointers",
+          "String"
+        ]
+      },
+      {
+        "id": 2,
+        "title": "Two Sum",
+        "difficulty": "Easy",
+        "frequency": 97,
         "url": "https://leetcode.com/problems/two-sum",
         "topics": [
           "Array",
@@ -20,10 +31,10 @@
         ]
       },
       {
-        "id": 2,
+        "id": 3,
         "title": "Longest Common Prefix",
         "difficulty": "Easy",
-        "frequency": 84,
+        "frequency": 73,
         "url": "https://leetcode.com/problems/longest-common-prefix",
         "topics": [
           "Array",
@@ -32,25 +43,14 @@
         ]
       },
       {
-        "id": 3,
+        "id": 4,
         "title": "Roman to Integer",
         "difficulty": "Easy",
-        "frequency": 74,
+        "frequency": 71,
         "url": "https://leetcode.com/problems/roman-to-integer",
         "topics": [
           "Hash Table",
           "Math",
-          "String"
-        ]
-      },
-      {
-        "id": 4,
-        "title": "Valid Palindrome",
-        "difficulty": "Easy",
-        "frequency": 74,
-        "url": "https://leetcode.com/problems/valid-palindrome",
-        "topics": [
-          "Two Pointers",
           "String"
         ]
       }
@@ -58,44 +58,9 @@
     "5. All.csv": [
       {
         "id": 1,
-        "title": "Two Sum",
-        "difficulty": "Easy",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/two-sum",
-        "topics": [
-          "Array",
-          "Hash Table"
-        ]
-      },
-      {
-        "id": 2,
-        "title": "Longest Common Prefix",
-        "difficulty": "Easy",
-        "frequency": 83,
-        "url": "https://leetcode.com/problems/longest-common-prefix",
-        "topics": [
-          "Array",
-          "String",
-          "Trie"
-        ]
-      },
-      {
-        "id": 3,
-        "title": "Roman to Integer",
-        "difficulty": "Easy",
-        "frequency": 73,
-        "url": "https://leetcode.com/problems/roman-to-integer",
-        "topics": [
-          "Hash Table",
-          "Math",
-          "String"
-        ]
-      },
-      {
-        "id": 4,
         "title": "Next Permutation",
         "difficulty": "Medium",
-        "frequency": 73,
+        "frequency": 100,
         "url": "https://leetcode.com/problems/next-permutation",
         "topics": [
           "Array",
@@ -103,22 +68,10 @@
         ]
       },
       {
-        "id": 5,
-        "title": "Longest Substring Without Repeating Characters",
-        "difficulty": "Medium",
-        "frequency": 73,
-        "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters",
-        "topics": [
-          "Hash Table",
-          "String",
-          "Sliding Window"
-        ]
-      },
-      {
-        "id": 6,
+        "id": 2,
         "title": "Valid Parenthesis String",
         "difficulty": "Medium",
-        "frequency": 73,
+        "frequency": 100,
         "url": "https://leetcode.com/problems/valid-parenthesis-string",
         "topics": [
           "String",
@@ -129,13 +82,60 @@
         ]
       },
       {
-        "id": 7,
+        "id": 3,
         "title": "Valid Palindrome",
         "difficulty": "Easy",
-        "frequency": 73,
+        "frequency": 98,
         "url": "https://leetcode.com/problems/valid-palindrome",
         "topics": [
           "Two Pointers",
+          "String"
+        ]
+      },
+      {
+        "id": 4,
+        "title": "Two Sum",
+        "difficulty": "Easy",
+        "frequency": 94,
+        "url": "https://leetcode.com/problems/two-sum",
+        "topics": [
+          "Array",
+          "Hash Table"
+        ]
+      },
+      {
+        "id": 5,
+        "title": "Longest Substring Without Repeating Characters",
+        "difficulty": "Medium",
+        "frequency": 85,
+        "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters",
+        "topics": [
+          "Hash Table",
+          "String",
+          "Sliding Window"
+        ]
+      },
+      {
+        "id": 6,
+        "title": "Longest Common Prefix",
+        "difficulty": "Easy",
+        "frequency": 69,
+        "url": "https://leetcode.com/problems/longest-common-prefix",
+        "topics": [
+          "Array",
+          "String",
+          "Trie"
+        ]
+      },
+      {
+        "id": 7,
+        "title": "Roman to Integer",
+        "difficulty": "Easy",
+        "frequency": 67,
+        "url": "https://leetcode.com/problems/roman-to-integer",
+        "topics": [
+          "Hash Table",
+          "Math",
           "String"
         ]
       }

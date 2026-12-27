@@ -2,7 +2,7 @@
   "name": "Cohesity",
   "slug": "Cohesity",
   "dataKey": "cohesity",
-  "updatedAt": "2026-12-20T02:54:41.579Z",
+  "updatedAt": "2026-12-27T03:32:34.871Z",
   "problems": {
     "1. Thirty Days.csv": [],
     "2. Three Months.csv": [],
@@ -10,46 +10,6 @@
     "4. More Than Six Months.csv": [
       {
         "id": 1,
-        "title": "Find Median from Data Stream",
-        "difficulty": "Hard",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/find-median-from-data-stream",
-        "topics": [
-          "Two Pointers",
-          "Design",
-          "Sorting",
-          "Heap (Priority Queue)",
-          "Data Stream"
-        ]
-      },
-      {
-        "id": 2,
-        "title": "Search in Rotated Sorted Array",
-        "difficulty": "Medium",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/search-in-rotated-sorted-array",
-        "topics": [
-          "Array",
-          "Binary Search"
-        ]
-      },
-      {
-        "id": 3,
-        "title": "Number of Flowers in Full Bloom",
-        "difficulty": "Hard",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/number-of-flowers-in-full-bloom",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "Binary Search",
-          "Sorting",
-          "Prefix Sum",
-          "Ordered Set"
-        ]
-      },
-      {
-        "id": 4,
         "title": "Merge k Sorted Lists",
         "difficulty": "Hard",
         "frequency": 100,
@@ -63,10 +23,10 @@
         ]
       },
       {
-        "id": 5,
+        "id": 2,
         "title": "Sliding Window Maximum",
         "difficulty": "Hard",
-        "frequency": 100,
+        "frequency": 97,
         "url": "https://leetcode.com/problems/sliding-window-maximum",
         "topics": [
           "Array",
@@ -75,55 +35,81 @@
           "Heap (Priority Queue)",
           "Monotonic Queue",
           "Range Minimum/Maximum Query"
+        ]
+      },
+      {
+        "id": 3,
+        "title": "Find Median from Data Stream",
+        "difficulty": "Hard",
+        "frequency": 92,
+        "url": "https://leetcode.com/problems/find-median-from-data-stream",
+        "topics": [
+          "Two Pointers",
+          "Design",
+          "Sorting",
+          "Heap (Priority Queue)",
+          "Data Stream"
+        ]
+      },
+      {
+        "id": 4,
+        "title": "Search in Rotated Sorted Array",
+        "difficulty": "Medium",
+        "frequency": 84,
+        "url": "https://leetcode.com/problems/search-in-rotated-sorted-array",
+        "topics": [
+          "Array",
+          "Binary Search"
+        ]
+      },
+      {
+        "id": 5,
+        "title": "Number of Flowers in Full Bloom",
+        "difficulty": "Hard",
+        "frequency": 64,
+        "url": "https://leetcode.com/problems/number-of-flowers-in-full-bloom",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "Binary Search",
+          "Sorting",
+          "Prefix Sum",
+          "Ordered Set"
         ]
       }
     ],
     "5. All.csv": [
       {
         "id": 1,
-        "title": "Find Median from Data Stream",
-        "difficulty": "Hard",
+        "title": "Word Search",
+        "difficulty": "Medium",
         "frequency": 100,
-        "url": "https://leetcode.com/problems/find-median-from-data-stream",
+        "url": "https://leetcode.com/problems/word-search",
         "topics": [
-          "Two Pointers",
-          "Design",
-          "Sorting",
-          "Heap (Priority Queue)",
-          "Data Stream"
+          "Array",
+          "String",
+          "Backtracking",
+          "Depth-First Search",
+          "Matrix"
         ]
       },
       {
         "id": 2,
-        "title": "Number of Flowers in Full Bloom",
+        "title": "Minimum Window Substring",
         "difficulty": "Hard",
         "frequency": 100,
-        "url": "https://leetcode.com/problems/number-of-flowers-in-full-bloom",
+        "url": "https://leetcode.com/problems/minimum-window-substring",
         "topics": [
-          "Array",
           "Hash Table",
-          "Binary Search",
-          "Sorting",
-          "Prefix Sum",
-          "Ordered Set"
+          "String",
+          "Sliding Window"
         ]
       },
       {
         "id": 3,
-        "title": "Search in Rotated Sorted Array",
-        "difficulty": "Medium",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/search-in-rotated-sorted-array",
-        "topics": [
-          "Array",
-          "Binary Search"
-        ]
-      },
-      {
-        "id": 4,
         "title": "Merge k Sorted Lists",
         "difficulty": "Hard",
-        "frequency": 100,
+        "frequency": 90,
         "url": "https://leetcode.com/problems/merge-k-sorted-lists",
         "topics": [
           "Linked List",
@@ -134,10 +120,10 @@
         ]
       },
       {
-        "id": 5,
+        "id": 4,
         "title": "Sliding Window Maximum",
         "difficulty": "Hard",
-        "frequency": 100,
+        "frequency": 87,
         "url": "https://leetcode.com/problems/sliding-window-maximum",
         "topics": [
           "Array",
@@ -146,6 +132,46 @@
           "Heap (Priority Queue)",
           "Monotonic Queue",
           "Range Minimum/Maximum Query"
+        ]
+      },
+      {
+        "id": 5,
+        "title": "Find Median from Data Stream",
+        "difficulty": "Hard",
+        "frequency": 83,
+        "url": "https://leetcode.com/problems/find-median-from-data-stream",
+        "topics": [
+          "Two Pointers",
+          "Design",
+          "Sorting",
+          "Heap (Priority Queue)",
+          "Data Stream"
+        ]
+      },
+      {
+        "id": 6,
+        "title": "Search in Rotated Sorted Array",
+        "difficulty": "Medium",
+        "frequency": 75,
+        "url": "https://leetcode.com/problems/search-in-rotated-sorted-array",
+        "topics": [
+          "Array",
+          "Binary Search"
+        ]
+      },
+      {
+        "id": 7,
+        "title": "Number of Flowers in Full Bloom",
+        "difficulty": "Hard",
+        "frequency": 56,
+        "url": "https://leetcode.com/problems/number-of-flowers-in-full-bloom",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "Binary Search",
+          "Sorting",
+          "Prefix Sum",
+          "Ordered Set"
         ]
       }
     ]

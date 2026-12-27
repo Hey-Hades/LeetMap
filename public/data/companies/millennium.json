@@ -2,7 +2,7 @@
   "name": "Millennium",
   "slug": "Millennium",
   "dataKey": "millennium",
-  "updatedAt": "2026-12-20T02:54:41.678Z",
+  "updatedAt": "2026-12-27T03:32:35.024Z",
   "problems": {
     "1. Thirty Days.csv": [],
     "2. Three Months.csv": [],
@@ -10,31 +10,9 @@
     "4. More Than Six Months.csv": [
       {
         "id": 1,
-        "title": "Best Time to Buy and Sell Stock",
-        "difficulty": "Easy",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock",
-        "topics": [
-          "Array",
-          "Dynamic Programming"
-        ]
-      },
-      {
-        "id": 2,
-        "title": "Count Palindromic Subsequences",
-        "difficulty": "Hard",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/count-palindromic-subsequences",
-        "topics": [
-          "String",
-          "Dynamic Programming"
-        ]
-      },
-      {
-        "id": 3,
         "title": "Merge Intervals",
         "difficulty": "Medium",
-        "frequency": 87,
+        "frequency": 100,
         "url": "https://leetcode.com/problems/merge-intervals",
         "topics": [
           "Array",
@@ -43,10 +21,32 @@
         ]
       },
       {
+        "id": 2,
+        "title": "Best Time to Buy and Sell Stock",
+        "difficulty": "Easy",
+        "frequency": 99,
+        "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock",
+        "topics": [
+          "Array",
+          "Dynamic Programming"
+        ]
+      },
+      {
+        "id": 3,
+        "title": "Count Palindromic Subsequences",
+        "difficulty": "Hard",
+        "frequency": 99,
+        "url": "https://leetcode.com/problems/count-palindromic-subsequences",
+        "topics": [
+          "String",
+          "Dynamic Programming"
+        ]
+      },
+      {
         "id": 4,
         "title": "Collect Coins in a Tree",
         "difficulty": "Hard",
-        "frequency": 87,
+        "frequency": 99,
         "url": "https://leetcode.com/problems/collect-coins-in-a-tree",
         "topics": [
           "Array",
@@ -57,9 +57,47 @@
       },
       {
         "id": 5,
+        "title": "Group Anagrams",
+        "difficulty": "Medium",
+        "frequency": 95,
+        "url": "https://leetcode.com/problems/group-anagrams",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "String",
+          "Sorting"
+        ]
+      },
+      {
+        "id": 6,
+        "title": "Validate Binary Search Tree",
+        "difficulty": "Medium",
+        "frequency": 91,
+        "url": "https://leetcode.com/problems/validate-binary-search-tree",
+        "topics": [
+          "Tree",
+          "Depth-First Search",
+          "Binary Search Tree",
+          "Binary Tree"
+        ]
+      },
+      {
+        "id": 7,
+        "title": "Path Sum III",
+        "difficulty": "Medium",
+        "frequency": 84,
+        "url": "https://leetcode.com/problems/path-sum-iii",
+        "topics": [
+          "Tree",
+          "Depth-First Search",
+          "Binary Tree"
+        ]
+      },
+      {
+        "id": 8,
         "title": "Remove Invalid Parentheses",
         "difficulty": "Hard",
-        "frequency": 76,
+        "frequency": 83,
         "url": "https://leetcode.com/problems/remove-invalid-parentheses",
         "topics": [
           "String",
@@ -68,10 +106,10 @@
         ]
       },
       {
-        "id": 6,
+        "id": 9,
         "title": "Word Break",
         "difficulty": "Medium",
-        "frequency": 76,
+        "frequency": 82,
         "url": "https://leetcode.com/problems/word-break",
         "topics": [
           "Array",
@@ -84,50 +122,38 @@
         ]
       },
       {
-        "id": 7,
-        "title": "Path Sum III",
-        "difficulty": "Medium",
-        "frequency": 76,
-        "url": "https://leetcode.com/problems/path-sum-iii",
+        "id": 10,
+        "title": "Find Median from Data Stream",
+        "difficulty": "Hard",
+        "frequency": 79,
+        "url": "https://leetcode.com/problems/find-median-from-data-stream",
         "topics": [
-          "Tree",
-          "Depth-First Search",
-          "Binary Tree"
-        ]
-      },
-      {
-        "id": 8,
-        "title": "Validate Binary Search Tree",
-        "difficulty": "Medium",
-        "frequency": 76,
-        "url": "https://leetcode.com/problems/validate-binary-search-tree",
-        "topics": [
-          "Tree",
-          "Depth-First Search",
-          "Binary Search Tree",
-          "Binary Tree"
-        ]
-      },
-      {
-        "id": 9,
-        "title": "Group Anagrams",
-        "difficulty": "Medium",
-        "frequency": 76,
-        "url": "https://leetcode.com/problems/group-anagrams",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "String",
-          "Sorting"
+          "Two Pointers",
+          "Design",
+          "Sorting",
+          "Heap (Priority Queue)",
+          "Data Stream"
         ]
       }
     ],
     "5. All.csv": [
       {
         "id": 1,
+        "title": "Merge Intervals",
+        "difficulty": "Medium",
+        "frequency": 100,
+        "url": "https://leetcode.com/problems/merge-intervals",
+        "topics": [
+          "Array",
+          "Sorting",
+          "Quicksort"
+        ]
+      },
+      {
+        "id": 2,
         "title": "Best Time to Buy and Sell Stock",
         "difficulty": "Easy",
-        "frequency": 100,
+        "frequency": 99,
         "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock",
         "topics": [
           "Array",
@@ -135,10 +161,10 @@
         ]
       },
       {
-        "id": 2,
+        "id": 3,
         "title": "Count Palindromic Subsequences",
         "difficulty": "Hard",
-        "frequency": 100,
+        "frequency": 99,
         "url": "https://leetcode.com/problems/count-palindromic-subsequences",
         "topics": [
           "String",
@@ -146,10 +172,10 @@
         ]
       },
       {
-        "id": 3,
+        "id": 4,
         "title": "Collect Coins in a Tree",
         "difficulty": "Hard",
-        "frequency": 87,
+        "frequency": 99,
         "url": "https://leetcode.com/problems/collect-coins-in-a-tree",
         "topics": [
           "Array",
@@ -159,22 +185,48 @@
         ]
       },
       {
-        "id": 4,
-        "title": "Merge Intervals",
+        "id": 5,
+        "title": "Group Anagrams",
         "difficulty": "Medium",
-        "frequency": 87,
-        "url": "https://leetcode.com/problems/merge-intervals",
+        "frequency": 95,
+        "url": "https://leetcode.com/problems/group-anagrams",
         "topics": [
           "Array",
-          "Sorting",
-          "Quicksort"
+          "Hash Table",
+          "String",
+          "Sorting"
         ]
       },
       {
-        "id": 5,
+        "id": 6,
+        "title": "Validate Binary Search Tree",
+        "difficulty": "Medium",
+        "frequency": 91,
+        "url": "https://leetcode.com/problems/validate-binary-search-tree",
+        "topics": [
+          "Tree",
+          "Depth-First Search",
+          "Binary Search Tree",
+          "Binary Tree"
+        ]
+      },
+      {
+        "id": 7,
+        "title": "Path Sum III",
+        "difficulty": "Medium",
+        "frequency": 83,
+        "url": "https://leetcode.com/problems/path-sum-iii",
+        "topics": [
+          "Tree",
+          "Depth-First Search",
+          "Binary Tree"
+        ]
+      },
+      {
+        "id": 8,
         "title": "Remove Invalid Parentheses",
         "difficulty": "Hard",
-        "frequency": 76,
+        "frequency": 82,
         "url": "https://leetcode.com/problems/remove-invalid-parentheses",
         "topics": [
           "String",
@@ -183,10 +235,10 @@
         ]
       },
       {
-        "id": 6,
+        "id": 9,
         "title": "Word Break",
         "difficulty": "Medium",
-        "frequency": 76,
+        "frequency": 82,
         "url": "https://leetcode.com/problems/word-break",
         "topics": [
           "Array",
@@ -199,54 +251,30 @@
         ]
       },
       {
-        "id": 7,
-        "title": "Path Sum III",
-        "difficulty": "Medium",
-        "frequency": 76,
-        "url": "https://leetcode.com/problems/path-sum-iii",
-        "topics": [
-          "Tree",
-          "Depth-First Search",
-          "Binary Tree"
-        ]
-      },
-      {
-        "id": 8,
-        "title": "Validate Binary Search Tree",
-        "difficulty": "Medium",
-        "frequency": 76,
-        "url": "https://leetcode.com/problems/validate-binary-search-tree",
-        "topics": [
-          "Tree",
-          "Depth-First Search",
-          "Binary Search Tree",
-          "Binary Tree"
-        ]
-      },
-      {
-        "id": 9,
-        "title": "Group Anagrams",
-        "difficulty": "Medium",
-        "frequency": 76,
-        "url": "https://leetcode.com/problems/group-anagrams",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "String",
-          "Sorting"
-        ]
-      },
-      {
         "id": 10,
         "title": "LRU Cache",
         "difficulty": "Medium",
-        "frequency": 76,
+        "frequency": 81,
         "url": "https://leetcode.com/problems/lru-cache",
         "topics": [
           "Hash Table",
           "Linked List",
           "Design",
           "Doubly-Linked List"
+        ]
+      },
+      {
+        "id": 11,
+        "title": "Find Median from Data Stream",
+        "difficulty": "Hard",
+        "frequency": 79,
+        "url": "https://leetcode.com/problems/find-median-from-data-stream",
+        "topics": [
+          "Two Pointers",
+          "Design",
+          "Sorting",
+          "Heap (Priority Queue)",
+          "Data Stream"
         ]
       }
     ]

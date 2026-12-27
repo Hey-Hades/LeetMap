@@ -2,11 +2,35 @@
   "name": "Sigmoid",
   "slug": "Sigmoid",
   "dataKey": "sigmoid",
-  "updatedAt": "2026-12-20T02:54:41.704Z",
+  "updatedAt": "2026-12-27T03:32:35.084Z",
   "problems": {
     "1. Thirty Days.csv": [],
-    "2. Three Months.csv": [],
-    "3. Six Months.csv": [],
+    "2. Three Months.csv": [
+      {
+        "id": 1,
+        "title": "Two Sum",
+        "difficulty": "Easy",
+        "frequency": 100,
+        "url": "https://leetcode.com/problems/two-sum",
+        "topics": [
+          "Array",
+          "Hash Table"
+        ]
+      }
+    ],
+    "3. Six Months.csv": [
+      {
+        "id": 1,
+        "title": "Two Sum",
+        "difficulty": "Easy",
+        "frequency": 100,
+        "url": "https://leetcode.com/problems/two-sum",
+        "topics": [
+          "Array",
+          "Hash Table"
+        ]
+      }
+    ],
     "4. More Than Six Months.csv": [
       {
         "id": 1,
@@ -23,7 +47,7 @@
         "id": 2,
         "title": "Binary Tree Zigzag Level Order Traversal",
         "difficulty": "Medium",
-        "frequency": 88,
+        "frequency": 85,
         "url": "https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal",
         "topics": [
           "Tree",
@@ -33,93 +57,9 @@
       },
       {
         "id": 3,
-        "title": "Reverse Nodes in k-Group",
-        "difficulty": "Hard",
-        "frequency": 88,
-        "url": "https://leetcode.com/problems/reverse-nodes-in-k-group",
-        "topics": [
-          "Linked List",
-          "Recursion"
-        ]
-      },
-      {
-        "id": 4,
-        "title": "Boats to Save People",
-        "difficulty": "Medium",
-        "frequency": 88,
-        "url": "https://leetcode.com/problems/boats-to-save-people",
-        "topics": [
-          "Array",
-          "Two Pointers",
-          "Greedy",
-          "Sorting",
-          "Timsort"
-        ]
-      },
-      {
-        "id": 5,
-        "title": "Min Stack",
-        "difficulty": "Medium",
-        "frequency": 88,
-        "url": "https://leetcode.com/problems/min-stack",
-        "topics": [
-          "Stack",
-          "Design"
-        ]
-      },
-      {
-        "id": 6,
-        "title": "Best Time to Buy and Sell Stock II",
-        "difficulty": "Medium",
-        "frequency": 88,
-        "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii",
-        "topics": [
-          "Array",
-          "Dynamic Programming",
-          "Greedy"
-        ]
-      },
-      {
-        "id": 7,
-        "title": "Move Zeroes",
-        "difficulty": "Easy",
-        "frequency": 88,
-        "url": "https://leetcode.com/problems/move-zeroes",
-        "topics": [
-          "Array",
-          "Two Pointers"
-        ]
-      },
-      {
-        "id": 8,
-        "title": "Rotting Oranges",
-        "difficulty": "Medium",
-        "frequency": 88,
-        "url": "https://leetcode.com/problems/rotting-oranges",
-        "topics": [
-          "Array",
-          "Breadth-First Search",
-          "Matrix"
-        ]
-      },
-      {
-        "id": 9,
-        "title": "Group Anagrams",
-        "difficulty": "Medium",
-        "frequency": 88,
-        "url": "https://leetcode.com/problems/group-anagrams",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "String",
-          "Sorting"
-        ]
-      },
-      {
-        "id": 10,
         "title": "Number of Islands",
         "difficulty": "Medium",
-        "frequency": 88,
+        "frequency": 84,
         "url": "https://leetcode.com/problems/number-of-islands",
         "topics": [
           "Array",
@@ -130,22 +70,10 @@
         ]
       },
       {
-        "id": 11,
-        "title": "Next Greater Element II",
-        "difficulty": "Medium",
-        "frequency": 88,
-        "url": "https://leetcode.com/problems/next-greater-element-ii",
-        "topics": [
-          "Array",
-          "Stack",
-          "Monotonic Stack"
-        ]
-      },
-      {
-        "id": 12,
+        "id": 4,
         "title": "Trapping Rain Water",
         "difficulty": "Hard",
-        "frequency": 88,
+        "frequency": 79,
         "url": "https://leetcode.com/problems/trapping-rain-water",
         "topics": [
           "Array",
@@ -156,69 +84,10 @@
         ]
       },
       {
-        "id": 13,
-        "title": "Longest Common Prefix",
-        "difficulty": "Easy",
-        "frequency": 88,
-        "url": "https://leetcode.com/problems/longest-common-prefix",
-        "topics": [
-          "Array",
-          "String",
-          "Trie"
-        ]
-      }
-    ],
-    "5. All.csv": [
-      {
-        "id": 1,
-        "title": "Best Time to Buy and Sell Stock",
-        "difficulty": "Easy",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock",
-        "topics": [
-          "Array",
-          "Dynamic Programming"
-        ]
-      },
-      {
-        "id": 2,
-        "title": "Move Zeroes",
-        "difficulty": "Easy",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/move-zeroes",
-        "topics": [
-          "Array",
-          "Two Pointers"
-        ]
-      },
-      {
-        "id": 3,
-        "title": "Binary Tree Zigzag Level Order Traversal",
-        "difficulty": "Medium",
-        "frequency": 87,
-        "url": "https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal",
-        "topics": [
-          "Tree",
-          "Breadth-First Search",
-          "Binary Tree"
-        ]
-      },
-      {
-        "id": 4,
-        "title": "Reverse Nodes in k-Group",
-        "difficulty": "Hard",
-        "frequency": 87,
-        "url": "https://leetcode.com/problems/reverse-nodes-in-k-group",
-        "topics": [
-          "Linked List",
-          "Recursion"
-        ]
-      },
-      {
         "id": 5,
         "title": "Boats to Save People",
         "difficulty": "Medium",
-        "frequency": 87,
+        "frequency": 75,
         "url": "https://leetcode.com/problems/boats-to-save-people",
         "topics": [
           "Array",
@@ -230,45 +99,9 @@
       },
       {
         "id": 6,
-        "title": "Min Stack",
-        "difficulty": "Medium",
-        "frequency": 87,
-        "url": "https://leetcode.com/problems/min-stack",
-        "topics": [
-          "Stack",
-          "Design"
-        ]
-      },
-      {
-        "id": 7,
-        "title": "Best Time to Buy and Sell Stock II",
-        "difficulty": "Medium",
-        "frequency": 87,
-        "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii",
-        "topics": [
-          "Array",
-          "Dynamic Programming",
-          "Greedy"
-        ]
-      },
-      {
-        "id": 8,
-        "title": "Group Anagrams",
-        "difficulty": "Medium",
-        "frequency": 87,
-        "url": "https://leetcode.com/problems/group-anagrams",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "String",
-          "Sorting"
-        ]
-      },
-      {
-        "id": 9,
         "title": "Longest Common Prefix",
         "difficulty": "Easy",
-        "frequency": 87,
+        "frequency": 73,
         "url": "https://leetcode.com/problems/longest-common-prefix",
         "topics": [
           "Array",
@@ -277,48 +110,71 @@
         ]
       },
       {
-        "id": 10,
-        "title": "Rotting Oranges",
-        "difficulty": "Medium",
-        "frequency": 87,
-        "url": "https://leetcode.com/problems/rotting-oranges",
+        "id": 7,
+        "title": "Move Zeroes",
+        "difficulty": "Easy",
+        "frequency": 64,
+        "url": "https://leetcode.com/problems/move-zeroes",
         "topics": [
           "Array",
-          "Breadth-First Search",
-          "Matrix"
+          "Two Pointers"
+        ]
+      }
+    ],
+    "5. All.csv": [
+      {
+        "id": 1,
+        "title": "Two Sum",
+        "difficulty": "Easy",
+        "frequency": 100,
+        "url": "https://leetcode.com/problems/two-sum",
+        "topics": [
+          "Array",
+          "Hash Table"
         ]
       },
       {
-        "id": 11,
-        "title": "Number of Islands",
-        "difficulty": "Medium",
-        "frequency": 87,
-        "url": "https://leetcode.com/problems/number-of-islands",
+        "id": 2,
+        "title": "Best Time to Buy and Sell Stock",
+        "difficulty": "Easy",
+        "frequency": 92,
+        "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock",
         "topics": [
           "Array",
-          "Depth-First Search",
-          "Breadth-First Search",
-          "Union-Find",
-          "Matrix"
+          "Dynamic Programming"
         ]
       },
       {
-        "id": 12,
-        "title": "Next Greater Element II",
+        "id": 3,
+        "title": "Binary Tree Zigzag Level Order Traversal",
         "difficulty": "Medium",
-        "frequency": 87,
-        "url": "https://leetcode.com/problems/next-greater-element-ii",
+        "frequency": 86,
+        "url": "https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal",
+        "topics": [
+          "Tree",
+          "Breadth-First Search",
+          "Binary Tree"
+        ]
+      },
+      {
+        "id": 4,
+        "title": "Trapping Rain Water",
+        "difficulty": "Hard",
+        "frequency": 82,
+        "url": "https://leetcode.com/problems/trapping-rain-water",
         "topics": [
           "Array",
+          "Two Pointers",
+          "Dynamic Programming",
           "Stack",
           "Monotonic Stack"
         ]
       },
       {
-        "id": 13,
+        "id": 5,
         "title": "Merge Intervals",
         "difficulty": "Medium",
-        "frequency": 87,
+        "frequency": 76,
         "url": "https://leetcode.com/problems/merge-intervals",
         "topics": [
           "Array",
@@ -327,29 +183,66 @@
         ]
       },
       {
-        "id": 14,
-        "title": "Trapping Rain Water",
-        "difficulty": "Hard",
-        "frequency": 87,
-        "url": "https://leetcode.com/problems/trapping-rain-water",
-        "topics": [
-          "Array",
-          "Two Pointers",
-          "Dynamic Programming",
-          "Stack",
-          "Monotonic Stack"
-        ]
-      },
-      {
-        "id": 15,
+        "id": 6,
         "title": "Longest Substring Without Repeating Characters",
         "difficulty": "Medium",
-        "frequency": 87,
+        "frequency": 75,
         "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters",
         "topics": [
           "Hash Table",
           "String",
           "Sliding Window"
+        ]
+      },
+      {
+        "id": 7,
+        "title": "Number of Islands",
+        "difficulty": "Medium",
+        "frequency": 64,
+        "url": "https://leetcode.com/problems/number-of-islands",
+        "topics": [
+          "Array",
+          "Depth-First Search",
+          "Breadth-First Search",
+          "Union-Find",
+          "Matrix"
+        ]
+      },
+      {
+        "id": 8,
+        "title": "Boats to Save People",
+        "difficulty": "Medium",
+        "frequency": 56,
+        "url": "https://leetcode.com/problems/boats-to-save-people",
+        "topics": [
+          "Array",
+          "Two Pointers",
+          "Greedy",
+          "Sorting",
+          "Timsort"
+        ]
+      },
+      {
+        "id": 9,
+        "title": "Longest Common Prefix",
+        "difficulty": "Easy",
+        "frequency": 55,
+        "url": "https://leetcode.com/problems/longest-common-prefix",
+        "topics": [
+          "Array",
+          "String",
+          "Trie"
+        ]
+      },
+      {
+        "id": 10,
+        "title": "Move Zeroes",
+        "difficulty": "Easy",
+        "frequency": 46,
+        "url": "https://leetcode.com/problems/move-zeroes",
+        "topics": [
+          "Array",
+          "Two Pointers"
         ]
       }
     ]

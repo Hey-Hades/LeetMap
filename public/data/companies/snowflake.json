@@ -2,15 +2,38 @@
   "name": "Snowflake",
   "slug": "Snowflake",
   "dataKey": "snowflake",
-  "updatedAt": "2026-12-20T02:54:41.705Z",
+  "updatedAt": "2026-12-27T03:32:35.088Z",
   "problems": {
     "1. Thirty Days.csv": [],
     "2. Three Months.csv": [
       {
         "id": 1,
-        "title": "Parallel Courses III",
+        "title": "Minimum Window Substring",
         "difficulty": "Hard",
         "frequency": 100,
+        "url": "https://leetcode.com/problems/minimum-window-substring",
+        "topics": [
+          "Hash Table",
+          "String",
+          "Sliding Window"
+        ]
+      },
+      {
+        "id": 2,
+        "title": "Count Vowel Substrings of a String",
+        "difficulty": "Easy",
+        "frequency": 99,
+        "url": "https://leetcode.com/problems/count-vowel-substrings-of-a-string",
+        "topics": [
+          "Hash Table",
+          "String"
+        ]
+      },
+      {
+        "id": 3,
+        "title": "Parallel Courses III",
+        "difficulty": "Hard",
+        "frequency": 82,
         "url": "https://leetcode.com/problems/parallel-courses-iii",
         "topics": [
           "Array",
@@ -18,31 +41,6 @@
           "Graph Theory",
           "Topological Sort",
           "Directed Acyclic Graph"
-        ]
-      },
-      {
-        "id": 2,
-        "title": "Calculate Amount Paid in Taxes",
-        "difficulty": "Easy",
-        "frequency": 89,
-        "url": "https://leetcode.com/problems/calculate-amount-paid-in-taxes",
-        "topics": [
-          "Array",
-          "Simulation"
-        ]
-      },
-      {
-        "id": 3,
-        "title": "Design In-Memory File System",
-        "difficulty": "Hard",
-        "frequency": 89,
-        "url": "https://leetcode.com/problems/design-in-memory-file-system",
-        "topics": [
-          "Hash Table",
-          "String",
-          "Design",
-          "Trie",
-          "Sorting"
         ]
       }
     ],
@@ -65,7 +63,7 @@
         "id": 2,
         "title": "Design In-Memory File System",
         "difficulty": "Hard",
-        "frequency": 79,
+        "frequency": 94,
         "url": "https://leetcode.com/problems/design-in-memory-file-system",
         "topics": [
           "Hash Table",
@@ -77,9 +75,107 @@
       },
       {
         "id": 3,
+        "title": "Min Stack",
+        "difficulty": "Medium",
+        "frequency": 89,
+        "url": "https://leetcode.com/problems/min-stack",
+        "topics": [
+          "Stack",
+          "Design"
+        ]
+      },
+      {
+        "id": 4,
+        "title": "Minimum Window Substring",
+        "difficulty": "Hard",
+        "frequency": 84,
+        "url": "https://leetcode.com/problems/minimum-window-substring",
+        "topics": [
+          "Hash Table",
+          "String",
+          "Sliding Window"
+        ]
+      },
+      {
+        "id": 5,
+        "title": "Time Based Key-Value Store",
+        "difficulty": "Medium",
+        "frequency": 83,
+        "url": "https://leetcode.com/problems/time-based-key-value-store",
+        "topics": [
+          "Hash Table",
+          "String",
+          "Binary Search",
+          "Design"
+        ]
+      },
+      {
+        "id": 6,
+        "title": "Count Vowel Substrings of a String",
+        "difficulty": "Easy",
+        "frequency": 83,
+        "url": "https://leetcode.com/problems/count-vowel-substrings-of-a-string",
+        "topics": [
+          "Hash Table",
+          "String"
+        ]
+      },
+      {
+        "id": 7,
+        "title": "Shortest Distance to a Character",
+        "difficulty": "Easy",
+        "frequency": 82,
+        "url": "https://leetcode.com/problems/shortest-distance-to-a-character",
+        "topics": [
+          "Array",
+          "Two Pointers",
+          "String"
+        ]
+      },
+      {
+        "id": 8,
+        "title": "Sort Colors",
+        "difficulty": "Medium",
+        "frequency": 82,
+        "url": "https://leetcode.com/problems/sort-colors",
+        "topics": [
+          "Array",
+          "Two Pointers",
+          "Sorting",
+          "Quicksort",
+          "Bubble Sort"
+        ]
+      },
+      {
+        "id": 9,
+        "title": "Boundary of Binary Tree",
+        "difficulty": "Medium",
+        "frequency": 80,
+        "url": "https://leetcode.com/problems/boundary-of-binary-tree",
+        "topics": [
+          "Tree",
+          "Depth-First Search",
+          "Binary Tree"
+        ]
+      },
+      {
+        "id": 10,
+        "title": "Happy Number",
+        "difficulty": "Easy",
+        "frequency": 79,
+        "url": "https://leetcode.com/problems/happy-number",
+        "topics": [
+          "Hash Table",
+          "Math",
+          "Two Pointers",
+          "Floyd's Cycle Finding Algorithm"
+        ]
+      },
+      {
+        "id": 11,
         "title": "Trapping Rain Water",
         "difficulty": "Hard",
-        "frequency": 79,
+        "frequency": 73,
         "url": "https://leetcode.com/problems/trapping-rain-water",
         "topics": [
           "Array",
@@ -90,215 +186,50 @@
         ]
       },
       {
-        "id": 4,
-        "title": "Count Vowel Substrings of a String",
-        "difficulty": "Easy",
-        "frequency": 79,
-        "url": "https://leetcode.com/problems/count-vowel-substrings-of-a-string",
-        "topics": [
-          "Hash Table",
-          "String"
-        ]
-      },
-      {
-        "id": 5,
+        "id": 12,
         "title": "Calculate Amount Paid in Taxes",
         "difficulty": "Easy",
-        "frequency": 79,
+        "frequency": 61,
         "url": "https://leetcode.com/problems/calculate-amount-paid-in-taxes",
         "topics": [
           "Array",
           "Simulation"
-        ]
-      },
-      {
-        "id": 6,
-        "title": "Happy Number",
-        "difficulty": "Easy",
-        "frequency": 72,
-        "url": "https://leetcode.com/problems/happy-number",
-        "topics": [
-          "Hash Table",
-          "Math",
-          "Two Pointers",
-          "Floyd's Cycle Finding Algorithm"
-        ]
-      },
-      {
-        "id": 7,
-        "title": "Throne Inheritance",
-        "difficulty": "Medium",
-        "frequency": 72,
-        "url": "https://leetcode.com/problems/throne-inheritance",
-        "topics": [
-          "Hash Table",
-          "Tree",
-          "Depth-First Search",
-          "Design"
-        ]
-      },
-      {
-        "id": 8,
-        "title": "Shortest Word Distance",
-        "difficulty": "Easy",
-        "frequency": 63,
-        "url": "https://leetcode.com/problems/shortest-word-distance",
-        "topics": [
-          "Array",
-          "String"
-        ]
-      },
-      {
-        "id": 9,
-        "title": "Step-By-Step Directions From a Binary Tree Node to Another",
-        "difficulty": "Medium",
-        "frequency": 63,
-        "url": "https://leetcode.com/problems/step-by-step-directions-from-a-binary-tree-node-to-another",
-        "topics": [
-          "String",
-          "Tree",
-          "Depth-First Search",
-          "Binary Tree",
-          "Binary Lifting",
-          "Lowest Common Ancestor"
-        ]
-      },
-      {
-        "id": 10,
-        "title": "Most Frequent IDs",
-        "difficulty": "Medium",
-        "frequency": 63,
-        "url": "https://leetcode.com/problems/most-frequent-ids",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "Heap (Priority Queue)",
-          "Ordered Set"
-        ]
-      },
-      {
-        "id": 11,
-        "title": "Construct Quad Tree",
-        "difficulty": "Medium",
-        "frequency": 63,
-        "url": "https://leetcode.com/problems/construct-quad-tree",
-        "topics": [
-          "Array",
-          "Divide and Conquer",
-          "Tree",
-          "Matrix"
-        ]
-      },
-      {
-        "id": 12,
-        "title": "Top K Frequent Elements",
-        "difficulty": "Medium",
-        "frequency": 63,
-        "url": "https://leetcode.com/problems/top-k-frequent-elements",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "Divide and Conquer",
-          "Sorting",
-          "Heap (Priority Queue)",
-          "Bucket Sort",
-          "Counting",
-          "Quickselect"
-        ]
-      },
-      {
-        "id": 13,
-        "title": "Count Nodes Equal to Average of Subtree",
-        "difficulty": "Medium",
-        "frequency": 63,
-        "url": "https://leetcode.com/problems/count-nodes-equal-to-average-of-subtree",
-        "topics": [
-          "Tree",
-          "Depth-First Search",
-          "Binary Tree"
-        ]
-      },
-      {
-        "id": 14,
-        "title": "Course Schedule",
-        "difficulty": "Medium",
-        "frequency": 63,
-        "url": "https://leetcode.com/problems/course-schedule",
-        "topics": [
-          "Depth-First Search",
-          "Breadth-First Search",
-          "Graph Theory",
-          "Topological Sort",
-          "Directed Acyclic Graph"
-        ]
-      },
-      {
-        "id": 15,
-        "title": "Min Stack",
-        "difficulty": "Medium",
-        "frequency": 63,
-        "url": "https://leetcode.com/problems/min-stack",
-        "topics": [
-          "Stack",
-          "Design"
-        ]
-      },
-      {
-        "id": 16,
-        "title": "Boundary of Binary Tree",
-        "difficulty": "Medium",
-        "frequency": 63,
-        "url": "https://leetcode.com/problems/boundary-of-binary-tree",
-        "topics": [
-          "Tree",
-          "Depth-First Search",
-          "Binary Tree"
-        ]
-      },
-      {
-        "id": 17,
-        "title": "Simplify Path",
-        "difficulty": "Medium",
-        "frequency": 63,
-        "url": "https://leetcode.com/problems/simplify-path",
-        "topics": [
-          "String",
-          "Stack"
         ]
       }
     ],
     "4. More Than Six Months.csv": [
       {
         "id": 1,
-        "title": "Happy Number",
-        "difficulty": "Easy",
+        "title": "Course Schedule II",
+        "difficulty": "Medium",
         "frequency": 100,
-        "url": "https://leetcode.com/problems/happy-number",
+        "url": "https://leetcode.com/problems/course-schedule-ii",
         "topics": [
-          "Hash Table",
-          "Math",
-          "Two Pointers",
-          "Floyd's Cycle Finding Algorithm"
+          "Depth-First Search",
+          "Breadth-First Search",
+          "Graph Theory",
+          "Topological Sort"
         ]
       },
       {
         "id": 2,
-        "title": "Course Schedule II",
-        "difficulty": "Medium",
+        "title": "Parallel Courses III",
+        "difficulty": "Hard",
         "frequency": 98,
-        "url": "https://leetcode.com/problems/course-schedule-ii",
+        "url": "https://leetcode.com/problems/parallel-courses-iii",
         "topics": [
-          "Depth-First Search",
-          "Breadth-First Search",
+          "Array",
+          "Dynamic Programming",
           "Graph Theory",
-          "Topological Sort"
+          "Topological Sort",
+          "Directed Acyclic Graph"
         ]
       },
       {
         "id": 3,
         "title": "Design In-Memory File System",
         "difficulty": "Hard",
-        "frequency": 95,
+        "frequency": 96,
         "url": "https://leetcode.com/problems/design-in-memory-file-system",
         "topics": [
           "Hash Table",
@@ -310,1051 +241,9 @@
       },
       {
         "id": 4,
-        "title": "Minimum Window Substring",
-        "difficulty": "Hard",
-        "frequency": 93,
-        "url": "https://leetcode.com/problems/minimum-window-substring",
-        "topics": [
-          "Hash Table",
-          "String",
-          "Sliding Window"
-        ]
-      },
-      {
-        "id": 5,
-        "title": "Parallel Courses III",
-        "difficulty": "Hard",
-        "frequency": 92,
-        "url": "https://leetcode.com/problems/parallel-courses-iii",
-        "topics": [
-          "Array",
-          "Dynamic Programming",
-          "Graph Theory",
-          "Topological Sort",
-          "Directed Acyclic Graph"
-        ]
-      },
-      {
-        "id": 6,
-        "title": "Word Search II",
-        "difficulty": "Hard",
-        "frequency": 92,
-        "url": "https://leetcode.com/problems/word-search-ii",
-        "topics": [
-          "Array",
-          "String",
-          "Backtracking",
-          "Trie",
-          "Matrix"
-        ]
-      },
-      {
-        "id": 7,
-        "title": "Painting the Walls",
-        "difficulty": "Hard",
-        "frequency": 85,
-        "url": "https://leetcode.com/problems/painting-the-walls",
-        "topics": [
-          "Array",
-          "Dynamic Programming"
-        ]
-      },
-      {
-        "id": 8,
-        "title": "Find All Anagrams in a String",
-        "difficulty": "Medium",
-        "frequency": 85,
-        "url": "https://leetcode.com/problems/find-all-anagrams-in-a-string",
-        "topics": [
-          "Hash Table",
-          "String",
-          "Sliding Window"
-        ]
-      },
-      {
-        "id": 9,
-        "title": "Step-By-Step Directions From a Binary Tree Node to Another",
-        "difficulty": "Medium",
-        "frequency": 85,
-        "url": "https://leetcode.com/problems/step-by-step-directions-from-a-binary-tree-node-to-another",
-        "topics": [
-          "String",
-          "Tree",
-          "Depth-First Search",
-          "Binary Tree",
-          "Binary Lifting",
-          "Lowest Common Ancestor"
-        ]
-      },
-      {
-        "id": 10,
-        "title": "Throne Inheritance",
-        "difficulty": "Medium",
-        "frequency": 83,
-        "url": "https://leetcode.com/problems/throne-inheritance",
-        "topics": [
-          "Hash Table",
-          "Tree",
-          "Depth-First Search",
-          "Design"
-        ]
-      },
-      {
-        "id": 11,
-        "title": "Maximum Profit in Job Scheduling",
-        "difficulty": "Hard",
-        "frequency": 82,
-        "url": "https://leetcode.com/problems/maximum-profit-in-job-scheduling",
-        "topics": [
-          "Array",
-          "Binary Search",
-          "Dynamic Programming",
-          "Sorting"
-        ]
-      },
-      {
-        "id": 12,
-        "title": "Calculate Amount Paid in Taxes",
-        "difficulty": "Easy",
-        "frequency": 82,
-        "url": "https://leetcode.com/problems/calculate-amount-paid-in-taxes",
-        "topics": [
-          "Array",
-          "Simulation"
-        ]
-      },
-      {
-        "id": 13,
-        "title": "Trapping Rain Water",
-        "difficulty": "Hard",
-        "frequency": 82,
-        "url": "https://leetcode.com/problems/trapping-rain-water",
-        "topics": [
-          "Array",
-          "Two Pointers",
-          "Dynamic Programming",
-          "Stack",
-          "Monotonic Stack"
-        ]
-      },
-      {
-        "id": 14,
-        "title": "Merge k Sorted Lists",
-        "difficulty": "Hard",
-        "frequency": 72,
-        "url": "https://leetcode.com/problems/merge-k-sorted-lists",
-        "topics": [
-          "Linked List",
-          "Divide and Conquer",
-          "Heap (Priority Queue)",
-          "Merge Sort",
-          "Tournament Sort"
-        ]
-      },
-      {
-        "id": 15,
-        "title": "Count Vowel Substrings of a String",
-        "difficulty": "Easy",
-        "frequency": 69,
-        "url": "https://leetcode.com/problems/count-vowel-substrings-of-a-string",
-        "topics": [
-          "Hash Table",
-          "String"
-        ]
-      },
-      {
-        "id": 16,
-        "title": "Course Schedule",
-        "difficulty": "Medium",
-        "frequency": 69,
-        "url": "https://leetcode.com/problems/course-schedule",
-        "topics": [
-          "Depth-First Search",
-          "Breadth-First Search",
-          "Graph Theory",
-          "Topological Sort",
-          "Directed Acyclic Graph"
-        ]
-      },
-      {
-        "id": 17,
-        "title": "Max Area of Island",
-        "difficulty": "Medium",
-        "frequency": 69,
-        "url": "https://leetcode.com/problems/max-area-of-island",
-        "topics": [
-          "Array",
-          "Depth-First Search",
-          "Breadth-First Search",
-          "Union-Find",
-          "Matrix"
-        ]
-      },
-      {
-        "id": 18,
-        "title": "Two Sum",
-        "difficulty": "Easy",
-        "frequency": 69,
-        "url": "https://leetcode.com/problems/two-sum",
-        "topics": [
-          "Array",
-          "Hash Table"
-        ]
-      },
-      {
-        "id": 19,
-        "title": "Parallel Courses",
-        "difficulty": "Medium",
-        "frequency": 69,
-        "url": "https://leetcode.com/problems/parallel-courses",
-        "topics": [
-          "Graph Theory",
-          "Topological Sort",
-          "Directed Acyclic Graph"
-        ]
-      },
-      {
-        "id": 20,
-        "title": "String Transformation",
-        "difficulty": "Hard",
-        "frequency": 66,
-        "url": "https://leetcode.com/problems/string-transformation",
-        "topics": [
-          "Math",
-          "String",
-          "Dynamic Programming",
-          "String Matching"
-        ]
-      },
-      {
-        "id": 21,
-        "title": "Maximum Number of Events That Can Be Attended",
-        "difficulty": "Medium",
-        "frequency": 66,
-        "url": "https://leetcode.com/problems/maximum-number-of-events-that-can-be-attended",
-        "topics": [
-          "Array",
-          "Greedy",
-          "Sorting",
-          "Heap (Priority Queue)"
-        ]
-      },
-      {
-        "id": 22,
-        "title": "Number of Ways to Form a Target String Given a Dictionary",
-        "difficulty": "Hard",
-        "frequency": 62,
-        "url": "https://leetcode.com/problems/number-of-ways-to-form-a-target-string-given-a-dictionary",
-        "topics": [
-          "Array",
-          "String",
-          "Dynamic Programming"
-        ]
-      },
-      {
-        "id": 23,
-        "title": "Basic Calculator",
-        "difficulty": "Hard",
-        "frequency": 62,
-        "url": "https://leetcode.com/problems/basic-calculator",
-        "topics": [
-          "Math",
-          "String",
-          "Stack",
-          "Recursion"
-        ]
-      },
-      {
-        "id": 24,
-        "title": "LRU Cache",
-        "difficulty": "Medium",
-        "frequency": 62,
-        "url": "https://leetcode.com/problems/lru-cache",
-        "topics": [
-          "Hash Table",
-          "Linked List",
-          "Design",
-          "Doubly-Linked List"
-        ]
-      },
-      {
-        "id": 25,
-        "title": "Time Based Key-Value Store",
-        "difficulty": "Medium",
-        "frequency": 62,
-        "url": "https://leetcode.com/problems/time-based-key-value-store",
-        "topics": [
-          "Hash Table",
-          "String",
-          "Binary Search",
-          "Design"
-        ]
-      },
-      {
-        "id": 26,
-        "title": "Copy List with Random Pointer",
-        "difficulty": "Medium",
-        "frequency": 62,
-        "url": "https://leetcode.com/problems/copy-list-with-random-pointer",
-        "topics": [
-          "Hash Table",
-          "Linked List"
-        ]
-      },
-      {
-        "id": 27,
-        "title": "Top K Frequent Elements",
-        "difficulty": "Medium",
-        "frequency": 62,
-        "url": "https://leetcode.com/problems/top-k-frequent-elements",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "Divide and Conquer",
-          "Sorting",
-          "Heap (Priority Queue)",
-          "Bucket Sort",
-          "Counting",
-          "Quickselect"
-        ]
-      },
-      {
-        "id": 28,
-        "title": "Remove Sub-Folders from the Filesystem",
-        "difficulty": "Medium",
-        "frequency": 62,
-        "url": "https://leetcode.com/problems/remove-sub-folders-from-the-filesystem",
-        "topics": [
-          "Array",
-          "String",
-          "Depth-First Search",
-          "Trie"
-        ]
-      },
-      {
-        "id": 29,
-        "title": "Simplify Path",
-        "difficulty": "Medium",
-        "frequency": 62,
-        "url": "https://leetcode.com/problems/simplify-path",
-        "topics": [
-          "String",
-          "Stack"
-        ]
-      },
-      {
-        "id": 30,
-        "title": "Web Crawler Multithreaded",
-        "difficulty": "Medium",
-        "frequency": 62,
-        "url": "https://leetcode.com/problems/web-crawler-multithreaded",
-        "topics": [
-          "Depth-First Search",
-          "Breadth-First Search",
-          "Concurrency"
-        ]
-      },
-      {
-        "id": 31,
-        "title": "Design Add and Search Words Data Structure",
-        "difficulty": "Medium",
-        "frequency": 62,
-        "url": "https://leetcode.com/problems/design-add-and-search-words-data-structure",
-        "topics": [
-          "String",
-          "Depth-First Search",
-          "Design",
-          "Trie"
-        ]
-      },
-      {
-        "id": 32,
-        "title": "Web Crawler",
-        "difficulty": "Medium",
-        "frequency": 62,
-        "url": "https://leetcode.com/problems/web-crawler",
-        "topics": [
-          "String",
-          "Depth-First Search",
-          "Breadth-First Search",
-          "Interactive"
-        ]
-      },
-      {
-        "id": 33,
-        "title": "Boundary of Binary Tree",
-        "difficulty": "Medium",
-        "frequency": 56,
-        "url": "https://leetcode.com/problems/boundary-of-binary-tree",
-        "topics": [
-          "Tree",
-          "Depth-First Search",
-          "Binary Tree"
-        ]
-      },
-      {
-        "id": 34,
-        "title": "Design Hit Counter",
-        "difficulty": "Medium",
-        "frequency": 56,
-        "url": "https://leetcode.com/problems/design-hit-counter",
-        "topics": [
-          "Array",
-          "Binary Search",
-          "Design",
-          "Queue",
-          "Data Stream"
-        ]
-      },
-      {
-        "id": 35,
-        "title": "Design HashMap",
-        "difficulty": "Easy",
-        "frequency": 56,
-        "url": "https://leetcode.com/problems/design-hashmap",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "Linked List",
-          "Design",
-          "Hash Function"
-        ]
-      },
-      {
-        "id": 36,
-        "title": "Insert Delete GetRandom O(1)",
-        "difficulty": "Medium",
-        "frequency": 56,
-        "url": "https://leetcode.com/problems/insert-delete-getrandom-o1",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "Math",
-          "Design",
-          "Randomized"
-        ]
-      },
-      {
-        "id": 37,
-        "title": "Merge Two Sorted Lists",
-        "difficulty": "Easy",
-        "frequency": 56,
-        "url": "https://leetcode.com/problems/merge-two-sorted-lists",
-        "topics": [
-          "Linked List",
-          "Recursion"
-        ]
-      },
-      {
-        "id": 38,
-        "title": "Maximize Distance to Closest Person",
-        "difficulty": "Medium",
-        "frequency": 56,
-        "url": "https://leetcode.com/problems/maximize-distance-to-closest-person",
-        "topics": [
-          "Array"
-        ]
-      },
-      {
-        "id": 39,
-        "title": "Single Element in a Sorted Array",
-        "difficulty": "Medium",
-        "frequency": 56,
-        "url": "https://leetcode.com/problems/single-element-in-a-sorted-array",
-        "topics": [
-          "Array",
-          "Binary Search"
-        ]
-      },
-      {
-        "id": 40,
-        "title": "Task Scheduler",
-        "difficulty": "Medium",
-        "frequency": 56,
-        "url": "https://leetcode.com/problems/task-scheduler",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "Greedy",
-          "Sorting",
-          "Heap (Priority Queue)",
-          "Counting"
-        ]
-      },
-      {
-        "id": 41,
-        "title": "Maximum Number of Events That Can Be Attended II",
-        "difficulty": "Hard",
-        "frequency": 56,
-        "url": "https://leetcode.com/problems/maximum-number-of-events-that-can-be-attended-ii",
-        "topics": [
-          "Array",
-          "Binary Search",
-          "Dynamic Programming",
-          "Sorting"
-        ]
-      },
-      {
-        "id": 42,
-        "title": "Design Log Storage System",
-        "difficulty": "Medium",
-        "frequency": 56,
-        "url": "https://leetcode.com/problems/design-log-storage-system",
-        "topics": [
-          "Hash Table",
-          "String",
-          "Design",
-          "Ordered Set"
-        ]
-      },
-      {
-        "id": 43,
-        "title": "Snapshot Array",
-        "difficulty": "Medium",
-        "frequency": 56,
-        "url": "https://leetcode.com/problems/snapshot-array",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "Binary Search",
-          "Design",
-          "Persistent Data Structure"
-        ]
-      },
-      {
-        "id": 44,
-        "title": "Shortest Word Distance",
-        "difficulty": "Easy",
-        "frequency": 56,
-        "url": "https://leetcode.com/problems/shortest-word-distance",
-        "topics": [
-          "Array",
-          "String"
-        ]
-      },
-      {
-        "id": 45,
-        "title": "Regular Expression Matching",
-        "difficulty": "Hard",
-        "frequency": 50,
-        "url": "https://leetcode.com/problems/regular-expression-matching",
-        "topics": [
-          "String",
-          "Dynamic Programming",
-          "Recursion"
-        ]
-      },
-      {
-        "id": 46,
-        "title": "Longest Univalue Path",
-        "difficulty": "Medium",
-        "frequency": 50,
-        "url": "https://leetcode.com/problems/longest-univalue-path",
-        "topics": [
-          "Tree",
-          "Depth-First Search",
-          "Binary Tree",
-          "DP on Trees"
-        ]
-      },
-      {
-        "id": 47,
-        "title": "Roman to Integer",
-        "difficulty": "Easy",
-        "frequency": 50,
-        "url": "https://leetcode.com/problems/roman-to-integer",
-        "topics": [
-          "Hash Table",
-          "Math",
-          "String"
-        ]
-      },
-      {
-        "id": 48,
-        "title": "Reverse Only Letters",
-        "difficulty": "Easy",
-        "frequency": 50,
-        "url": "https://leetcode.com/problems/reverse-only-letters",
-        "topics": [
-          "Two Pointers",
-          "String"
-        ]
-      },
-      {
-        "id": 49,
-        "title": "Most Stones Removed with Same Row or Column",
-        "difficulty": "Medium",
-        "frequency": 50,
-        "url": "https://leetcode.com/problems/most-stones-removed-with-same-row-or-column",
-        "topics": [
-          "Hash Table",
-          "Depth-First Search",
-          "Union-Find",
-          "Graph Theory",
-          "Bipartite Graph"
-        ]
-      },
-      {
-        "id": 50,
-        "title": "Keys and Rooms",
-        "difficulty": "Medium",
-        "frequency": 50,
-        "url": "https://leetcode.com/problems/keys-and-rooms",
-        "topics": [
-          "Depth-First Search",
-          "Breadth-First Search",
-          "Graph Theory"
-        ]
-      },
-      {
-        "id": 51,
-        "title": "Cheapest Flights Within K Stops",
-        "difficulty": "Medium",
-        "frequency": 50,
-        "url": "https://leetcode.com/problems/cheapest-flights-within-k-stops",
-        "topics": [
-          "Dynamic Programming",
-          "Depth-First Search",
-          "Breadth-First Search",
-          "Graph Theory",
-          "Heap (Priority Queue)",
-          "Shortest Path"
-        ]
-      },
-      {
-        "id": 52,
-        "title": "Rotting Oranges",
-        "difficulty": "Medium",
-        "frequency": 50,
-        "url": "https://leetcode.com/problems/rotting-oranges",
-        "topics": [
-          "Array",
-          "Breadth-First Search",
-          "Matrix"
-        ]
-      },
-      {
-        "id": 53,
-        "title": "Parallel Courses II",
-        "difficulty": "Hard",
-        "frequency": 50,
-        "url": "https://leetcode.com/problems/parallel-courses-ii",
-        "topics": [
-          "Dynamic Programming",
-          "Bit Manipulation",
-          "Graph Theory",
-          "Bitmask",
-          "Directed Acyclic Graph"
-        ]
-      },
-      {
-        "id": 54,
-        "title": "Graph Valid Tree",
-        "difficulty": "Medium",
-        "frequency": 50,
-        "url": "https://leetcode.com/problems/graph-valid-tree",
-        "topics": [
-          "Depth-First Search",
-          "Breadth-First Search",
-          "Union-Find",
-          "Graph Theory"
-        ]
-      },
-      {
-        "id": 55,
-        "title": "Making A Large Island",
-        "difficulty": "Hard",
-        "frequency": 50,
-        "url": "https://leetcode.com/problems/making-a-large-island",
-        "topics": [
-          "Array",
-          "Depth-First Search",
-          "Breadth-First Search",
-          "Union-Find",
-          "Matrix"
-        ]
-      },
-      {
-        "id": 56,
-        "title": "Populating Next Right Pointers in Each Node",
-        "difficulty": "Medium",
-        "frequency": 41,
-        "url": "https://leetcode.com/problems/populating-next-right-pointers-in-each-node",
-        "topics": [
-          "Linked List",
-          "Tree",
-          "Depth-First Search",
-          "Breadth-First Search",
-          "Binary Tree"
-        ]
-      },
-      {
-        "id": 57,
-        "title": "Populating Next Right Pointers in Each Node II",
-        "difficulty": "Medium",
-        "frequency": 41,
-        "url": "https://leetcode.com/problems/populating-next-right-pointers-in-each-node-ii",
-        "topics": [
-          "Linked List",
-          "Tree",
-          "Depth-First Search",
-          "Breadth-First Search",
-          "Binary Tree"
-        ]
-      },
-      {
-        "id": 58,
-        "title": "Basic Calculator II",
-        "difficulty": "Medium",
-        "frequency": 41,
-        "url": "https://leetcode.com/problems/basic-calculator-ii",
-        "topics": [
-          "Math",
-          "String",
-          "Stack"
-        ]
-      },
-      {
-        "id": 59,
-        "title": "Integer to English Words",
-        "difficulty": "Hard",
-        "frequency": 41,
-        "url": "https://leetcode.com/problems/integer-to-english-words",
-        "topics": [
-          "Math",
-          "String",
-          "Recursion"
-        ]
-      },
-      {
-        "id": 60,
-        "title": "Min Stack",
-        "difficulty": "Medium",
-        "frequency": 41,
-        "url": "https://leetcode.com/problems/min-stack",
-        "topics": [
-          "Stack",
-          "Design"
-        ]
-      },
-      {
-        "id": 61,
-        "title": "Maximum Number of Upgradable Servers",
-        "difficulty": "Medium",
-        "frequency": 41,
-        "url": "https://leetcode.com/problems/maximum-number-of-upgradable-servers",
-        "topics": [
-          "Array",
-          "Math",
-          "Binary Search"
-        ]
-      },
-      {
-        "id": 62,
-        "title": "Find Median from Data Stream",
-        "difficulty": "Hard",
-        "frequency": 41,
-        "url": "https://leetcode.com/problems/find-median-from-data-stream",
-        "topics": [
-          "Two Pointers",
-          "Design",
-          "Sorting",
-          "Heap (Priority Queue)",
-          "Data Stream"
-        ]
-      },
-      {
-        "id": 63,
-        "title": "Construct Binary Tree from Preorder and Inorder Traversal",
-        "difficulty": "Medium",
-        "frequency": 41,
-        "url": "https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "Divide and Conquer",
-          "Tree",
-          "Binary Tree"
-        ]
-      },
-      {
-        "id": 64,
-        "title": "Best Time to Buy and Sell Stock",
-        "difficulty": "Easy",
-        "frequency": 41,
-        "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock",
-        "topics": [
-          "Array",
-          "Dynamic Programming"
-        ]
-      },
-      {
-        "id": 65,
-        "title": "Most Profitable Path in a Tree",
-        "difficulty": "Medium",
-        "frequency": 41,
-        "url": "https://leetcode.com/problems/most-profitable-path-in-a-tree",
-        "topics": [
-          "Array",
-          "Tree",
-          "Depth-First Search",
-          "Breadth-First Search",
-          "Graph Theory"
-        ]
-      },
-      {
-        "id": 66,
-        "title": "N-Queens II",
-        "difficulty": "Hard",
-        "frequency": 41,
-        "url": "https://leetcode.com/problems/n-queens-ii",
-        "topics": [
-          "Backtracking",
-          "Algorithm X"
-        ]
-      },
-      {
-        "id": 67,
-        "title": "Valid Word Abbreviation",
-        "difficulty": "Easy",
-        "frequency": 41,
-        "url": "https://leetcode.com/problems/valid-word-abbreviation",
-        "topics": [
-          "Two Pointers",
-          "String"
-        ]
-      },
-      {
-        "id": 68,
-        "title": "Implement Trie (Prefix Tree)",
-        "difficulty": "Medium",
-        "frequency": 41,
-        "url": "https://leetcode.com/problems/implement-trie-prefix-tree",
-        "topics": [
-          "Hash Table",
-          "String",
-          "Design",
-          "Trie"
-        ]
-      },
-      {
-        "id": 69,
-        "title": "Path With Minimum Effort",
-        "difficulty": "Medium",
-        "frequency": 41,
-        "url": "https://leetcode.com/problems/path-with-minimum-effort",
-        "topics": [
-          "Array",
-          "Binary Search",
-          "Depth-First Search",
-          "Breadth-First Search",
-          "Union-Find",
-          "Heap (Priority Queue)",
-          "Matrix",
-          "Dijkstra's Algorithm"
-        ]
-      },
-      {
-        "id": 70,
-        "title": "Remove K Digits",
-        "difficulty": "Medium",
-        "frequency": 41,
-        "url": "https://leetcode.com/problems/remove-k-digits",
-        "topics": [
-          "String",
-          "Stack",
-          "Greedy",
-          "Monotonic Stack"
-        ]
-      },
-      {
-        "id": 71,
-        "title": "Boats to Save People",
-        "difficulty": "Medium",
-        "frequency": 41,
-        "url": "https://leetcode.com/problems/boats-to-save-people",
-        "topics": [
-          "Array",
-          "Two Pointers",
-          "Greedy",
-          "Sorting",
-          "Timsort"
-        ]
-      },
-      {
-        "id": 72,
-        "title": "Alert Using Same Key-Card Three or More Times in a One Hour Period",
-        "difficulty": "Medium",
-        "frequency": 41,
-        "url": "https://leetcode.com/problems/alert-using-same-key-card-three-or-more-times-in-a-one-hour-period",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "String",
-          "Sorting"
-        ]
-      },
-      {
-        "id": 73,
-        "title": "Design Circular Queue",
-        "difficulty": "Medium",
-        "frequency": 41,
-        "url": "https://leetcode.com/problems/design-circular-queue",
-        "topics": [
-          "Array",
-          "Linked List",
-          "Design",
-          "Queue"
-        ]
-      },
-      {
-        "id": 74,
-        "title": "Meeting Rooms II",
-        "difficulty": "Medium",
-        "frequency": 41,
-        "url": "https://leetcode.com/problems/meeting-rooms-ii",
-        "topics": [
-          "Array",
-          "Two Pointers",
-          "Greedy",
-          "Sorting",
-          "Heap (Priority Queue)",
-          "Prefix Sum"
-        ]
-      },
-      {
-        "id": 75,
-        "title": "Paint Fence",
-        "difficulty": "Medium",
-        "frequency": 41,
-        "url": "https://leetcode.com/problems/paint-fence",
-        "topics": [
-          "Dynamic Programming"
-        ]
-      },
-      {
-        "id": 76,
-        "title": "Design File System",
-        "difficulty": "Medium",
-        "frequency": 41,
-        "url": "https://leetcode.com/problems/design-file-system",
-        "topics": [
-          "Hash Table",
-          "String",
-          "Design",
-          "Trie"
-        ]
-      },
-      {
-        "id": 77,
-        "title": "Encode and Decode Strings",
-        "difficulty": "Medium",
-        "frequency": 41,
-        "url": "https://leetcode.com/problems/encode-and-decode-strings",
-        "topics": [
-          "Array",
-          "String",
-          "Design"
-        ]
-      },
-      {
-        "id": 78,
-        "title": "Add Two Numbers",
-        "difficulty": "Medium",
-        "frequency": 41,
-        "url": "https://leetcode.com/problems/add-two-numbers",
-        "topics": [
-          "Linked List",
-          "Math",
-          "Recursion"
-        ]
-      },
-      {
-        "id": 79,
-        "title": "Jump Game II",
-        "difficulty": "Medium",
-        "frequency": 41,
-        "url": "https://leetcode.com/problems/jump-game-ii",
-        "topics": [
-          "Array",
-          "Dynamic Programming",
-          "Greedy"
-        ]
-      },
-      {
-        "id": 80,
-        "title": "The Maze",
-        "difficulty": "Medium",
-        "frequency": 41,
-        "url": "https://leetcode.com/problems/the-maze",
-        "topics": [
-          "Array",
-          "Depth-First Search",
-          "Breadth-First Search",
-          "Matrix"
-        ]
-      },
-      {
-        "id": 81,
-        "title": "Campus Bikes",
-        "difficulty": "Medium",
-        "frequency": 41,
-        "url": "https://leetcode.com/problems/campus-bikes",
-        "topics": [
-          "Array",
-          "Sorting",
-          "Heap (Priority Queue)"
-        ]
-      },
-      {
-        "id": 82,
-        "title": "Height of Binary Tree After Subtree Removal Queries",
-        "difficulty": "Hard",
-        "frequency": 41,
-        "url": "https://leetcode.com/problems/height-of-binary-tree-after-subtree-removal-queries",
-        "topics": [
-          "Array",
-          "Tree",
-          "Depth-First Search",
-          "Breadth-First Search",
-          "Binary Tree"
-        ]
-      },
-      {
-        "id": 83,
-        "title": "Design Circular Deque",
-        "difficulty": "Medium",
-        "frequency": 41,
-        "url": "https://leetcode.com/problems/design-circular-deque",
-        "topics": [
-          "Array",
-          "Linked List",
-          "Design",
-          "Queue"
-        ]
-      },
-      {
-        "id": 84,
-        "title": "Design Browser History",
-        "difficulty": "Medium",
-        "frequency": 41,
-        "url": "https://leetcode.com/problems/design-browser-history",
-        "topics": [
-          "Array",
-          "Linked List",
-          "Stack",
-          "Design",
-          "Doubly-Linked List",
-          "Data Stream"
-        ]
-      }
-    ],
-    "5. All.csv": [
-      {
-        "id": 1,
         "title": "Happy Number",
         "difficulty": "Easy",
-        "frequency": 100,
+        "frequency": 94,
         "url": "https://leetcode.com/problems/happy-number",
         "topics": [
           "Hash Table",
@@ -1364,63 +253,10 @@
         ]
       },
       {
-        "id": 2,
-        "title": "Parallel Courses III",
-        "difficulty": "Hard",
-        "frequency": 99,
-        "url": "https://leetcode.com/problems/parallel-courses-iii",
-        "topics": [
-          "Array",
-          "Dynamic Programming",
-          "Graph Theory",
-          "Topological Sort",
-          "Directed Acyclic Graph"
-        ]
-      },
-      {
-        "id": 3,
-        "title": "Design In-Memory File System",
-        "difficulty": "Hard",
-        "frequency": 97,
-        "url": "https://leetcode.com/problems/design-in-memory-file-system",
-        "topics": [
-          "Hash Table",
-          "String",
-          "Design",
-          "Trie",
-          "Sorting"
-        ]
-      },
-      {
-        "id": 4,
-        "title": "Course Schedule II",
-        "difficulty": "Medium",
-        "frequency": 97,
-        "url": "https://leetcode.com/problems/course-schedule-ii",
-        "topics": [
-          "Depth-First Search",
-          "Breadth-First Search",
-          "Graph Theory",
-          "Topological Sort"
-        ]
-      },
-      {
         "id": 5,
-        "title": "Minimum Window Substring",
-        "difficulty": "Hard",
-        "frequency": 92,
-        "url": "https://leetcode.com/problems/minimum-window-substring",
-        "topics": [
-          "Hash Table",
-          "String",
-          "Sliding Window"
-        ]
-      },
-      {
-        "id": 6,
         "title": "Word Search II",
         "difficulty": "Hard",
-        "frequency": 90,
+        "frequency": 89,
         "url": "https://leetcode.com/problems/word-search-ii",
         "topics": [
           "Array",
@@ -1431,35 +267,10 @@
         ]
       },
       {
-        "id": 7,
-        "title": "Calculate Amount Paid in Taxes",
-        "difficulty": "Easy",
-        "frequency": 86,
-        "url": "https://leetcode.com/problems/calculate-amount-paid-in-taxes",
-        "topics": [
-          "Array",
-          "Simulation"
-        ]
-      },
-      {
-        "id": 8,
-        "title": "Trapping Rain Water",
-        "difficulty": "Hard",
-        "frequency": 86,
-        "url": "https://leetcode.com/problems/trapping-rain-water",
-        "topics": [
-          "Array",
-          "Two Pointers",
-          "Dynamic Programming",
-          "Stack",
-          "Monotonic Stack"
-        ]
-      },
-      {
-        "id": 9,
+        "id": 6,
         "title": "Throne Inheritance",
         "difficulty": "Medium",
-        "frequency": 86,
+        "frequency": 89,
         "url": "https://leetcode.com/problems/throne-inheritance",
         "topics": [
           "Hash Table",
@@ -1469,10 +280,22 @@
         ]
       },
       {
-        "id": 10,
+        "id": 7,
+        "title": "Minimum Window Substring",
+        "difficulty": "Hard",
+        "frequency": 88,
+        "url": "https://leetcode.com/problems/minimum-window-substring",
+        "topics": [
+          "Hash Table",
+          "String",
+          "Sliding Window"
+        ]
+      },
+      {
+        "id": 8,
         "title": "Step-By-Step Directions From a Binary Tree Node to Another",
         "difficulty": "Medium",
-        "frequency": 86,
+        "frequency": 85,
         "url": "https://leetcode.com/problems/step-by-step-directions-from-a-binary-tree-node-to-another",
         "topics": [
           "String",
@@ -1484,18 +307,7 @@
         ]
       },
       {
-        "id": 11,
-        "title": "Painting the Walls",
-        "difficulty": "Hard",
-        "frequency": 83,
-        "url": "https://leetcode.com/problems/painting-the-walls",
-        "topics": [
-          "Array",
-          "Dynamic Programming"
-        ]
-      },
-      {
-        "id": 12,
+        "id": 9,
         "title": "Find All Anagrams in a String",
         "difficulty": "Medium",
         "frequency": 83,
@@ -1507,10 +319,57 @@
         ]
       },
       {
-        "id": 13,
-        "title": "Maximum Profit in Job Scheduling",
+        "id": 10,
+        "title": "Painting the Walls",
+        "difficulty": "Hard",
+        "frequency": 82,
+        "url": "https://leetcode.com/problems/painting-the-walls",
+        "topics": [
+          "Array",
+          "Dynamic Programming"
+        ]
+      },
+      {
+        "id": 11,
+        "title": "Calculate Amount Paid in Taxes",
+        "difficulty": "Easy",
+        "frequency": 81,
+        "url": "https://leetcode.com/problems/calculate-amount-paid-in-taxes",
+        "topics": [
+          "Array",
+          "Simulation"
+        ]
+      },
+      {
+        "id": 12,
+        "title": "Trapping Rain Water",
         "difficulty": "Hard",
         "frequency": 81,
+        "url": "https://leetcode.com/problems/trapping-rain-water",
+        "topics": [
+          "Array",
+          "Two Pointers",
+          "Dynamic Programming",
+          "Stack",
+          "Monotonic Stack"
+        ]
+      },
+      {
+        "id": 13,
+        "title": "Count Vowel Substrings of a String",
+        "difficulty": "Easy",
+        "frequency": 78,
+        "url": "https://leetcode.com/problems/count-vowel-substrings-of-a-string",
+        "topics": [
+          "Hash Table",
+          "String"
+        ]
+      },
+      {
+        "id": 14,
+        "title": "Maximum Profit in Job Scheduling",
+        "difficulty": "Hard",
+        "frequency": 75,
         "url": "https://leetcode.com/problems/maximum-profit-in-job-scheduling",
         "topics": [
           "Array",
@@ -1520,60 +379,33 @@
         ]
       },
       {
-        "id": 14,
-        "title": "Count Vowel Substrings of a String",
+        "id": 15,
+        "title": "Shortest Word Distance",
         "difficulty": "Easy",
-        "frequency": 77,
-        "url": "https://leetcode.com/problems/count-vowel-substrings-of-a-string",
+        "frequency": 73,
+        "url": "https://leetcode.com/problems/shortest-word-distance",
         "topics": [
-          "Hash Table",
+          "Array",
           "String"
         ]
       },
       {
-        "id": 15,
-        "title": "Maximum Number of Upgradable Servers",
-        "difficulty": "Medium",
-        "frequency": 75,
-        "url": "https://leetcode.com/problems/maximum-number-of-upgradable-servers",
-        "topics": [
-          "Array",
-          "Math",
-          "Binary Search"
-        ]
-      },
-      {
         "id": 16,
-        "title": "Minimum Array Length After Pair Removals",
+        "title": "Parallel Courses",
         "difficulty": "Medium",
-        "frequency": 73,
-        "url": "https://leetcode.com/problems/minimum-array-length-after-pair-removals",
+        "frequency": 72,
+        "url": "https://leetcode.com/problems/parallel-courses",
         "topics": [
-          "Array",
-          "Hash Table",
-          "Two Pointers",
-          "Binary Search",
-          "Greedy",
-          "Counting"
+          "Graph Theory",
+          "Topological Sort",
+          "Directed Acyclic Graph"
         ]
       },
       {
         "id": 17,
-        "title": "Find the Maximum Length of a Good Subsequence I",
-        "difficulty": "Medium",
-        "frequency": 73,
-        "url": "https://leetcode.com/problems/find-the-maximum-length-of-a-good-subsequence-i",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "Dynamic Programming"
-        ]
-      },
-      {
-        "id": 18,
         "title": "Course Schedule",
         "difficulty": "Medium",
-        "frequency": 73,
+        "frequency": 68,
         "url": "https://leetcode.com/problems/course-schedule",
         "topics": [
           "Depth-First Search",
@@ -1584,22 +416,23 @@
         ]
       },
       {
-        "id": 19,
-        "title": "Find the Maximum Length of a Good Subsequence II",
-        "difficulty": "Hard",
-        "frequency": 70,
-        "url": "https://leetcode.com/problems/find-the-maximum-length-of-a-good-subsequence-ii",
+        "id": 18,
+        "title": "Maximum Number of Events That Can Be Attended",
+        "difficulty": "Medium",
+        "frequency": 66,
+        "url": "https://leetcode.com/problems/maximum-number-of-events-that-can-be-attended",
         "topics": [
           "Array",
-          "Hash Table",
-          "Dynamic Programming"
+          "Greedy",
+          "Sorting",
+          "Heap (Priority Queue)"
         ]
       },
       {
-        "id": 20,
+        "id": 19,
         "title": "Merge k Sorted Lists",
         "difficulty": "Hard",
-        "frequency": 70,
+        "frequency": 63,
         "url": "https://leetcode.com/problems/merge-k-sorted-lists",
         "topics": [
           "Linked List",
@@ -1610,33 +443,23 @@
         ]
       },
       {
-        "id": 21,
-        "title": "Parallel Courses",
+        "id": 20,
+        "title": "Web Crawler",
         "difficulty": "Medium",
-        "frequency": 70,
-        "url": "https://leetcode.com/problems/parallel-courses",
+        "frequency": 63,
+        "url": "https://leetcode.com/problems/web-crawler",
         "topics": [
-          "Graph Theory",
-          "Topological Sort",
-          "Directed Acyclic Graph"
+          "String",
+          "Depth-First Search",
+          "Breadth-First Search",
+          "Interactive"
         ]
       },
       {
-        "id": 22,
-        "title": "Minimum Absolute Difference Between Two Values",
-        "difficulty": "Easy",
-        "frequency": 70,
-        "url": "https://leetcode.com/problems/minimum-absolute-difference-between-two-values",
-        "topics": [
-          "Array",
-          "Enumeration"
-        ]
-      },
-      {
-        "id": 23,
+        "id": 21,
         "title": "Max Area of Island",
         "difficulty": "Medium",
-        "frequency": 67,
+        "frequency": 62,
         "url": "https://leetcode.com/problems/max-area-of-island",
         "topics": [
           "Array",
@@ -1647,10 +470,49 @@
         ]
       },
       {
+        "id": 22,
+        "title": "Web Crawler Multithreaded",
+        "difficulty": "Medium",
+        "frequency": 62,
+        "url": "https://leetcode.com/problems/web-crawler-multithreaded",
+        "topics": [
+          "Depth-First Search",
+          "Breadth-First Search",
+          "Concurrency"
+        ]
+      },
+      {
+        "id": 23,
+        "title": "LRU Cache",
+        "difficulty": "Medium",
+        "frequency": 60,
+        "url": "https://leetcode.com/problems/lru-cache",
+        "topics": [
+          "Hash Table",
+          "Linked List",
+          "Design",
+          "Doubly-Linked List"
+        ]
+      },
+      {
         "id": 24,
+        "title": "Design HashMap",
+        "difficulty": "Easy",
+        "frequency": 58,
+        "url": "https://leetcode.com/problems/design-hashmap",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "Linked List",
+          "Design",
+          "Hash Function"
+        ]
+      },
+      {
+        "id": 25,
         "title": "Two Sum",
         "difficulty": "Easy",
-        "frequency": 67,
+        "frequency": 58,
         "url": "https://leetcode.com/problems/two-sum",
         "topics": [
           "Array",
@@ -1658,21 +520,10 @@
         ]
       },
       {
-        "id": 25,
-        "title": "Simplify Path",
-        "difficulty": "Medium",
-        "frequency": 67,
-        "url": "https://leetcode.com/problems/simplify-path",
-        "topics": [
-          "String",
-          "Stack"
-        ]
-      },
-      {
         "id": 26,
         "title": "Top K Frequent Elements",
         "difficulty": "Medium",
-        "frequency": 67,
+        "frequency": 57,
         "url": "https://leetcode.com/problems/top-k-frequent-elements",
         "topics": [
           "Array",
@@ -1687,120 +538,60 @@
       },
       {
         "id": 27,
-        "title": "Time Based Key-Value Store",
+        "title": "Remove Sub-Folders from the Filesystem",
         "difficulty": "Medium",
-        "frequency": 63,
-        "url": "https://leetcode.com/problems/time-based-key-value-store",
+        "frequency": 56,
+        "url": "https://leetcode.com/problems/remove-sub-folders-from-the-filesystem",
         "topics": [
-          "Hash Table",
+          "Array",
           "String",
-          "Binary Search",
-          "Design"
+          "Depth-First Search",
+          "Trie"
         ]
       },
       {
         "id": 28,
-        "title": "Boundary of Binary Tree",
+        "title": "Design Add and Search Words Data Structure",
         "difficulty": "Medium",
-        "frequency": 63,
-        "url": "https://leetcode.com/problems/boundary-of-binary-tree",
+        "frequency": 55,
+        "url": "https://leetcode.com/problems/design-add-and-search-words-data-structure",
         "topics": [
-          "Tree",
+          "String",
           "Depth-First Search",
-          "Binary Tree"
+          "Design",
+          "Trie"
         ]
       },
       {
         "id": 29,
-        "title": "String Transformation",
-        "difficulty": "Hard",
-        "frequency": 63,
-        "url": "https://leetcode.com/problems/string-transformation",
+        "title": "Snapshot Array",
+        "difficulty": "Medium",
+        "frequency": 55,
+        "url": "https://leetcode.com/problems/snapshot-array",
         "topics": [
-          "Math",
-          "String",
-          "Dynamic Programming",
-          "String Matching"
+          "Array",
+          "Hash Table",
+          "Binary Search",
+          "Design",
+          "Persistent Data Structure"
         ]
       },
       {
         "id": 30,
-        "title": "Maximum Number of Events That Can Be Attended",
+        "title": "Simplify Path",
         "difficulty": "Medium",
-        "frequency": 63,
-        "url": "https://leetcode.com/problems/maximum-number-of-events-that-can-be-attended",
+        "frequency": 54,
+        "url": "https://leetcode.com/problems/simplify-path",
         "topics": [
-          "Array",
-          "Greedy",
-          "Sorting",
-          "Heap (Priority Queue)"
+          "String",
+          "Stack"
         ]
       },
       {
         "id": 31,
-        "title": "Shortest Word Distance",
-        "difficulty": "Easy",
-        "frequency": 63,
-        "url": "https://leetcode.com/problems/shortest-word-distance",
-        "topics": [
-          "Array",
-          "String"
-        ]
-      },
-      {
-        "id": 32,
-        "title": "Merge Two Sorted Lists",
-        "difficulty": "Easy",
-        "frequency": 59,
-        "url": "https://leetcode.com/problems/merge-two-sorted-lists",
-        "topics": [
-          "Linked List",
-          "Recursion"
-        ]
-      },
-      {
-        "id": 33,
-        "title": "LRU Cache",
-        "difficulty": "Medium",
-        "frequency": 59,
-        "url": "https://leetcode.com/problems/lru-cache",
-        "topics": [
-          "Hash Table",
-          "Linked List",
-          "Design",
-          "Doubly-Linked List"
-        ]
-      },
-      {
-        "id": 34,
-        "title": "Number of Ways to Form a Target String Given a Dictionary",
-        "difficulty": "Hard",
-        "frequency": 59,
-        "url": "https://leetcode.com/problems/number-of-ways-to-form-a-target-string-given-a-dictionary",
-        "topics": [
-          "Array",
-          "String",
-          "Dynamic Programming"
-        ]
-      },
-      {
-        "id": 35,
-        "title": "Basic Calculator",
-        "difficulty": "Hard",
-        "frequency": 59,
-        "url": "https://leetcode.com/problems/basic-calculator",
-        "topics": [
-          "Math",
-          "String",
-          "Stack",
-          "Recursion"
-        ]
-      },
-      {
-        "id": 36,
         "title": "Task Scheduler",
         "difficulty": "Medium",
-        "frequency": 59,
+        "frequency": 53,
         "url": "https://leetcode.com/problems/task-scheduler",
         "topics": [
           "Array",
@@ -1812,85 +603,10 @@
         ]
       },
       {
-        "id": 37,
-        "title": "Copy List with Random Pointer",
-        "difficulty": "Medium",
-        "frequency": 59,
-        "url": "https://leetcode.com/problems/copy-list-with-random-pointer",
-        "topics": [
-          "Hash Table",
-          "Linked List"
-        ]
-      },
-      {
-        "id": 38,
-        "title": "Design Add and Search Words Data Structure",
-        "difficulty": "Medium",
-        "frequency": 59,
-        "url": "https://leetcode.com/problems/design-add-and-search-words-data-structure",
-        "topics": [
-          "String",
-          "Depth-First Search",
-          "Design",
-          "Trie"
-        ]
-      },
-      {
-        "id": 39,
-        "title": "Remove Sub-Folders from the Filesystem",
-        "difficulty": "Medium",
-        "frequency": 59,
-        "url": "https://leetcode.com/problems/remove-sub-folders-from-the-filesystem",
-        "topics": [
-          "Array",
-          "String",
-          "Depth-First Search",
-          "Trie"
-        ]
-      },
-      {
-        "id": 40,
-        "title": "Web Crawler Multithreaded",
-        "difficulty": "Medium",
-        "frequency": 59,
-        "url": "https://leetcode.com/problems/web-crawler-multithreaded",
-        "topics": [
-          "Depth-First Search",
-          "Breadth-First Search",
-          "Concurrency"
-        ]
-      },
-      {
-        "id": 41,
-        "title": "Maximum Number of Events That Can Be Attended II",
-        "difficulty": "Hard",
-        "frequency": 59,
-        "url": "https://leetcode.com/problems/maximum-number-of-events-that-can-be-attended-ii",
-        "topics": [
-          "Array",
-          "Binary Search",
-          "Dynamic Programming",
-          "Sorting"
-        ]
-      },
-      {
-        "id": 42,
-        "title": "Web Crawler",
-        "difficulty": "Medium",
-        "frequency": 59,
-        "url": "https://leetcode.com/problems/web-crawler",
-        "topics": [
-          "String",
-          "Depth-First Search",
-          "Breadth-First Search",
-          "Interactive"
-        ]
-      },
-      {
-        "id": 43,
+        "id": 32,
         "title": "Design Hit Counter",
         "difficulty": "Medium",
-        "frequency": 54,
+        "frequency": 53,
         "url": "https://leetcode.com/problems/design-hit-counter",
         "topics": [
           "Array",
@@ -1901,73 +617,10 @@
         ]
       },
       {
-        "id": 44,
-        "title": "Insert Delete GetRandom O(1)",
-        "difficulty": "Medium",
-        "frequency": 54,
-        "url": "https://leetcode.com/problems/insert-delete-getrandom-o1",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "Math",
-          "Design",
-          "Randomized"
-        ]
-      },
-      {
-        "id": 45,
-        "title": "Design HashMap",
-        "difficulty": "Easy",
-        "frequency": 54,
-        "url": "https://leetcode.com/problems/design-hashmap",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "Linked List",
-          "Design",
-          "Hash Function"
-        ]
-      },
-      {
-        "id": 46,
-        "title": "Min Stack",
-        "difficulty": "Medium",
-        "frequency": 54,
-        "url": "https://leetcode.com/problems/min-stack",
-        "topics": [
-          "Stack",
-          "Design"
-        ]
-      },
-      {
-        "id": 47,
-        "title": "Snapshot Array",
-        "difficulty": "Medium",
-        "frequency": 54,
-        "url": "https://leetcode.com/problems/snapshot-array",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "Binary Search",
-          "Design",
-          "Persistent Data Structure"
-        ]
-      },
-      {
-        "id": 48,
-        "title": "Maximize Distance to Closest Person",
-        "difficulty": "Medium",
-        "frequency": 54,
-        "url": "https://leetcode.com/problems/maximize-distance-to-closest-person",
-        "topics": [
-          "Array"
-        ]
-      },
-      {
-        "id": 49,
+        "id": 33,
         "title": "Single Element in a Sorted Array",
         "difficulty": "Medium",
-        "frequency": 54,
+        "frequency": 53,
         "url": "https://leetcode.com/problems/single-element-in-a-sorted-array",
         "topics": [
           "Array",
@@ -1975,163 +628,34 @@
         ]
       },
       {
-        "id": 50,
-        "title": "Design Log Storage System",
+        "id": 34,
+        "title": "Copy List with Random Pointer",
         "difficulty": "Medium",
-        "frequency": 54,
-        "url": "https://leetcode.com/problems/design-log-storage-system",
+        "frequency": 53,
+        "url": "https://leetcode.com/problems/copy-list-with-random-pointer",
         "topics": [
           "Hash Table",
-          "String",
-          "Design",
-          "Ordered Set"
+          "Linked List"
         ]
       },
       {
-        "id": 51,
-        "title": "Regular Expression Matching",
+        "id": 35,
+        "title": "Maximum Number of Events That Can Be Attended II",
         "difficulty": "Hard",
-        "frequency": 48,
-        "url": "https://leetcode.com/problems/regular-expression-matching",
-        "topics": [
-          "String",
-          "Dynamic Programming",
-          "Recursion"
-        ]
-      },
-      {
-        "id": 52,
-        "title": "Cheapest Flights Within K Stops",
-        "difficulty": "Medium",
-        "frequency": 48,
-        "url": "https://leetcode.com/problems/cheapest-flights-within-k-stops",
-        "topics": [
-          "Dynamic Programming",
-          "Depth-First Search",
-          "Breadth-First Search",
-          "Graph Theory",
-          "Heap (Priority Queue)",
-          "Shortest Path"
-        ]
-      },
-      {
-        "id": 53,
-        "title": "Count Nodes Equal to Average of Subtree",
-        "difficulty": "Medium",
-        "frequency": 48,
-        "url": "https://leetcode.com/problems/count-nodes-equal-to-average-of-subtree",
-        "topics": [
-          "Tree",
-          "Depth-First Search",
-          "Binary Tree"
-        ]
-      },
-      {
-        "id": 54,
-        "title": "Longest Univalue Path",
-        "difficulty": "Medium",
-        "frequency": 48,
-        "url": "https://leetcode.com/problems/longest-univalue-path",
-        "topics": [
-          "Tree",
-          "Depth-First Search",
-          "Binary Tree",
-          "DP on Trees"
-        ]
-      },
-      {
-        "id": 55,
-        "title": "Roman to Integer",
-        "difficulty": "Easy",
-        "frequency": 48,
-        "url": "https://leetcode.com/problems/roman-to-integer",
-        "topics": [
-          "Hash Table",
-          "Math",
-          "String"
-        ]
-      },
-      {
-        "id": 56,
-        "title": "Making A Large Island",
-        "difficulty": "Hard",
-        "frequency": 48,
-        "url": "https://leetcode.com/problems/making-a-large-island",
+        "frequency": 52,
+        "url": "https://leetcode.com/problems/maximum-number-of-events-that-can-be-attended-ii",
         "topics": [
           "Array",
-          "Depth-First Search",
-          "Breadth-First Search",
-          "Union-Find",
-          "Matrix"
+          "Binary Search",
+          "Dynamic Programming",
+          "Sorting"
         ]
       },
       {
-        "id": 57,
-        "title": "Reverse Only Letters",
-        "difficulty": "Easy",
-        "frequency": 48,
-        "url": "https://leetcode.com/problems/reverse-only-letters",
-        "topics": [
-          "Two Pointers",
-          "String"
-        ]
-      },
-      {
-        "id": 58,
-        "title": "Most Stones Removed with Same Row or Column",
-        "difficulty": "Medium",
-        "frequency": 48,
-        "url": "https://leetcode.com/problems/most-stones-removed-with-same-row-or-column",
-        "topics": [
-          "Hash Table",
-          "Depth-First Search",
-          "Union-Find",
-          "Graph Theory",
-          "Bipartite Graph"
-        ]
-      },
-      {
-        "id": 59,
-        "title": "Keys and Rooms",
-        "difficulty": "Medium",
-        "frequency": 48,
-        "url": "https://leetcode.com/problems/keys-and-rooms",
-        "topics": [
-          "Depth-First Search",
-          "Breadth-First Search",
-          "Graph Theory"
-        ]
-      },
-      {
-        "id": 60,
-        "title": "Design File System",
-        "difficulty": "Medium",
-        "frequency": 48,
-        "url": "https://leetcode.com/problems/design-file-system",
-        "topics": [
-          "Hash Table",
-          "String",
-          "Design",
-          "Trie"
-        ]
-      },
-      {
-        "id": 61,
-        "title": "Rotting Oranges",
-        "difficulty": "Medium",
-        "frequency": 48,
-        "url": "https://leetcode.com/problems/rotting-oranges",
-        "topics": [
-          "Array",
-          "Breadth-First Search",
-          "Matrix"
-        ]
-      },
-      {
-        "id": 62,
+        "id": 36,
         "title": "Parallel Courses II",
         "difficulty": "Hard",
-        "frequency": 48,
+        "frequency": 52,
         "url": "https://leetcode.com/problems/parallel-courses-ii",
         "topics": [
           "Dynamic Programming",
@@ -2142,10 +666,23 @@
         ]
       },
       {
-        "id": 63,
+        "id": 37,
+        "title": "Design Log Storage System",
+        "difficulty": "Medium",
+        "frequency": 52,
+        "url": "https://leetcode.com/problems/design-log-storage-system",
+        "topics": [
+          "Hash Table",
+          "String",
+          "Design",
+          "Ordered Set"
+        ]
+      },
+      {
+        "id": 38,
         "title": "Campus Bikes",
         "difficulty": "Medium",
-        "frequency": 48,
+        "frequency": 52,
         "url": "https://leetcode.com/problems/campus-bikes",
         "topics": [
           "Array",
@@ -2154,376 +691,35 @@
         ]
       },
       {
-        "id": 64,
-        "title": "Graph Valid Tree",
+        "id": 39,
+        "title": "Boundary of Binary Tree",
         "difficulty": "Medium",
-        "frequency": 48,
-        "url": "https://leetcode.com/problems/graph-valid-tree",
+        "frequency": 51,
+        "url": "https://leetcode.com/problems/boundary-of-binary-tree",
         "topics": [
-          "Depth-First Search",
-          "Breadth-First Search",
-          "Union-Find",
-          "Graph Theory"
-        ]
-      },
-      {
-        "id": 65,
-        "title": "Most Frequent IDs",
-        "difficulty": "Medium",
-        "frequency": 48,
-        "url": "https://leetcode.com/problems/most-frequent-ids",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "Heap (Priority Queue)",
-          "Ordered Set"
-        ]
-      },
-      {
-        "id": 66,
-        "title": "Populating Next Right Pointers in Each Node",
-        "difficulty": "Medium",
-        "frequency": 39,
-        "url": "https://leetcode.com/problems/populating-next-right-pointers-in-each-node",
-        "topics": [
-          "Linked List",
           "Tree",
           "Depth-First Search",
-          "Breadth-First Search",
           "Binary Tree"
         ]
       },
       {
-        "id": 67,
-        "title": "Populating Next Right Pointers in Each Node II",
-        "difficulty": "Medium",
-        "frequency": 39,
-        "url": "https://leetcode.com/problems/populating-next-right-pointers-in-each-node-ii",
-        "topics": [
-          "Linked List",
-          "Tree",
-          "Depth-First Search",
-          "Breadth-First Search",
-          "Binary Tree"
-        ]
-      },
-      {
-        "id": 68,
-        "title": "Basic Calculator II",
-        "difficulty": "Medium",
-        "frequency": 39,
-        "url": "https://leetcode.com/problems/basic-calculator-ii",
-        "topics": [
-          "Math",
-          "String",
-          "Stack"
-        ]
-      },
-      {
-        "id": 69,
-        "title": "Meeting Rooms II",
-        "difficulty": "Medium",
-        "frequency": 39,
-        "url": "https://leetcode.com/problems/meeting-rooms-ii",
-        "topics": [
-          "Array",
-          "Two Pointers",
-          "Greedy",
-          "Sorting",
-          "Heap (Priority Queue)",
-          "Prefix Sum"
-        ]
-      },
-      {
-        "id": 70,
-        "title": "Encode and Decode Strings",
-        "difficulty": "Medium",
-        "frequency": 39,
-        "url": "https://leetcode.com/problems/encode-and-decode-strings",
-        "topics": [
-          "Array",
-          "String",
-          "Design"
-        ]
-      },
-      {
-        "id": 71,
-        "title": "Integer to English Words",
+        "id": 40,
+        "title": "Basic Calculator",
         "difficulty": "Hard",
-        "frequency": 39,
-        "url": "https://leetcode.com/problems/integer-to-english-words",
+        "frequency": 50,
+        "url": "https://leetcode.com/problems/basic-calculator",
         "topics": [
           "Math",
           "String",
+          "Stack",
           "Recursion"
         ]
       },
       {
-        "id": 72,
-        "title": "Find Median from Data Stream",
-        "difficulty": "Hard",
-        "frequency": 39,
-        "url": "https://leetcode.com/problems/find-median-from-data-stream",
-        "topics": [
-          "Two Pointers",
-          "Design",
-          "Sorting",
-          "Heap (Priority Queue)",
-          "Data Stream"
-        ]
-      },
-      {
-        "id": 73,
-        "title": "Construct Binary Tree from Preorder and Inorder Traversal",
-        "difficulty": "Medium",
-        "frequency": 39,
-        "url": "https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "Divide and Conquer",
-          "Tree",
-          "Binary Tree"
-        ]
-      },
-      {
-        "id": 74,
-        "title": "Most Profitable Path in a Tree",
-        "difficulty": "Medium",
-        "frequency": 39,
-        "url": "https://leetcode.com/problems/most-profitable-path-in-a-tree",
-        "topics": [
-          "Array",
-          "Tree",
-          "Depth-First Search",
-          "Breadth-First Search",
-          "Graph Theory"
-        ]
-      },
-      {
-        "id": 75,
-        "title": "N-Queens II",
-        "difficulty": "Hard",
-        "frequency": 39,
-        "url": "https://leetcode.com/problems/n-queens-ii",
-        "topics": [
-          "Backtracking",
-          "Algorithm X"
-        ]
-      },
-      {
-        "id": 76,
-        "title": "Valid Word Abbreviation",
-        "difficulty": "Easy",
-        "frequency": 39,
-        "url": "https://leetcode.com/problems/valid-word-abbreviation",
-        "topics": [
-          "Two Pointers",
-          "String"
-        ]
-      },
-      {
-        "id": 77,
-        "title": "Implement Trie (Prefix Tree)",
-        "difficulty": "Medium",
-        "frequency": 39,
-        "url": "https://leetcode.com/problems/implement-trie-prefix-tree",
-        "topics": [
-          "Hash Table",
-          "String",
-          "Design",
-          "Trie"
-        ]
-      },
-      {
-        "id": 78,
-        "title": "Path With Minimum Effort",
-        "difficulty": "Medium",
-        "frequency": 39,
-        "url": "https://leetcode.com/problems/path-with-minimum-effort",
-        "topics": [
-          "Array",
-          "Binary Search",
-          "Depth-First Search",
-          "Breadth-First Search",
-          "Union-Find",
-          "Heap (Priority Queue)",
-          "Matrix",
-          "Dijkstra's Algorithm"
-        ]
-      },
-      {
-        "id": 79,
-        "title": "Remove K Digits",
-        "difficulty": "Medium",
-        "frequency": 39,
-        "url": "https://leetcode.com/problems/remove-k-digits",
-        "topics": [
-          "String",
-          "Stack",
-          "Greedy",
-          "Monotonic Stack"
-        ]
-      },
-      {
-        "id": 80,
-        "title": "Best Time to Buy and Sell Stock",
-        "difficulty": "Easy",
-        "frequency": 39,
-        "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock",
-        "topics": [
-          "Array",
-          "Dynamic Programming"
-        ]
-      },
-      {
-        "id": 81,
-        "title": "Boats to Save People",
-        "difficulty": "Medium",
-        "frequency": 39,
-        "url": "https://leetcode.com/problems/boats-to-save-people",
-        "topics": [
-          "Array",
-          "Two Pointers",
-          "Greedy",
-          "Sorting",
-          "Timsort"
-        ]
-      },
-      {
-        "id": 82,
-        "title": "Alert Using Same Key-Card Three or More Times in a One Hour Period",
-        "difficulty": "Medium",
-        "frequency": 39,
-        "url": "https://leetcode.com/problems/alert-using-same-key-card-three-or-more-times-in-a-one-hour-period",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "String",
-          "Sorting"
-        ]
-      },
-      {
-        "id": 83,
-        "title": "Design Circular Queue",
-        "difficulty": "Medium",
-        "frequency": 39,
-        "url": "https://leetcode.com/problems/design-circular-queue",
-        "topics": [
-          "Array",
-          "Linked List",
-          "Design",
-          "Queue"
-        ]
-      },
-      {
-        "id": 84,
-        "title": "Paint Fence",
-        "difficulty": "Medium",
-        "frequency": 39,
-        "url": "https://leetcode.com/problems/paint-fence",
-        "topics": [
-          "Dynamic Programming"
-        ]
-      },
-      {
-        "id": 85,
-        "title": "Add Two Numbers",
-        "difficulty": "Medium",
-        "frequency": 39,
-        "url": "https://leetcode.com/problems/add-two-numbers",
-        "topics": [
-          "Linked List",
-          "Math",
-          "Recursion"
-        ]
-      },
-      {
-        "id": 86,
-        "title": "Jump Game II",
-        "difficulty": "Medium",
-        "frequency": 39,
-        "url": "https://leetcode.com/problems/jump-game-ii",
-        "topics": [
-          "Array",
-          "Dynamic Programming",
-          "Greedy"
-        ]
-      },
-      {
-        "id": 87,
-        "title": "The Maze",
-        "difficulty": "Medium",
-        "frequency": 39,
-        "url": "https://leetcode.com/problems/the-maze",
-        "topics": [
-          "Array",
-          "Depth-First Search",
-          "Breadth-First Search",
-          "Matrix"
-        ]
-      },
-      {
-        "id": 88,
-        "title": "Height of Binary Tree After Subtree Removal Queries",
-        "difficulty": "Hard",
-        "frequency": 39,
-        "url": "https://leetcode.com/problems/height-of-binary-tree-after-subtree-removal-queries",
-        "topics": [
-          "Array",
-          "Tree",
-          "Depth-First Search",
-          "Breadth-First Search",
-          "Binary Tree"
-        ]
-      },
-      {
-        "id": 89,
-        "title": "Design Circular Deque",
-        "difficulty": "Medium",
-        "frequency": 39,
-        "url": "https://leetcode.com/problems/design-circular-deque",
-        "topics": [
-          "Array",
-          "Linked List",
-          "Design",
-          "Queue"
-        ]
-      },
-      {
-        "id": 90,
-        "title": "Design Browser History",
-        "difficulty": "Medium",
-        "frequency": 39,
-        "url": "https://leetcode.com/problems/design-browser-history",
-        "topics": [
-          "Array",
-          "Linked List",
-          "Stack",
-          "Design",
-          "Doubly-Linked List",
-          "Data Stream"
-        ]
-      },
-      {
-        "id": 91,
-        "title": "Number of Islands",
-        "difficulty": "Medium",
-        "frequency": 39,
-        "url": "https://leetcode.com/problems/number-of-islands",
-        "topics": [
-          "Array",
-          "Depth-First Search",
-          "Breadth-First Search",
-          "Union-Find",
-          "Matrix"
-        ]
-      },
-      {
-        "id": 92,
+        "id": 41,
         "title": "Possible Bipartition",
         "difficulty": "Medium",
-        "frequency": 39,
+        "frequency": 48,
         "url": "https://leetcode.com/problems/possible-bipartition",
         "topics": [
           "Depth-First Search",
@@ -2535,7 +731,1347 @@
         ]
       },
       {
-        "id": 93,
+        "id": 42,
+        "title": "Merge Two Sorted Lists",
+        "difficulty": "Easy",
+        "frequency": 47,
+        "url": "https://leetcode.com/problems/merge-two-sorted-lists",
+        "topics": [
+          "Linked List",
+          "Recursion"
+        ]
+      },
+      {
+        "id": 43,
+        "title": "Reverse Only Letters",
+        "difficulty": "Easy",
+        "frequency": 47,
+        "url": "https://leetcode.com/problems/reverse-only-letters",
+        "topics": [
+          "Two Pointers",
+          "String"
+        ]
+      },
+      {
+        "id": 44,
+        "title": "Cheapest Flights Within K Stops",
+        "difficulty": "Medium",
+        "frequency": 47,
+        "url": "https://leetcode.com/problems/cheapest-flights-within-k-stops",
+        "topics": [
+          "Dynamic Programming",
+          "Depth-First Search",
+          "Breadth-First Search",
+          "Graph Theory",
+          "Heap (Priority Queue)",
+          "Shortest Path"
+        ]
+      },
+      {
+        "id": 45,
+        "title": "Design Browser History",
+        "difficulty": "Medium",
+        "frequency": 46,
+        "url": "https://leetcode.com/problems/design-browser-history",
+        "topics": [
+          "Array",
+          "Linked List",
+          "Stack",
+          "Design",
+          "Doubly-Linked List",
+          "Data Stream"
+        ]
+      },
+      {
+        "id": 46,
+        "title": "Time Based Key-Value Store",
+        "difficulty": "Medium",
+        "frequency": 46,
+        "url": "https://leetcode.com/problems/time-based-key-value-store",
+        "topics": [
+          "Hash Table",
+          "String",
+          "Binary Search",
+          "Design"
+        ]
+      },
+      {
+        "id": 47,
+        "title": "Design Circular Deque",
+        "difficulty": "Medium",
+        "frequency": 45,
+        "url": "https://leetcode.com/problems/design-circular-deque",
+        "topics": [
+          "Array",
+          "Linked List",
+          "Design",
+          "Queue"
+        ]
+      },
+      {
+        "id": 48,
+        "title": "Number of Ways to Form a Target String Given a Dictionary",
+        "difficulty": "Hard",
+        "frequency": 45,
+        "url": "https://leetcode.com/problems/number-of-ways-to-form-a-target-string-given-a-dictionary",
+        "topics": [
+          "Array",
+          "String",
+          "Dynamic Programming"
+        ]
+      },
+      {
+        "id": 49,
+        "title": "Number of Islands",
+        "difficulty": "Medium",
+        "frequency": 45,
+        "url": "https://leetcode.com/problems/number-of-islands",
+        "topics": [
+          "Array",
+          "Depth-First Search",
+          "Breadth-First Search",
+          "Union-Find",
+          "Matrix"
+        ]
+      },
+      {
+        "id": 50,
+        "title": "Maximize Distance to Closest Person",
+        "difficulty": "Medium",
+        "frequency": 43,
+        "url": "https://leetcode.com/problems/maximize-distance-to-closest-person",
+        "topics": [
+          "Array"
+        ]
+      },
+      {
+        "id": 51,
+        "title": "Graph Valid Tree",
+        "difficulty": "Medium",
+        "frequency": 43,
+        "url": "https://leetcode.com/problems/graph-valid-tree",
+        "topics": [
+          "Depth-First Search",
+          "Breadth-First Search",
+          "Union-Find",
+          "Graph Theory"
+        ]
+      },
+      {
+        "id": 52,
+        "title": "Most Frequent IDs",
+        "difficulty": "Medium",
+        "frequency": 42,
+        "url": "https://leetcode.com/problems/most-frequent-ids",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "Heap (Priority Queue)",
+          "Ordered Set"
+        ]
+      },
+      {
+        "id": 53,
+        "title": "Count Nodes Equal to Average of Subtree",
+        "difficulty": "Medium",
+        "frequency": 42,
+        "url": "https://leetcode.com/problems/count-nodes-equal-to-average-of-subtree",
+        "topics": [
+          "Tree",
+          "Depth-First Search",
+          "Binary Tree"
+        ]
+      },
+      {
+        "id": 54,
+        "title": "Making A Large Island",
+        "difficulty": "Hard",
+        "frequency": 39,
+        "url": "https://leetcode.com/problems/making-a-large-island",
+        "topics": [
+          "Array",
+          "Depth-First Search",
+          "Breadth-First Search",
+          "Union-Find",
+          "Matrix"
+        ]
+      },
+      {
+        "id": 55,
+        "title": "Keys and Rooms",
+        "difficulty": "Medium",
+        "frequency": 39,
+        "url": "https://leetcode.com/problems/keys-and-rooms",
+        "topics": [
+          "Depth-First Search",
+          "Breadth-First Search",
+          "Graph Theory"
+        ]
+      },
+      {
+        "id": 56,
+        "title": "Paint Fence",
+        "difficulty": "Medium",
+        "frequency": 38,
+        "url": "https://leetcode.com/problems/paint-fence",
+        "topics": [
+          "Dynamic Programming"
+        ]
+      },
+      {
+        "id": 57,
+        "title": "String Transformation",
+        "difficulty": "Hard",
+        "frequency": 37,
+        "url": "https://leetcode.com/problems/string-transformation",
+        "topics": [
+          "Math",
+          "String",
+          "Dynamic Programming",
+          "String Matching"
+        ]
+      },
+      {
+        "id": 58,
+        "title": "Design Circular Queue",
+        "difficulty": "Medium",
+        "frequency": 36,
+        "url": "https://leetcode.com/problems/design-circular-queue",
+        "topics": [
+          "Array",
+          "Linked List",
+          "Design",
+          "Queue"
+        ]
+      },
+      {
+        "id": 59,
+        "title": "Rotting Oranges",
+        "difficulty": "Medium",
+        "frequency": 35,
+        "url": "https://leetcode.com/problems/rotting-oranges",
+        "topics": [
+          "Array",
+          "Breadth-First Search",
+          "Matrix"
+        ]
+      },
+      {
+        "id": 60,
+        "title": "Meeting Rooms II",
+        "difficulty": "Medium",
+        "frequency": 35,
+        "url": "https://leetcode.com/problems/meeting-rooms-ii",
+        "topics": [
+          "Array",
+          "Two Pointers",
+          "Greedy",
+          "Sorting",
+          "Heap (Priority Queue)",
+          "Prefix Sum"
+        ]
+      },
+      {
+        "id": 61,
+        "title": "Encode and Decode Strings",
+        "difficulty": "Medium",
+        "frequency": 35,
+        "url": "https://leetcode.com/problems/encode-and-decode-strings",
+        "topics": [
+          "Array",
+          "String",
+          "Design"
+        ]
+      },
+      {
+        "id": 62,
+        "title": "Insert Delete GetRandom O(1)",
+        "difficulty": "Medium",
+        "frequency": 35,
+        "url": "https://leetcode.com/problems/insert-delete-getrandom-o1",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "Math",
+          "Design",
+          "Randomized"
+        ]
+      },
+      {
+        "id": 63,
+        "title": "Design File System",
+        "difficulty": "Medium",
+        "frequency": 35,
+        "url": "https://leetcode.com/problems/design-file-system",
+        "topics": [
+          "Hash Table",
+          "String",
+          "Design",
+          "Trie"
+        ]
+      },
+      {
+        "id": 64,
+        "title": "Min Stack",
+        "difficulty": "Medium",
+        "frequency": 34,
+        "url": "https://leetcode.com/problems/min-stack",
+        "topics": [
+          "Stack",
+          "Design"
+        ]
+      },
+      {
+        "id": 65,
+        "title": "Most Stones Removed with Same Row or Column",
+        "difficulty": "Medium",
+        "frequency": 33,
+        "url": "https://leetcode.com/problems/most-stones-removed-with-same-row-or-column",
+        "topics": [
+          "Hash Table",
+          "Depth-First Search",
+          "Union-Find",
+          "Graph Theory",
+          "Bipartite Graph"
+        ]
+      },
+      {
+        "id": 66,
+        "title": "Boats to Save People",
+        "difficulty": "Medium",
+        "frequency": 33,
+        "url": "https://leetcode.com/problems/boats-to-save-people",
+        "topics": [
+          "Array",
+          "Two Pointers",
+          "Greedy",
+          "Sorting",
+          "Timsort"
+        ]
+      },
+      {
+        "id": 67,
+        "title": "Populating Next Right Pointers in Each Node",
+        "difficulty": "Medium",
+        "frequency": 33,
+        "url": "https://leetcode.com/problems/populating-next-right-pointers-in-each-node",
+        "topics": [
+          "Linked List",
+          "Tree",
+          "Depth-First Search",
+          "Breadth-First Search",
+          "Binary Tree"
+        ]
+      },
+      {
+        "id": 68,
+        "title": "Remove K Digits",
+        "difficulty": "Medium",
+        "frequency": 31,
+        "url": "https://leetcode.com/problems/remove-k-digits",
+        "topics": [
+          "String",
+          "Stack",
+          "Greedy",
+          "Monotonic Stack"
+        ]
+      },
+      {
+        "id": 69,
+        "title": "Basic Calculator II",
+        "difficulty": "Medium",
+        "frequency": 31,
+        "url": "https://leetcode.com/problems/basic-calculator-ii",
+        "topics": [
+          "Math",
+          "String",
+          "Stack"
+        ]
+      },
+      {
+        "id": 70,
+        "title": "Populating Next Right Pointers in Each Node II",
+        "difficulty": "Medium",
+        "frequency": 31,
+        "url": "https://leetcode.com/problems/populating-next-right-pointers-in-each-node-ii",
+        "topics": [
+          "Linked List",
+          "Tree",
+          "Depth-First Search",
+          "Breadth-First Search",
+          "Binary Tree"
+        ]
+      },
+      {
+        "id": 71,
+        "title": "Roman to Integer",
+        "difficulty": "Easy",
+        "frequency": 30,
+        "url": "https://leetcode.com/problems/roman-to-integer",
+        "topics": [
+          "Hash Table",
+          "Math",
+          "String"
+        ]
+      },
+      {
+        "id": 72,
+        "title": "Path With Minimum Effort",
+        "difficulty": "Medium",
+        "frequency": 30,
+        "url": "https://leetcode.com/problems/path-with-minimum-effort",
+        "topics": [
+          "Array",
+          "Binary Search",
+          "Depth-First Search",
+          "Breadth-First Search",
+          "Union-Find",
+          "Heap (Priority Queue)",
+          "Matrix",
+          "Dijkstra's Algorithm"
+        ]
+      },
+      {
+        "id": 73,
+        "title": "Implement Trie (Prefix Tree)",
+        "difficulty": "Medium",
+        "frequency": 29,
+        "url": "https://leetcode.com/problems/implement-trie-prefix-tree",
+        "topics": [
+          "Hash Table",
+          "String",
+          "Design",
+          "Trie"
+        ]
+      },
+      {
+        "id": 74,
+        "title": "N-Queens II",
+        "difficulty": "Hard",
+        "frequency": 29,
+        "url": "https://leetcode.com/problems/n-queens-ii",
+        "topics": [
+          "Backtracking",
+          "Algorithm X"
+        ]
+      },
+      {
+        "id": 75,
+        "title": "Longest Univalue Path",
+        "difficulty": "Medium",
+        "frequency": 29,
+        "url": "https://leetcode.com/problems/longest-univalue-path",
+        "topics": [
+          "Tree",
+          "Depth-First Search",
+          "Binary Tree",
+          "DP on Trees"
+        ]
+      },
+      {
+        "id": 76,
+        "title": "The Maze",
+        "difficulty": "Medium",
+        "frequency": 25,
+        "url": "https://leetcode.com/problems/the-maze",
+        "topics": [
+          "Array",
+          "Depth-First Search",
+          "Breadth-First Search",
+          "Matrix"
+        ]
+      },
+      {
+        "id": 77,
+        "title": "Jump Game II",
+        "difficulty": "Medium",
+        "frequency": 25,
+        "url": "https://leetcode.com/problems/jump-game-ii",
+        "topics": [
+          "Array",
+          "Dynamic Programming",
+          "Greedy"
+        ]
+      },
+      {
+        "id": 78,
+        "title": "Regular Expression Matching",
+        "difficulty": "Hard",
+        "frequency": 25,
+        "url": "https://leetcode.com/problems/regular-expression-matching",
+        "topics": [
+          "String",
+          "Dynamic Programming",
+          "Recursion"
+        ]
+      },
+      {
+        "id": 79,
+        "title": "Add Two Numbers",
+        "difficulty": "Medium",
+        "frequency": 24,
+        "url": "https://leetcode.com/problems/add-two-numbers",
+        "topics": [
+          "Linked List",
+          "Math",
+          "Recursion"
+        ]
+      },
+      {
+        "id": 80,
+        "title": "Integer to English Words",
+        "difficulty": "Hard",
+        "frequency": 21,
+        "url": "https://leetcode.com/problems/integer-to-english-words",
+        "topics": [
+          "Math",
+          "String",
+          "Recursion"
+        ]
+      },
+      {
+        "id": 81,
+        "title": "Alert Using Same Key-Card Three or More Times in a One Hour Period",
+        "difficulty": "Medium",
+        "frequency": 19,
+        "url": "https://leetcode.com/problems/alert-using-same-key-card-three-or-more-times-in-a-one-hour-period",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "String",
+          "Sorting"
+        ]
+      },
+      {
+        "id": 82,
+        "title": "Height of Binary Tree After Subtree Removal Queries",
+        "difficulty": "Hard",
+        "frequency": 18,
+        "url": "https://leetcode.com/problems/height-of-binary-tree-after-subtree-removal-queries",
+        "topics": [
+          "Array",
+          "Tree",
+          "Depth-First Search",
+          "Breadth-First Search",
+          "Binary Tree"
+        ]
+      },
+      {
+        "id": 83,
+        "title": "Most Profitable Path in a Tree",
+        "difficulty": "Medium",
+        "frequency": 14,
+        "url": "https://leetcode.com/problems/most-profitable-path-in-a-tree",
+        "topics": [
+          "Array",
+          "Tree",
+          "Depth-First Search",
+          "Breadth-First Search",
+          "Graph Theory"
+        ]
+      }
+    ],
+    "5. All.csv": [
+      {
+        "id": 1,
+        "title": "Parallel Courses III",
+        "difficulty": "Hard",
+        "frequency": 100,
+        "url": "https://leetcode.com/problems/parallel-courses-iii",
+        "topics": [
+          "Array",
+          "Dynamic Programming",
+          "Graph Theory",
+          "Topological Sort",
+          "Directed Acyclic Graph"
+        ]
+      },
+      {
+        "id": 2,
+        "title": "Design In-Memory File System",
+        "difficulty": "Hard",
+        "frequency": 97,
+        "url": "https://leetcode.com/problems/design-in-memory-file-system",
+        "topics": [
+          "Hash Table",
+          "String",
+          "Design",
+          "Trie",
+          "Sorting"
+        ]
+      },
+      {
+        "id": 3,
+        "title": "Course Schedule II",
+        "difficulty": "Medium",
+        "frequency": 96,
+        "url": "https://leetcode.com/problems/course-schedule-ii",
+        "topics": [
+          "Depth-First Search",
+          "Breadth-First Search",
+          "Graph Theory",
+          "Topological Sort"
+        ]
+      },
+      {
+        "id": 4,
+        "title": "Happy Number",
+        "difficulty": "Easy",
+        "frequency": 93,
+        "url": "https://leetcode.com/problems/happy-number",
+        "topics": [
+          "Hash Table",
+          "Math",
+          "Two Pointers",
+          "Floyd's Cycle Finding Algorithm"
+        ]
+      },
+      {
+        "id": 5,
+        "title": "Maximum Number of Upgradable Servers",
+        "difficulty": "Medium",
+        "frequency": 90,
+        "url": "https://leetcode.com/problems/maximum-number-of-upgradable-servers",
+        "topics": [
+          "Array",
+          "Math",
+          "Binary Search"
+        ]
+      },
+      {
+        "id": 6,
+        "title": "Find the Maximum Length of a Good Subsequence I",
+        "difficulty": "Medium",
+        "frequency": 90,
+        "url": "https://leetcode.com/problems/find-the-maximum-length-of-a-good-subsequence-i",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "Dynamic Programming"
+        ]
+      },
+      {
+        "id": 7,
+        "title": "Minimum Array Length After Pair Removals",
+        "difficulty": "Medium",
+        "frequency": 89,
+        "url": "https://leetcode.com/problems/minimum-array-length-after-pair-removals",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "Two Pointers",
+          "Binary Search",
+          "Greedy",
+          "Counting"
+        ]
+      },
+      {
+        "id": 8,
+        "title": "Find the Maximum Length of a Good Subsequence II",
+        "difficulty": "Hard",
+        "frequency": 89,
+        "url": "https://leetcode.com/problems/find-the-maximum-length-of-a-good-subsequence-ii",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "Dynamic Programming"
+        ]
+      },
+      {
+        "id": 9,
+        "title": "Minimum Absolute Difference Between Two Values",
+        "difficulty": "Easy",
+        "frequency": 89,
+        "url": "https://leetcode.com/problems/minimum-absolute-difference-between-two-values",
+        "topics": [
+          "Array",
+          "Enumeration"
+        ]
+      },
+      {
+        "id": 10,
+        "title": "Minimum Window Substring",
+        "difficulty": "Hard",
+        "frequency": 89,
+        "url": "https://leetcode.com/problems/minimum-window-substring",
+        "topics": [
+          "Hash Table",
+          "String",
+          "Sliding Window"
+        ]
+      },
+      {
+        "id": 11,
+        "title": "Word Search II",
+        "difficulty": "Hard",
+        "frequency": 83,
+        "url": "https://leetcode.com/problems/word-search-ii",
+        "topics": [
+          "Array",
+          "String",
+          "Backtracking",
+          "Trie",
+          "Matrix"
+        ]
+      },
+      {
+        "id": 12,
+        "title": "Throne Inheritance",
+        "difficulty": "Medium",
+        "frequency": 83,
+        "url": "https://leetcode.com/problems/throne-inheritance",
+        "topics": [
+          "Hash Table",
+          "Tree",
+          "Depth-First Search",
+          "Design"
+        ]
+      },
+      {
+        "id": 13,
+        "title": "Step-By-Step Directions From a Binary Tree Node to Another",
+        "difficulty": "Medium",
+        "frequency": 82,
+        "url": "https://leetcode.com/problems/step-by-step-directions-from-a-binary-tree-node-to-another",
+        "topics": [
+          "String",
+          "Tree",
+          "Depth-First Search",
+          "Binary Tree",
+          "Binary Lifting",
+          "Lowest Common Ancestor"
+        ]
+      },
+      {
+        "id": 14,
+        "title": "Trapping Rain Water",
+        "difficulty": "Hard",
+        "frequency": 81,
+        "url": "https://leetcode.com/problems/trapping-rain-water",
+        "topics": [
+          "Array",
+          "Two Pointers",
+          "Dynamic Programming",
+          "Stack",
+          "Monotonic Stack"
+        ]
+      },
+      {
+        "id": 15,
+        "title": "Count Vowel Substrings of a String",
+        "difficulty": "Easy",
+        "frequency": 81,
+        "url": "https://leetcode.com/problems/count-vowel-substrings-of-a-string",
+        "topics": [
+          "Hash Table",
+          "String"
+        ]
+      },
+      {
+        "id": 16,
+        "title": "Calculate Amount Paid in Taxes",
+        "difficulty": "Easy",
+        "frequency": 79,
+        "url": "https://leetcode.com/problems/calculate-amount-paid-in-taxes",
+        "topics": [
+          "Array",
+          "Simulation"
+        ]
+      },
+      {
+        "id": 17,
+        "title": "Find All Anagrams in a String",
+        "difficulty": "Medium",
+        "frequency": 77,
+        "url": "https://leetcode.com/problems/find-all-anagrams-in-a-string",
+        "topics": [
+          "Hash Table",
+          "String",
+          "Sliding Window"
+        ]
+      },
+      {
+        "id": 18,
+        "title": "Painting the Walls",
+        "difficulty": "Hard",
+        "frequency": 76,
+        "url": "https://leetcode.com/problems/painting-the-walls",
+        "topics": [
+          "Array",
+          "Dynamic Programming"
+        ]
+      },
+      {
+        "id": 19,
+        "title": "Parallel Courses",
+        "difficulty": "Medium",
+        "frequency": 73,
+        "url": "https://leetcode.com/problems/parallel-courses",
+        "topics": [
+          "Graph Theory",
+          "Topological Sort",
+          "Directed Acyclic Graph"
+        ]
+      },
+      {
+        "id": 20,
+        "title": "Maximum Profit in Job Scheduling",
+        "difficulty": "Hard",
+        "frequency": 70,
+        "url": "https://leetcode.com/problems/maximum-profit-in-job-scheduling",
+        "topics": [
+          "Array",
+          "Binary Search",
+          "Dynamic Programming",
+          "Sorting"
+        ]
+      },
+      {
+        "id": 21,
+        "title": "Course Schedule",
+        "difficulty": "Medium",
+        "frequency": 69,
+        "url": "https://leetcode.com/problems/course-schedule",
+        "topics": [
+          "Depth-First Search",
+          "Breadth-First Search",
+          "Graph Theory",
+          "Topological Sort",
+          "Directed Acyclic Graph"
+        ]
+      },
+      {
+        "id": 22,
+        "title": "Shortest Word Distance",
+        "difficulty": "Easy",
+        "frequency": 67,
+        "url": "https://leetcode.com/problems/shortest-word-distance",
+        "topics": [
+          "Array",
+          "String"
+        ]
+      },
+      {
+        "id": 23,
+        "title": "Boundary of Binary Tree",
+        "difficulty": "Medium",
+        "frequency": 64,
+        "url": "https://leetcode.com/problems/boundary-of-binary-tree",
+        "topics": [
+          "Tree",
+          "Depth-First Search",
+          "Binary Tree"
+        ]
+      },
+      {
+        "id": 24,
+        "title": "Time Based Key-Value Store",
+        "difficulty": "Medium",
+        "frequency": 64,
+        "url": "https://leetcode.com/problems/time-based-key-value-store",
+        "topics": [
+          "Hash Table",
+          "String",
+          "Binary Search",
+          "Design"
+        ]
+      },
+      {
+        "id": 25,
+        "title": "Min Stack",
+        "difficulty": "Medium",
+        "frequency": 64,
+        "url": "https://leetcode.com/problems/min-stack",
+        "topics": [
+          "Stack",
+          "Design"
+        ]
+      },
+      {
+        "id": 26,
+        "title": "Maximum Number of Events That Can Be Attended",
+        "difficulty": "Medium",
+        "frequency": 61,
+        "url": "https://leetcode.com/problems/maximum-number-of-events-that-can-be-attended",
+        "topics": [
+          "Array",
+          "Greedy",
+          "Sorting",
+          "Heap (Priority Queue)"
+        ]
+      },
+      {
+        "id": 27,
+        "title": "Top K Frequent Elements",
+        "difficulty": "Medium",
+        "frequency": 60,
+        "url": "https://leetcode.com/problems/top-k-frequent-elements",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "Divide and Conquer",
+          "Sorting",
+          "Heap (Priority Queue)",
+          "Bucket Sort",
+          "Counting",
+          "Quickselect"
+        ]
+      },
+      {
+        "id": 28,
+        "title": "Simplify Path",
+        "difficulty": "Medium",
+        "frequency": 59,
+        "url": "https://leetcode.com/problems/simplify-path",
+        "topics": [
+          "String",
+          "Stack"
+        ]
+      },
+      {
+        "id": 29,
+        "title": "Maximum Number of Events That Can Be Attended II",
+        "difficulty": "Hard",
+        "frequency": 58,
+        "url": "https://leetcode.com/problems/maximum-number-of-events-that-can-be-attended-ii",
+        "topics": [
+          "Array",
+          "Binary Search",
+          "Dynamic Programming",
+          "Sorting"
+        ]
+      },
+      {
+        "id": 30,
+        "title": "Merge k Sorted Lists",
+        "difficulty": "Hard",
+        "frequency": 58,
+        "url": "https://leetcode.com/problems/merge-k-sorted-lists",
+        "topics": [
+          "Linked List",
+          "Divide and Conquer",
+          "Heap (Priority Queue)",
+          "Merge Sort",
+          "Tournament Sort"
+        ]
+      },
+      {
+        "id": 31,
+        "title": "Web Crawler",
+        "difficulty": "Medium",
+        "frequency": 58,
+        "url": "https://leetcode.com/problems/web-crawler",
+        "topics": [
+          "String",
+          "Depth-First Search",
+          "Breadth-First Search",
+          "Interactive"
+        ]
+      },
+      {
+        "id": 32,
+        "title": "Max Area of Island",
+        "difficulty": "Medium",
+        "frequency": 57,
+        "url": "https://leetcode.com/problems/max-area-of-island",
+        "topics": [
+          "Array",
+          "Depth-First Search",
+          "Breadth-First Search",
+          "Union-Find",
+          "Matrix"
+        ]
+      },
+      {
+        "id": 33,
+        "title": "Web Crawler Multithreaded",
+        "difficulty": "Medium",
+        "frequency": 56,
+        "url": "https://leetcode.com/problems/web-crawler-multithreaded",
+        "topics": [
+          "Depth-First Search",
+          "Breadth-First Search",
+          "Concurrency"
+        ]
+      },
+      {
+        "id": 34,
+        "title": "Merge Two Sorted Lists",
+        "difficulty": "Easy",
+        "frequency": 55,
+        "url": "https://leetcode.com/problems/merge-two-sorted-lists",
+        "topics": [
+          "Linked List",
+          "Recursion"
+        ]
+      },
+      {
+        "id": 35,
+        "title": "LRU Cache",
+        "difficulty": "Medium",
+        "frequency": 55,
+        "url": "https://leetcode.com/problems/lru-cache",
+        "topics": [
+          "Hash Table",
+          "Linked List",
+          "Design",
+          "Doubly-Linked List"
+        ]
+      },
+      {
+        "id": 36,
+        "title": "Shortest Distance to a Character",
+        "difficulty": "Easy",
+        "frequency": 54,
+        "url": "https://leetcode.com/problems/shortest-distance-to-a-character",
+        "topics": [
+          "Array",
+          "Two Pointers",
+          "String"
+        ]
+      },
+      {
+        "id": 37,
+        "title": "Sort Colors",
+        "difficulty": "Medium",
+        "frequency": 53,
+        "url": "https://leetcode.com/problems/sort-colors",
+        "topics": [
+          "Array",
+          "Two Pointers",
+          "Sorting",
+          "Quicksort",
+          "Bubble Sort"
+        ]
+      },
+      {
+        "id": 38,
+        "title": "Design HashMap",
+        "difficulty": "Easy",
+        "frequency": 53,
+        "url": "https://leetcode.com/problems/design-hashmap",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "Linked List",
+          "Design",
+          "Hash Function"
+        ]
+      },
+      {
+        "id": 39,
+        "title": "Two Sum",
+        "difficulty": "Easy",
+        "frequency": 53,
+        "url": "https://leetcode.com/problems/two-sum",
+        "topics": [
+          "Array",
+          "Hash Table"
+        ]
+      },
+      {
+        "id": 40,
+        "title": "Count Nodes Equal to Average of Subtree",
+        "difficulty": "Medium",
+        "frequency": 51,
+        "url": "https://leetcode.com/problems/count-nodes-equal-to-average-of-subtree",
+        "topics": [
+          "Tree",
+          "Depth-First Search",
+          "Binary Tree"
+        ]
+      },
+      {
+        "id": 41,
+        "title": "Remove Sub-Folders from the Filesystem",
+        "difficulty": "Medium",
+        "frequency": 51,
+        "url": "https://leetcode.com/problems/remove-sub-folders-from-the-filesystem",
+        "topics": [
+          "Array",
+          "String",
+          "Depth-First Search",
+          "Trie"
+        ]
+      },
+      {
+        "id": 42,
+        "title": "Design Circular Queue",
+        "difficulty": "Medium",
+        "frequency": 51,
+        "url": "https://leetcode.com/problems/design-circular-queue",
+        "topics": [
+          "Array",
+          "Linked List",
+          "Design",
+          "Queue"
+        ]
+      },
+      {
+        "id": 43,
+        "title": "Design Add and Search Words Data Structure",
+        "difficulty": "Medium",
+        "frequency": 50,
+        "url": "https://leetcode.com/problems/design-add-and-search-words-data-structure",
+        "topics": [
+          "String",
+          "Depth-First Search",
+          "Design",
+          "Trie"
+        ]
+      },
+      {
+        "id": 44,
+        "title": "Snapshot Array",
+        "difficulty": "Medium",
+        "frequency": 50,
+        "url": "https://leetcode.com/problems/snapshot-array",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "Binary Search",
+          "Design",
+          "Persistent Data Structure"
+        ]
+      },
+      {
+        "id": 45,
+        "title": "Task Scheduler",
+        "difficulty": "Medium",
+        "frequency": 48,
+        "url": "https://leetcode.com/problems/task-scheduler",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "Greedy",
+          "Sorting",
+          "Heap (Priority Queue)",
+          "Counting"
+        ]
+      },
+      {
+        "id": 46,
+        "title": "Design Hit Counter",
+        "difficulty": "Medium",
+        "frequency": 48,
+        "url": "https://leetcode.com/problems/design-hit-counter",
+        "topics": [
+          "Array",
+          "Binary Search",
+          "Design",
+          "Queue",
+          "Data Stream"
+        ]
+      },
+      {
+        "id": 47,
+        "title": "Single Element in a Sorted Array",
+        "difficulty": "Medium",
+        "frequency": 48,
+        "url": "https://leetcode.com/problems/single-element-in-a-sorted-array",
+        "topics": [
+          "Array",
+          "Binary Search"
+        ]
+      },
+      {
+        "id": 48,
+        "title": "Copy List with Random Pointer",
+        "difficulty": "Medium",
+        "frequency": 47,
+        "url": "https://leetcode.com/problems/copy-list-with-random-pointer",
+        "topics": [
+          "Hash Table",
+          "Linked List"
+        ]
+      },
+      {
+        "id": 49,
+        "title": "Parallel Courses II",
+        "difficulty": "Hard",
+        "frequency": 47,
+        "url": "https://leetcode.com/problems/parallel-courses-ii",
+        "topics": [
+          "Dynamic Programming",
+          "Bit Manipulation",
+          "Graph Theory",
+          "Bitmask",
+          "Directed Acyclic Graph"
+        ]
+      },
+      {
+        "id": 50,
+        "title": "Design Log Storage System",
+        "difficulty": "Medium",
+        "frequency": 47,
+        "url": "https://leetcode.com/problems/design-log-storage-system",
+        "topics": [
+          "Hash Table",
+          "String",
+          "Design",
+          "Ordered Set"
+        ]
+      },
+      {
+        "id": 51,
+        "title": "Logger Rate Limiter",
+        "difficulty": "Easy",
+        "frequency": 47,
+        "url": "https://leetcode.com/problems/logger-rate-limiter",
+        "topics": [
+          "Hash Table",
+          "Design",
+          "Data Stream"
+        ]
+      },
+      {
+        "id": 52,
+        "title": "Campus Bikes",
+        "difficulty": "Medium",
+        "frequency": 47,
+        "url": "https://leetcode.com/problems/campus-bikes",
+        "topics": [
+          "Array",
+          "Sorting",
+          "Heap (Priority Queue)"
+        ]
+      },
+      {
+        "id": 53,
+        "title": "Design File System",
+        "difficulty": "Medium",
+        "frequency": 47,
+        "url": "https://leetcode.com/problems/design-file-system",
+        "topics": [
+          "Hash Table",
+          "String",
+          "Design",
+          "Trie"
+        ]
+      },
+      {
+        "id": 54,
+        "title": "Basic Calculator",
+        "difficulty": "Hard",
+        "frequency": 45,
+        "url": "https://leetcode.com/problems/basic-calculator",
+        "topics": [
+          "Math",
+          "String",
+          "Stack",
+          "Recursion"
+        ]
+      },
+      {
+        "id": 55,
+        "title": "Possible Bipartition",
+        "difficulty": "Medium",
+        "frequency": 43,
+        "url": "https://leetcode.com/problems/possible-bipartition",
+        "topics": [
+          "Depth-First Search",
+          "Breadth-First Search",
+          "Union-Find",
+          "Graph Theory",
+          "Graph Coloring",
+          "Bipartite Graph"
+        ]
+      },
+      {
+        "id": 56,
+        "title": "Construct Quad Tree",
+        "difficulty": "Medium",
+        "frequency": 43,
+        "url": "https://leetcode.com/problems/construct-quad-tree",
+        "topics": [
+          "Array",
+          "Divide and Conquer",
+          "Tree",
+          "Matrix"
+        ]
+      },
+      {
+        "id": 57,
+        "title": "Cheapest Flights Within K Stops",
+        "difficulty": "Medium",
+        "frequency": 42,
+        "url": "https://leetcode.com/problems/cheapest-flights-within-k-stops",
+        "topics": [
+          "Dynamic Programming",
+          "Depth-First Search",
+          "Breadth-First Search",
+          "Graph Theory",
+          "Heap (Priority Queue)",
+          "Shortest Path"
+        ]
+      },
+      {
+        "id": 58,
+        "title": "Reverse Only Letters",
+        "difficulty": "Easy",
+        "frequency": 42,
+        "url": "https://leetcode.com/problems/reverse-only-letters",
+        "topics": [
+          "Two Pointers",
+          "String"
+        ]
+      },
+      {
+        "id": 59,
+        "title": "Design Browser History",
+        "difficulty": "Medium",
+        "frequency": 41,
+        "url": "https://leetcode.com/problems/design-browser-history",
+        "topics": [
+          "Array",
+          "Linked List",
+          "Stack",
+          "Design",
+          "Doubly-Linked List",
+          "Data Stream"
+        ]
+      },
+      {
+        "id": 60,
+        "title": "Design Circular Deque",
+        "difficulty": "Medium",
+        "frequency": 40,
+        "url": "https://leetcode.com/problems/design-circular-deque",
+        "topics": [
+          "Array",
+          "Linked List",
+          "Design",
+          "Queue"
+        ]
+      },
+      {
+        "id": 61,
+        "title": "Number of Ways to Form a Target String Given a Dictionary",
+        "difficulty": "Hard",
+        "frequency": 40,
+        "url": "https://leetcode.com/problems/number-of-ways-to-form-a-target-string-given-a-dictionary",
+        "topics": [
+          "Array",
+          "String",
+          "Dynamic Programming"
+        ]
+      },
+      {
+        "id": 62,
+        "title": "Number of Islands",
+        "difficulty": "Medium",
+        "frequency": 40,
+        "url": "https://leetcode.com/problems/number-of-islands",
+        "topics": [
+          "Array",
+          "Depth-First Search",
+          "Breadth-First Search",
+          "Union-Find",
+          "Matrix"
+        ]
+      },
+      {
+        "id": 63,
         "title": "Shortest Bridge",
         "difficulty": "Medium",
         "frequency": 39,
@@ -2548,23 +2084,33 @@
         ]
       },
       {
-        "id": 94,
-        "title": "Construct Quad Tree",
+        "id": 64,
+        "title": "Maximize Distance to Closest Person",
         "difficulty": "Medium",
-        "frequency": 39,
-        "url": "https://leetcode.com/problems/construct-quad-tree",
+        "frequency": 38,
+        "url": "https://leetcode.com/problems/maximize-distance-to-closest-person",
         "topics": [
-          "Array",
-          "Divide and Conquer",
-          "Tree",
-          "Matrix"
+          "Array"
         ]
       },
       {
-        "id": 95,
+        "id": 65,
+        "title": "Graph Valid Tree",
+        "difficulty": "Medium",
+        "frequency": 38,
+        "url": "https://leetcode.com/problems/graph-valid-tree",
+        "topics": [
+          "Depth-First Search",
+          "Breadth-First Search",
+          "Union-Find",
+          "Graph Theory"
+        ]
+      },
+      {
+        "id": 66,
         "title": "Decode String",
         "difficulty": "Medium",
-        "frequency": 39,
+        "frequency": 38,
         "url": "https://leetcode.com/problems/decode-string",
         "topics": [
           "String",
@@ -2573,65 +2119,379 @@
         ]
       },
       {
-        "id": 96,
-        "title": "Sort Colors",
+        "id": 67,
+        "title": "Most Frequent IDs",
         "difficulty": "Medium",
-        "frequency": 39,
-        "url": "https://leetcode.com/problems/sort-colors",
+        "frequency": 37,
+        "url": "https://leetcode.com/problems/most-frequent-ids",
         "topics": [
           "Array",
-          "Two Pointers",
-          "Sorting",
-          "Quicksort",
-          "Bubble Sort"
+          "Hash Table",
+          "Heap (Priority Queue)",
+          "Ordered Set"
         ]
       },
       {
-        "id": 97,
-        "title": "Binary Tree Inorder Traversal",
-        "difficulty": "Easy",
-        "frequency": 39,
-        "url": "https://leetcode.com/problems/binary-tree-inorder-traversal",
-        "topics": [
-          "Stack",
-          "Tree",
-          "Depth-First Search",
-          "Binary Tree"
-        ]
-      },
-      {
-        "id": 98,
-        "title": "Shortest Distance to a Character",
-        "difficulty": "Easy",
-        "frequency": 39,
-        "url": "https://leetcode.com/problems/shortest-distance-to-a-character",
-        "topics": [
-          "Array",
-          "Two Pointers",
-          "String"
-        ]
-      },
-      {
-        "id": 99,
-        "title": "Patching Array",
+        "id": 68,
+        "title": "Making A Large Island",
         "difficulty": "Hard",
-        "frequency": 39,
-        "url": "https://leetcode.com/problems/patching-array",
+        "frequency": 35,
+        "url": "https://leetcode.com/problems/making-a-large-island",
         "topics": [
           "Array",
-          "Greedy"
+          "Depth-First Search",
+          "Breadth-First Search",
+          "Union-Find",
+          "Matrix"
         ]
       },
       {
-        "id": 100,
+        "id": 69,
+        "title": "Keys and Rooms",
+        "difficulty": "Medium",
+        "frequency": 34,
+        "url": "https://leetcode.com/problems/keys-and-rooms",
+        "topics": [
+          "Depth-First Search",
+          "Breadth-First Search",
+          "Graph Theory"
+        ]
+      },
+      {
+        "id": 70,
+        "title": "Paint Fence",
+        "difficulty": "Medium",
+        "frequency": 33,
+        "url": "https://leetcode.com/problems/paint-fence",
+        "topics": [
+          "Dynamic Programming"
+        ]
+      },
+      {
+        "id": 71,
+        "title": "String Transformation",
+        "difficulty": "Hard",
+        "frequency": 33,
+        "url": "https://leetcode.com/problems/string-transformation",
+        "topics": [
+          "Math",
+          "String",
+          "Dynamic Programming",
+          "String Matching"
+        ]
+      },
+      {
+        "id": 72,
+        "title": "Rotting Oranges",
+        "difficulty": "Medium",
+        "frequency": 31,
+        "url": "https://leetcode.com/problems/rotting-oranges",
+        "topics": [
+          "Array",
+          "Breadth-First Search",
+          "Matrix"
+        ]
+      },
+      {
+        "id": 73,
+        "title": "Meeting Rooms II",
+        "difficulty": "Medium",
+        "frequency": 31,
+        "url": "https://leetcode.com/problems/meeting-rooms-ii",
+        "topics": [
+          "Array",
+          "Two Pointers",
+          "Greedy",
+          "Sorting",
+          "Heap (Priority Queue)",
+          "Prefix Sum"
+        ]
+      },
+      {
+        "id": 74,
+        "title": "Encode and Decode Strings",
+        "difficulty": "Medium",
+        "frequency": 31,
+        "url": "https://leetcode.com/problems/encode-and-decode-strings",
+        "topics": [
+          "Array",
+          "String",
+          "Design"
+        ]
+      },
+      {
+        "id": 75,
+        "title": "Insert Delete GetRandom O(1)",
+        "difficulty": "Medium",
+        "frequency": 30,
+        "url": "https://leetcode.com/problems/insert-delete-getrandom-o1",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "Math",
+          "Design",
+          "Randomized"
+        ]
+      },
+      {
+        "id": 76,
         "title": "Two Sum II - Input Array Is Sorted",
         "difficulty": "Medium",
-        "frequency": 39,
+        "frequency": 30,
         "url": "https://leetcode.com/problems/two-sum-ii-input-array-is-sorted",
         "topics": [
           "Array",
           "Two Pointers",
           "Binary Search"
+        ]
+      },
+      {
+        "id": 77,
+        "title": "Most Stones Removed with Same Row or Column",
+        "difficulty": "Medium",
+        "frequency": 29,
+        "url": "https://leetcode.com/problems/most-stones-removed-with-same-row-or-column",
+        "topics": [
+          "Hash Table",
+          "Depth-First Search",
+          "Union-Find",
+          "Graph Theory",
+          "Bipartite Graph"
+        ]
+      },
+      {
+        "id": 78,
+        "title": "Boats to Save People",
+        "difficulty": "Medium",
+        "frequency": 29,
+        "url": "https://leetcode.com/problems/boats-to-save-people",
+        "topics": [
+          "Array",
+          "Two Pointers",
+          "Greedy",
+          "Sorting",
+          "Timsort"
+        ]
+      },
+      {
+        "id": 79,
+        "title": "Populating Next Right Pointers in Each Node",
+        "difficulty": "Medium",
+        "frequency": 29,
+        "url": "https://leetcode.com/problems/populating-next-right-pointers-in-each-node",
+        "topics": [
+          "Linked List",
+          "Tree",
+          "Depth-First Search",
+          "Breadth-First Search",
+          "Binary Tree"
+        ]
+      },
+      {
+        "id": 80,
+        "title": "Remove K Digits",
+        "difficulty": "Medium",
+        "frequency": 27,
+        "url": "https://leetcode.com/problems/remove-k-digits",
+        "topics": [
+          "String",
+          "Stack",
+          "Greedy",
+          "Monotonic Stack"
+        ]
+      },
+      {
+        "id": 81,
+        "title": "Basic Calculator II",
+        "difficulty": "Medium",
+        "frequency": 27,
+        "url": "https://leetcode.com/problems/basic-calculator-ii",
+        "topics": [
+          "Math",
+          "String",
+          "Stack"
+        ]
+      },
+      {
+        "id": 82,
+        "title": "Populating Next Right Pointers in Each Node II",
+        "difficulty": "Medium",
+        "frequency": 27,
+        "url": "https://leetcode.com/problems/populating-next-right-pointers-in-each-node-ii",
+        "topics": [
+          "Linked List",
+          "Tree",
+          "Depth-First Search",
+          "Breadth-First Search",
+          "Binary Tree"
+        ]
+      },
+      {
+        "id": 83,
+        "title": "Roman to Integer",
+        "difficulty": "Easy",
+        "frequency": 26,
+        "url": "https://leetcode.com/problems/roman-to-integer",
+        "topics": [
+          "Hash Table",
+          "Math",
+          "String"
+        ]
+      },
+      {
+        "id": 84,
+        "title": "Path With Minimum Effort",
+        "difficulty": "Medium",
+        "frequency": 25,
+        "url": "https://leetcode.com/problems/path-with-minimum-effort",
+        "topics": [
+          "Array",
+          "Binary Search",
+          "Depth-First Search",
+          "Breadth-First Search",
+          "Union-Find",
+          "Heap (Priority Queue)",
+          "Matrix",
+          "Dijkstra's Algorithm"
+        ]
+      },
+      {
+        "id": 85,
+        "title": "Implement Trie (Prefix Tree)",
+        "difficulty": "Medium",
+        "frequency": 25,
+        "url": "https://leetcode.com/problems/implement-trie-prefix-tree",
+        "topics": [
+          "Hash Table",
+          "String",
+          "Design",
+          "Trie"
+        ]
+      },
+      {
+        "id": 86,
+        "title": "N-Queens II",
+        "difficulty": "Hard",
+        "frequency": 25,
+        "url": "https://leetcode.com/problems/n-queens-ii",
+        "topics": [
+          "Backtracking",
+          "Algorithm X"
+        ]
+      },
+      {
+        "id": 87,
+        "title": "Longest Univalue Path",
+        "difficulty": "Medium",
+        "frequency": 25,
+        "url": "https://leetcode.com/problems/longest-univalue-path",
+        "topics": [
+          "Tree",
+          "Depth-First Search",
+          "Binary Tree",
+          "DP on Trees"
+        ]
+      },
+      {
+        "id": 88,
+        "title": "The Maze",
+        "difficulty": "Medium",
+        "frequency": 21,
+        "url": "https://leetcode.com/problems/the-maze",
+        "topics": [
+          "Array",
+          "Depth-First Search",
+          "Breadth-First Search",
+          "Matrix"
+        ]
+      },
+      {
+        "id": 89,
+        "title": "Jump Game II",
+        "difficulty": "Medium",
+        "frequency": 21,
+        "url": "https://leetcode.com/problems/jump-game-ii",
+        "topics": [
+          "Array",
+          "Dynamic Programming",
+          "Greedy"
+        ]
+      },
+      {
+        "id": 90,
+        "title": "Regular Expression Matching",
+        "difficulty": "Hard",
+        "frequency": 21,
+        "url": "https://leetcode.com/problems/regular-expression-matching",
+        "topics": [
+          "String",
+          "Dynamic Programming",
+          "Recursion"
+        ]
+      },
+      {
+        "id": 91,
+        "title": "Add Two Numbers",
+        "difficulty": "Medium",
+        "frequency": 20,
+        "url": "https://leetcode.com/problems/add-two-numbers",
+        "topics": [
+          "Linked List",
+          "Math",
+          "Recursion"
+        ]
+      },
+      {
+        "id": 92,
+        "title": "Integer to English Words",
+        "difficulty": "Hard",
+        "frequency": 17,
+        "url": "https://leetcode.com/problems/integer-to-english-words",
+        "topics": [
+          "Math",
+          "String",
+          "Recursion"
+        ]
+      },
+      {
+        "id": 93,
+        "title": "Alert Using Same Key-Card Three or More Times in a One Hour Period",
+        "difficulty": "Medium",
+        "frequency": 16,
+        "url": "https://leetcode.com/problems/alert-using-same-key-card-three-or-more-times-in-a-one-hour-period",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "String",
+          "Sorting"
+        ]
+      },
+      {
+        "id": 94,
+        "title": "Height of Binary Tree After Subtree Removal Queries",
+        "difficulty": "Hard",
+        "frequency": 14,
+        "url": "https://leetcode.com/problems/height-of-binary-tree-after-subtree-removal-queries",
+        "topics": [
+          "Array",
+          "Tree",
+          "Depth-First Search",
+          "Breadth-First Search",
+          "Binary Tree"
+        ]
+      },
+      {
+        "id": 95,
+        "title": "Most Profitable Path in a Tree",
+        "difficulty": "Medium",
+        "frequency": 11,
+        "url": "https://leetcode.com/problems/most-profitable-path-in-a-tree",
+        "topics": [
+          "Array",
+          "Tree",
+          "Depth-First Search",
+          "Breadth-First Search",
+          "Graph Theory"
         ]
       }
     ]

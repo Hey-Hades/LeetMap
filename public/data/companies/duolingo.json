@@ -2,10 +2,25 @@
   "name": "Duolingo",
   "slug": "Duolingo",
   "dataKey": "duolingo",
-  "updatedAt": "2026-12-20T02:54:41.592Z",
+  "updatedAt": "2026-12-27T03:32:34.896Z",
   "problems": {
     "1. Thirty Days.csv": [],
-    "2. Three Months.csv": [],
+    "2. Three Months.csv": [
+      {
+        "id": 1,
+        "title": "Encrypt and Decrypt Strings",
+        "difficulty": "Hard",
+        "frequency": 100,
+        "url": "https://leetcode.com/problems/encrypt-and-decrypt-strings",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "String",
+          "Design",
+          "Trie"
+        ]
+      }
+    ],
     "3. Six Months.csv": [
       {
         "id": 1,
@@ -25,23 +40,9 @@
     "4. More Than Six Months.csv": [
       {
         "id": 1,
-        "title": "Encrypt and Decrypt Strings",
-        "difficulty": "Hard",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/encrypt-and-decrypt-strings",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "String",
-          "Design",
-          "Trie"
-        ]
-      },
-      {
-        "id": 2,
         "title": "Longest Increasing Path in a Matrix",
         "difficulty": "Hard",
-        "frequency": 93,
+        "frequency": 100,
         "url": "https://leetcode.com/problems/longest-increasing-path-in-a-matrix",
         "topics": [
           "Array",
@@ -56,15 +57,42 @@
         ]
       },
       {
+        "id": 2,
+        "title": "Encrypt and Decrypt Strings",
+        "difficulty": "Hard",
+        "frequency": 100,
+        "url": "https://leetcode.com/problems/encrypt-and-decrypt-strings",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "String",
+          "Design",
+          "Trie"
+        ]
+      },
+      {
         "id": 3,
         "title": "Task Scheduler II",
         "difficulty": "Medium",
-        "frequency": 88,
+        "frequency": 99,
         "url": "https://leetcode.com/problems/task-scheduler-ii",
         "topics": [
           "Array",
           "Hash Table",
           "Simulation"
+        ]
+      },
+      {
+        "id": 4,
+        "title": "Grid Teleportation Traversal",
+        "difficulty": "Medium",
+        "frequency": 87,
+        "url": "https://leetcode.com/problems/grid-teleportation-traversal",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "Breadth-First Search",
+          "Matrix"
         ]
       }
     ],
@@ -87,7 +115,7 @@
         "id": 2,
         "title": "K Radius Subarray Averages",
         "difficulty": "Medium",
-        "frequency": 83,
+        "frequency": 90,
         "url": "https://leetcode.com/problems/k-radius-subarray-averages",
         "topics": [
           "Array",
@@ -98,7 +126,7 @@
         "id": 3,
         "title": "Minimum Number of People to Teach",
         "difficulty": "Medium",
-        "frequency": 83,
+        "frequency": 90,
         "url": "https://leetcode.com/problems/minimum-number-of-people-to-teach",
         "topics": [
           "Array",
@@ -110,7 +138,7 @@
         "id": 4,
         "title": "Task Scheduler II",
         "difficulty": "Medium",
-        "frequency": 74,
+        "frequency": 67,
         "url": "https://leetcode.com/problems/task-scheduler-ii",
         "topics": [
           "Array",
@@ -122,7 +150,7 @@
         "id": 5,
         "title": "Longest Increasing Path in a Matrix",
         "difficulty": "Hard",
-        "frequency": 74,
+        "frequency": 60,
         "url": "https://leetcode.com/problems/longest-increasing-path-in-a-matrix",
         "topics": [
           "Array",
@@ -134,6 +162,19 @@
           "Memoization",
           "Matrix",
           "Directed Acyclic Graph"
+        ]
+      },
+      {
+        "id": 6,
+        "title": "Grid Teleportation Traversal",
+        "difficulty": "Medium",
+        "frequency": 50,
+        "url": "https://leetcode.com/problems/grid-teleportation-traversal",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "Breadth-First Search",
+          "Matrix"
         ]
       }
     ]

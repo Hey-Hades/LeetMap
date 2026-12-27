@@ -2,7 +2,7 @@
   "name": "Nielsen",
   "slug": "Nielsen",
   "dataKey": "nielsen",
-  "updatedAt": "2026-12-20T02:54:41.683Z",
+  "updatedAt": "2026-12-27T03:32:35.036Z",
   "problems": {
     "1. Thirty Days.csv": [
       {
@@ -46,19 +46,6 @@
     "4. More Than Six Months.csv": [
       {
         "id": 1,
-        "title": "Longest Palindromic Substring",
-        "difficulty": "Medium",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/longest-palindromic-substring",
-        "topics": [
-          "Two Pointers",
-          "String",
-          "Dynamic Programming",
-          "Manacher"
-        ]
-      },
-      {
-        "id": 2,
         "title": "Multiply Strings",
         "difficulty": "Medium",
         "frequency": 100,
@@ -70,24 +57,22 @@
         ]
       },
       {
-        "id": 3,
+        "id": 2,
         "title": "Jump Game",
         "difficulty": "Medium",
-        "frequency": 89,
+        "frequency": 91,
         "url": "https://leetcode.com/problems/jump-game",
         "topics": [
           "Array",
           "Dynamic Programming",
           "Greedy"
         ]
-      }
-    ],
-    "5. All.csv": [
+      },
       {
-        "id": 1,
+        "id": 3,
         "title": "Longest Palindromic Substring",
         "difficulty": "Medium",
-        "frequency": 100,
+        "frequency": 76,
         "url": "https://leetcode.com/problems/longest-palindromic-substring",
         "topics": [
           "Two Pointers",
@@ -95,21 +80,11 @@
           "Dynamic Programming",
           "Manacher"
         ]
-      },
+      }
+    ],
+    "5. All.csv": [
       {
-        "id": 2,
-        "title": "Multiply Strings",
-        "difficulty": "Medium",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/multiply-strings",
-        "topics": [
-          "Math",
-          "String",
-          "Simulation"
-        ]
-      },
-      {
-        "id": 3,
+        "id": 1,
         "title": "Maximum Swap",
         "difficulty": "Medium",
         "frequency": 100,
@@ -120,15 +95,40 @@
         ]
       },
       {
-        "id": 4,
+        "id": 2,
+        "title": "Multiply Strings",
+        "difficulty": "Medium",
+        "frequency": 75,
+        "url": "https://leetcode.com/problems/multiply-strings",
+        "topics": [
+          "Math",
+          "String",
+          "Simulation"
+        ]
+      },
+      {
+        "id": 3,
         "title": "Jump Game",
         "difficulty": "Medium",
-        "frequency": 88,
+        "frequency": 67,
         "url": "https://leetcode.com/problems/jump-game",
         "topics": [
           "Array",
           "Dynamic Programming",
           "Greedy"
+        ]
+      },
+      {
+        "id": 4,
+        "title": "Longest Palindromic Substring",
+        "difficulty": "Medium",
+        "frequency": 55,
+        "url": "https://leetcode.com/problems/longest-palindromic-substring",
+        "topics": [
+          "Two Pointers",
+          "String",
+          "Dynamic Programming",
+          "Manacher"
         ]
       }
     ]

@@ -2,7 +2,7 @@
   "name": "MAQ Software",
   "slug": "MAQ Software",
   "dataKey": "maq_software",
-  "updatedAt": "2026-12-20T02:54:41.649Z",
+  "updatedAt": "2026-12-27T03:32:34.980Z",
   "problems": {
     "1. Thirty Days.csv": [],
     "2. Three Months.csv": [],
@@ -10,32 +10,9 @@
     "4. More Than Six Months.csv": [
       {
         "id": 1,
-        "title": "Longest Substring Without Repeating Characters",
-        "difficulty": "Medium",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters",
-        "topics": [
-          "Hash Table",
-          "String",
-          "Sliding Window"
-        ]
-      },
-      {
-        "id": 2,
-        "title": "Longest Palindromic Subsequence",
-        "difficulty": "Medium",
-        "frequency": 89,
-        "url": "https://leetcode.com/problems/longest-palindromic-subsequence",
-        "topics": [
-          "String",
-          "Dynamic Programming"
-        ]
-      },
-      {
-        "id": 3,
         "title": "Longest Valid Parentheses",
         "difficulty": "Hard",
-        "frequency": 89,
+        "frequency": 100,
         "url": "https://leetcode.com/problems/longest-valid-parentheses",
         "topics": [
           "String",
@@ -45,10 +22,21 @@
         ]
       },
       {
-        "id": 4,
+        "id": 2,
+        "title": "Longest Palindromic Subsequence",
+        "difficulty": "Medium",
+        "frequency": 96,
+        "url": "https://leetcode.com/problems/longest-palindromic-subsequence",
+        "topics": [
+          "String",
+          "Dynamic Programming"
+        ]
+      },
+      {
+        "id": 3,
         "title": "Delete Duplicate Emails",
         "difficulty": "Easy",
-        "frequency": 89,
+        "frequency": 83,
         "url": "https://leetcode.com/problems/delete-duplicate-emails",
         "topics": [
           "Database"
@@ -69,21 +57,22 @@
       },
       {
         "id": 2,
-        "title": "Longest Substring Without Repeating Characters",
-        "difficulty": "Medium",
-        "frequency": 78,
-        "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters",
+        "title": "Longest Valid Parentheses",
+        "difficulty": "Hard",
+        "frequency": 51,
+        "url": "https://leetcode.com/problems/longest-valid-parentheses",
         "topics": [
-          "Hash Table",
           "String",
-          "Sliding Window"
+          "Dynamic Programming",
+          "Stack",
+          "Bracket Sequences"
         ]
       },
       {
         "id": 3,
         "title": "Longest Palindromic Subsequence",
         "difficulty": "Medium",
-        "frequency": 69,
+        "frequency": 49,
         "url": "https://leetcode.com/problems/longest-palindromic-subsequence",
         "topics": [
           "String",
@@ -94,23 +83,10 @@
         "id": 4,
         "title": "Delete Duplicate Emails",
         "difficulty": "Easy",
-        "frequency": 69,
+        "frequency": 41,
         "url": "https://leetcode.com/problems/delete-duplicate-emails",
         "topics": [
           "Database"
-        ]
-      },
-      {
-        "id": 5,
-        "title": "Longest Valid Parentheses",
-        "difficulty": "Hard",
-        "frequency": 69,
-        "url": "https://leetcode.com/problems/longest-valid-parentheses",
-        "topics": [
-          "String",
-          "Dynamic Programming",
-          "Stack",
-          "Bracket Sequences"
         ]
       }
     ]

@@ -2,7 +2,7 @@
   "name": "Roku",
   "slug": "Roku",
   "dataKey": "roku",
-  "updatedAt": "2026-12-20T02:54:41.700Z",
+  "updatedAt": "2026-12-27T03:32:35.076Z",
   "problems": {
     "1. Thirty Days.csv": [],
     "2. Three Months.csv": [
@@ -36,21 +36,20 @@
     "4. More Than Six Months.csv": [
       {
         "id": 1,
-        "title": "Decode String",
+        "title": "Minimum Cost For Tickets",
         "difficulty": "Medium",
         "frequency": 100,
-        "url": "https://leetcode.com/problems/decode-string",
+        "url": "https://leetcode.com/problems/minimum-cost-for-tickets",
         "topics": [
-          "String",
-          "Stack",
-          "Recursion"
+          "Array",
+          "Dynamic Programming"
         ]
       },
       {
         "id": 2,
         "title": "Shortest Path to Get All Keys",
         "difficulty": "Hard",
-        "frequency": 100,
+        "frequency": 95,
         "url": "https://leetcode.com/problems/shortest-path-to-get-all-keys",
         "topics": [
           "Array",
@@ -63,7 +62,7 @@
         "id": 3,
         "title": "Top K Frequent Elements",
         "difficulty": "Medium",
-        "frequency": 100,
+        "frequency": 93,
         "url": "https://leetcode.com/problems/top-k-frequent-elements",
         "topics": [
           "Array",
@@ -78,109 +77,20 @@
       },
       {
         "id": 4,
-        "title": "Minimum Cost For Tickets",
-        "difficulty": "Medium",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/minimum-cost-for-tickets",
+        "title": "Three Equal Parts",
+        "difficulty": "Hard",
+        "frequency": 92,
+        "url": "https://leetcode.com/problems/three-equal-parts",
         "topics": [
           "Array",
-          "Dynamic Programming"
+          "Math"
         ]
       },
       {
         "id": 5,
-        "title": "Backspace String Compare",
-        "difficulty": "Easy",
-        "frequency": 87,
-        "url": "https://leetcode.com/problems/backspace-string-compare",
-        "topics": [
-          "Two Pointers",
-          "String",
-          "Stack",
-          "Simulation"
-        ]
-      },
-      {
-        "id": 6,
-        "title": "Multiply Strings",
-        "difficulty": "Medium",
-        "frequency": 87,
-        "url": "https://leetcode.com/problems/multiply-strings",
-        "topics": [
-          "Math",
-          "String",
-          "Simulation"
-        ]
-      },
-      {
-        "id": 7,
-        "title": "24 Game",
-        "difficulty": "Hard",
-        "frequency": 87,
-        "url": "https://leetcode.com/problems/24-game",
-        "topics": [
-          "Array",
-          "Math",
-          "Backtracking"
-        ]
-      },
-      {
-        "id": 8,
-        "title": "Valid Palindrome II",
-        "difficulty": "Easy",
-        "frequency": 87,
-        "url": "https://leetcode.com/problems/valid-palindrome-ii",
-        "topics": [
-          "Two Pointers",
-          "String",
-          "Greedy"
-        ]
-      },
-      {
-        "id": 9,
-        "title": "Valid Parenthesis String",
-        "difficulty": "Medium",
-        "frequency": 87,
-        "url": "https://leetcode.com/problems/valid-parenthesis-string",
-        "topics": [
-          "String",
-          "Dynamic Programming",
-          "Stack",
-          "Greedy",
-          "Bracket Sequences"
-        ]
-      },
-      {
-        "id": 10,
-        "title": "3Sum",
-        "difficulty": "Medium",
-        "frequency": 87,
-        "url": "https://leetcode.com/problems/3sum",
-        "topics": [
-          "Array",
-          "Two Pointers",
-          "Sorting"
-        ]
-      },
-      {
-        "id": 11,
-        "title": "Max Area of Island",
-        "difficulty": "Medium",
-        "frequency": 87,
-        "url": "https://leetcode.com/problems/max-area-of-island",
-        "topics": [
-          "Array",
-          "Depth-First Search",
-          "Breadth-First Search",
-          "Union-Find",
-          "Matrix"
-        ]
-      },
-      {
-        "id": 12,
         "title": "Vertical Order Traversal of a Binary Tree",
         "difficulty": "Hard",
-        "frequency": 87,
+        "frequency": 86,
         "url": "https://leetcode.com/problems/vertical-order-traversal-of-a-binary-tree",
         "topics": [
           "Hash Table",
@@ -192,24 +102,10 @@
         ]
       },
       {
-        "id": 13,
-        "title": "Asteroid Collision",
-        "difficulty": "Medium",
-        "frequency": 87,
-        "url": "https://leetcode.com/problems/asteroid-collision",
-        "topics": [
-          "Array",
-          "Stack",
-          "Simulation"
-        ]
-      }
-    ],
-    "5. All.csv": [
-      {
-        "id": 1,
+        "id": 6,
         "title": "Decode String",
         "difficulty": "Medium",
-        "frequency": 100,
+        "frequency": 85,
         "url": "https://leetcode.com/problems/decode-string",
         "topics": [
           "String",
@@ -218,51 +114,10 @@
         ]
       },
       {
-        "id": 2,
-        "title": "Shortest Path to Get All Keys",
-        "difficulty": "Hard",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/shortest-path-to-get-all-keys",
-        "topics": [
-          "Array",
-          "Bit Manipulation",
-          "Breadth-First Search",
-          "Matrix"
-        ]
-      },
-      {
-        "id": 3,
-        "title": "Top K Frequent Elements",
-        "difficulty": "Medium",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/top-k-frequent-elements",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "Divide and Conquer",
-          "Sorting",
-          "Heap (Priority Queue)",
-          "Bucket Sort",
-          "Counting",
-          "Quickselect"
-        ]
-      },
-      {
-        "id": 4,
-        "title": "Minimum Cost For Tickets",
-        "difficulty": "Medium",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/minimum-cost-for-tickets",
-        "topics": [
-          "Array",
-          "Dynamic Programming"
-        ]
-      },
-      {
-        "id": 5,
+        "id": 7,
         "title": "LRU Cache",
         "difficulty": "Medium",
-        "frequency": 87,
+        "frequency": 85,
         "url": "https://leetcode.com/problems/lru-cache",
         "topics": [
           "Hash Table",
@@ -272,73 +127,10 @@
         ]
       },
       {
-        "id": 6,
-        "title": "Backspace String Compare",
-        "difficulty": "Easy",
-        "frequency": 87,
-        "url": "https://leetcode.com/problems/backspace-string-compare",
-        "topics": [
-          "Two Pointers",
-          "String",
-          "Stack",
-          "Simulation"
-        ]
-      },
-      {
-        "id": 7,
-        "title": "Multiply Strings",
-        "difficulty": "Medium",
-        "frequency": 87,
-        "url": "https://leetcode.com/problems/multiply-strings",
-        "topics": [
-          "Math",
-          "String",
-          "Simulation"
-        ]
-      },
-      {
         "id": 8,
-        "title": "24 Game",
-        "difficulty": "Hard",
-        "frequency": 87,
-        "url": "https://leetcode.com/problems/24-game",
-        "topics": [
-          "Array",
-          "Math",
-          "Backtracking"
-        ]
-      },
-      {
-        "id": 9,
-        "title": "Valid Palindrome II",
-        "difficulty": "Easy",
-        "frequency": 87,
-        "url": "https://leetcode.com/problems/valid-palindrome-ii",
-        "topics": [
-          "Two Pointers",
-          "String",
-          "Greedy"
-        ]
-      },
-      {
-        "id": 10,
-        "title": "Valid Parenthesis String",
-        "difficulty": "Medium",
-        "frequency": 87,
-        "url": "https://leetcode.com/problems/valid-parenthesis-string",
-        "topics": [
-          "String",
-          "Dynamic Programming",
-          "Stack",
-          "Greedy",
-          "Bracket Sequences"
-        ]
-      },
-      {
-        "id": 11,
         "title": "Max Area of Island",
         "difficulty": "Medium",
-        "frequency": 87,
+        "frequency": 84,
         "url": "https://leetcode.com/problems/max-area-of-island",
         "topics": [
           "Array",
@@ -349,49 +141,10 @@
         ]
       },
       {
-        "id": 12,
-        "title": "3Sum",
-        "difficulty": "Medium",
-        "frequency": 87,
-        "url": "https://leetcode.com/problems/3sum",
-        "topics": [
-          "Array",
-          "Two Pointers",
-          "Sorting"
-        ]
-      },
-      {
-        "id": 13,
-        "title": "Vertical Order Traversal of a Binary Tree",
-        "difficulty": "Hard",
-        "frequency": 87,
-        "url": "https://leetcode.com/problems/vertical-order-traversal-of-a-binary-tree",
-        "topics": [
-          "Hash Table",
-          "Tree",
-          "Depth-First Search",
-          "Breadth-First Search",
-          "Sorting",
-          "Binary Tree"
-        ]
-      },
-      {
-        "id": 14,
-        "title": "Asteroid Collision",
-        "difficulty": "Medium",
-        "frequency": 87,
-        "url": "https://leetcode.com/problems/asteroid-collision",
-        "topics": [
-          "Array",
-          "Stack",
-          "Simulation"
-        ]
-      },
-      {
-        "id": 15,
+        "id": 9,
         "title": "Longest Valid Parentheses",
         "difficulty": "Hard",
-        "frequency": 87,
+        "frequency": 84,
         "url": "https://leetcode.com/problems/longest-valid-parentheses",
         "topics": [
           "String",
@@ -401,10 +154,115 @@
         ]
       },
       {
-        "id": 16,
+        "id": 10,
+        "title": "Asteroid Collision",
+        "difficulty": "Medium",
+        "frequency": 70,
+        "url": "https://leetcode.com/problems/asteroid-collision",
+        "topics": [
+          "Array",
+          "Stack",
+          "Simulation"
+        ]
+      },
+      {
+        "id": 11,
+        "title": "Valid Parenthesis String",
+        "difficulty": "Medium",
+        "frequency": 65,
+        "url": "https://leetcode.com/problems/valid-parenthesis-string",
+        "topics": [
+          "String",
+          "Dynamic Programming",
+          "Stack",
+          "Greedy",
+          "Bracket Sequences"
+        ]
+      },
+      {
+        "id": 12,
+        "title": "24 Game",
+        "difficulty": "Hard",
+        "frequency": 46,
+        "url": "https://leetcode.com/problems/24-game",
+        "topics": [
+          "Array",
+          "Math",
+          "Backtracking"
+        ]
+      },
+      {
+        "id": 13,
+        "title": "Valid Palindrome II",
+        "difficulty": "Easy",
+        "frequency": 45,
+        "url": "https://leetcode.com/problems/valid-palindrome-ii",
+        "topics": [
+          "Two Pointers",
+          "String",
+          "Greedy"
+        ]
+      }
+    ],
+    "5. All.csv": [
+      {
+        "id": 1,
+        "title": "Maximum Points You Can Obtain from Cards",
+        "difficulty": "Medium",
+        "frequency": 100,
+        "url": "https://leetcode.com/problems/maximum-points-you-can-obtain-from-cards",
+        "topics": [
+          "Array",
+          "Sliding Window",
+          "Prefix Sum"
+        ]
+      },
+      {
+        "id": 2,
+        "title": "Minimum Cost For Tickets",
+        "difficulty": "Medium",
+        "frequency": 99,
+        "url": "https://leetcode.com/problems/minimum-cost-for-tickets",
+        "topics": [
+          "Array",
+          "Dynamic Programming"
+        ]
+      },
+      {
+        "id": 3,
+        "title": "Shortest Path to Get All Keys",
+        "difficulty": "Hard",
+        "frequency": 93,
+        "url": "https://leetcode.com/problems/shortest-path-to-get-all-keys",
+        "topics": [
+          "Array",
+          "Bit Manipulation",
+          "Breadth-First Search",
+          "Matrix"
+        ]
+      },
+      {
+        "id": 4,
+        "title": "Top K Frequent Elements",
+        "difficulty": "Medium",
+        "frequency": 92,
+        "url": "https://leetcode.com/problems/top-k-frequent-elements",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "Divide and Conquer",
+          "Sorting",
+          "Heap (Priority Queue)",
+          "Bucket Sort",
+          "Counting",
+          "Quickselect"
+        ]
+      },
+      {
+        "id": 5,
         "title": "Three Equal Parts",
         "difficulty": "Hard",
-        "frequency": 87,
+        "frequency": 91,
         "url": "https://leetcode.com/problems/three-equal-parts",
         "topics": [
           "Array",
@@ -412,10 +270,10 @@
         ]
       },
       {
-        "id": 17,
+        "id": 6,
         "title": "Max Stack",
         "difficulty": "Hard",
-        "frequency": 87,
+        "frequency": 90,
         "url": "https://leetcode.com/problems/max-stack",
         "topics": [
           "Linked List",
@@ -426,15 +284,120 @@
         ]
       },
       {
-        "id": 18,
-        "title": "Maximum Points You Can Obtain from Cards",
+        "id": 7,
+        "title": "Vertical Order Traversal of a Binary Tree",
+        "difficulty": "Hard",
+        "frequency": 85,
+        "url": "https://leetcode.com/problems/vertical-order-traversal-of-a-binary-tree",
+        "topics": [
+          "Hash Table",
+          "Tree",
+          "Depth-First Search",
+          "Breadth-First Search",
+          "Sorting",
+          "Binary Tree"
+        ]
+      },
+      {
+        "id": 8,
+        "title": "Decode String",
         "difficulty": "Medium",
-        "frequency": 87,
-        "url": "https://leetcode.com/problems/maximum-points-you-can-obtain-from-cards",
+        "frequency": 83,
+        "url": "https://leetcode.com/problems/decode-string",
+        "topics": [
+          "String",
+          "Stack",
+          "Recursion"
+        ]
+      },
+      {
+        "id": 9,
+        "title": "LRU Cache",
+        "difficulty": "Medium",
+        "frequency": 83,
+        "url": "https://leetcode.com/problems/lru-cache",
+        "topics": [
+          "Hash Table",
+          "Linked List",
+          "Design",
+          "Doubly-Linked List"
+        ]
+      },
+      {
+        "id": 10,
+        "title": "Max Area of Island",
+        "difficulty": "Medium",
+        "frequency": 83,
+        "url": "https://leetcode.com/problems/max-area-of-island",
         "topics": [
           "Array",
-          "Sliding Window",
-          "Prefix Sum"
+          "Depth-First Search",
+          "Breadth-First Search",
+          "Union-Find",
+          "Matrix"
+        ]
+      },
+      {
+        "id": 11,
+        "title": "Longest Valid Parentheses",
+        "difficulty": "Hard",
+        "frequency": 83,
+        "url": "https://leetcode.com/problems/longest-valid-parentheses",
+        "topics": [
+          "String",
+          "Dynamic Programming",
+          "Stack",
+          "Bracket Sequences"
+        ]
+      },
+      {
+        "id": 12,
+        "title": "Asteroid Collision",
+        "difficulty": "Medium",
+        "frequency": 69,
+        "url": "https://leetcode.com/problems/asteroid-collision",
+        "topics": [
+          "Array",
+          "Stack",
+          "Simulation"
+        ]
+      },
+      {
+        "id": 13,
+        "title": "Valid Parenthesis String",
+        "difficulty": "Medium",
+        "frequency": 64,
+        "url": "https://leetcode.com/problems/valid-parenthesis-string",
+        "topics": [
+          "String",
+          "Dynamic Programming",
+          "Stack",
+          "Greedy",
+          "Bracket Sequences"
+        ]
+      },
+      {
+        "id": 14,
+        "title": "24 Game",
+        "difficulty": "Hard",
+        "frequency": 44,
+        "url": "https://leetcode.com/problems/24-game",
+        "topics": [
+          "Array",
+          "Math",
+          "Backtracking"
+        ]
+      },
+      {
+        "id": 15,
+        "title": "Valid Palindrome II",
+        "difficulty": "Easy",
+        "frequency": 43,
+        "url": "https://leetcode.com/problems/valid-palindrome-ii",
+        "topics": [
+          "Two Pointers",
+          "String",
+          "Greedy"
         ]
       }
     ]

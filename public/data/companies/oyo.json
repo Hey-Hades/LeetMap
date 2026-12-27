@@ -2,7 +2,7 @@
   "name": "oyo",
   "slug": "oyo",
   "dataKey": "oyo",
-  "updatedAt": "2026-12-20T02:54:41.735Z",
+  "updatedAt": "2026-12-27T03:32:35.155Z",
   "problems": {
     "1. Thirty Days.csv": [],
     "2. Three Months.csv": [],
@@ -24,170 +24,20 @@
     "4. More Than Six Months.csv": [
       {
         "id": 1,
-        "title": "Koko Eating Bananas",
-        "difficulty": "Medium",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/koko-eating-bananas",
-        "topics": [
-          "Array",
-          "Binary Search"
-        ]
-      },
-      {
-        "id": 2,
-        "title": "Merge k Sorted Lists",
-        "difficulty": "Hard",
-        "frequency": 88,
-        "url": "https://leetcode.com/problems/merge-k-sorted-lists",
-        "topics": [
-          "Linked List",
-          "Divide and Conquer",
-          "Heap (Priority Queue)",
-          "Merge Sort",
-          "Tournament Sort"
-        ]
-      },
-      {
-        "id": 3,
-        "title": "Copy List with Random Pointer",
-        "difficulty": "Medium",
-        "frequency": 88,
-        "url": "https://leetcode.com/problems/copy-list-with-random-pointer",
-        "topics": [
-          "Hash Table",
-          "Linked List"
-        ]
-      },
-      {
-        "id": 4,
-        "title": "Longest Common Prefix",
-        "difficulty": "Easy",
-        "frequency": 88,
-        "url": "https://leetcode.com/problems/longest-common-prefix",
-        "topics": [
-          "Array",
-          "String",
-          "Trie"
-        ]
-      },
-      {
-        "id": 5,
-        "title": "Furthest Building You Can Reach",
-        "difficulty": "Medium",
-        "frequency": 88,
-        "url": "https://leetcode.com/problems/furthest-building-you-can-reach",
-        "topics": [
-          "Array",
-          "Greedy",
-          "Heap (Priority Queue)"
-        ]
-      },
-      {
-        "id": 6,
-        "title": "House Robber III",
-        "difficulty": "Medium",
-        "frequency": 88,
-        "url": "https://leetcode.com/problems/house-robber-iii",
-        "topics": [
-          "Dynamic Programming",
-          "Tree",
-          "Depth-First Search",
-          "Binary Tree",
-          "DP on Trees"
-        ]
-      },
-      {
-        "id": 7,
         "title": "Move Zeroes",
         "difficulty": "Easy",
-        "frequency": 88,
+        "frequency": 100,
         "url": "https://leetcode.com/problems/move-zeroes",
         "topics": [
           "Array",
           "Two Pointers"
         ]
-      }
-    ],
-    "5. All.csv": [
-      {
-        "id": 1,
-        "title": "Koko Eating Bananas",
-        "difficulty": "Medium",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/koko-eating-bananas",
-        "topics": [
-          "Array",
-          "Binary Search"
-        ]
       },
       {
         "id": 2,
-        "title": "Copy List with Random Pointer",
-        "difficulty": "Medium",
-        "frequency": 88,
-        "url": "https://leetcode.com/problems/copy-list-with-random-pointer",
-        "topics": [
-          "Hash Table",
-          "Linked List"
-        ]
-      },
-      {
-        "id": 3,
-        "title": "Furthest Building You Can Reach",
-        "difficulty": "Medium",
-        "frequency": 88,
-        "url": "https://leetcode.com/problems/furthest-building-you-can-reach",
-        "topics": [
-          "Array",
-          "Greedy",
-          "Heap (Priority Queue)"
-        ]
-      },
-      {
-        "id": 4,
-        "title": "House Robber III",
-        "difficulty": "Medium",
-        "frequency": 88,
-        "url": "https://leetcode.com/problems/house-robber-iii",
-        "topics": [
-          "Dynamic Programming",
-          "Tree",
-          "Depth-First Search",
-          "Binary Tree",
-          "DP on Trees"
-        ]
-      },
-      {
-        "id": 5,
-        "title": "Merge k Sorted Lists",
-        "difficulty": "Hard",
-        "frequency": 88,
-        "url": "https://leetcode.com/problems/merge-k-sorted-lists",
-        "topics": [
-          "Linked List",
-          "Divide and Conquer",
-          "Heap (Priority Queue)",
-          "Merge Sort",
-          "Tournament Sort"
-        ]
-      },
-      {
-        "id": 6,
-        "title": "Longest Common Prefix",
-        "difficulty": "Easy",
-        "frequency": 88,
-        "url": "https://leetcode.com/problems/longest-common-prefix",
-        "topics": [
-          "Array",
-          "String",
-          "Trie"
-        ]
-      },
-      {
-        "id": 7,
         "title": "Movement of Robots",
         "difficulty": "Medium",
-        "frequency": 88,
+        "frequency": 87,
         "url": "https://leetcode.com/problems/movement-of-robots",
         "topics": [
           "Array",
@@ -197,14 +47,163 @@
         ]
       },
       {
-        "id": 8,
+        "id": 3,
+        "title": "Furthest Building You Can Reach",
+        "difficulty": "Medium",
+        "frequency": 87,
+        "url": "https://leetcode.com/problems/furthest-building-you-can-reach",
+        "topics": [
+          "Array",
+          "Greedy",
+          "Heap (Priority Queue)"
+        ]
+      },
+      {
+        "id": 4,
+        "title": "Koko Eating Bananas",
+        "difficulty": "Medium",
+        "frequency": 81,
+        "url": "https://leetcode.com/problems/koko-eating-bananas",
+        "topics": [
+          "Array",
+          "Binary Search"
+        ]
+      },
+      {
+        "id": 5,
+        "title": "Longest Common Prefix",
+        "difficulty": "Easy",
+        "frequency": 74,
+        "url": "https://leetcode.com/problems/longest-common-prefix",
+        "topics": [
+          "Array",
+          "String",
+          "Trie"
+        ]
+      },
+      {
+        "id": 6,
+        "title": "House Robber III",
+        "difficulty": "Medium",
+        "frequency": 65,
+        "url": "https://leetcode.com/problems/house-robber-iii",
+        "topics": [
+          "Dynamic Programming",
+          "Tree",
+          "Depth-First Search",
+          "Binary Tree",
+          "DP on Trees"
+        ]
+      },
+      {
+        "id": 7,
+        "title": "Copy List with Random Pointer",
+        "difficulty": "Medium",
+        "frequency": 58,
+        "url": "https://leetcode.com/problems/copy-list-with-random-pointer",
+        "topics": [
+          "Hash Table",
+          "Linked List"
+        ]
+      }
+    ],
+    "5. All.csv": [
+      {
+        "id": 1,
+        "title": "Binary Tree Cameras",
+        "difficulty": "Hard",
+        "frequency": 100,
+        "url": "https://leetcode.com/problems/binary-tree-cameras",
+        "topics": [
+          "Dynamic Programming",
+          "Tree",
+          "Depth-First Search",
+          "Binary Tree",
+          "DP on Trees"
+        ]
+      },
+      {
+        "id": 2,
         "title": "Move Zeroes",
         "difficulty": "Easy",
-        "frequency": 88,
+        "frequency": 89,
         "url": "https://leetcode.com/problems/move-zeroes",
         "topics": [
           "Array",
           "Two Pointers"
+        ]
+      },
+      {
+        "id": 3,
+        "title": "Movement of Robots",
+        "difficulty": "Medium",
+        "frequency": 76,
+        "url": "https://leetcode.com/problems/movement-of-robots",
+        "topics": [
+          "Array",
+          "Brainteaser",
+          "Sorting",
+          "Prefix Sum"
+        ]
+      },
+      {
+        "id": 4,
+        "title": "Furthest Building You Can Reach",
+        "difficulty": "Medium",
+        "frequency": 75,
+        "url": "https://leetcode.com/problems/furthest-building-you-can-reach",
+        "topics": [
+          "Array",
+          "Greedy",
+          "Heap (Priority Queue)"
+        ]
+      },
+      {
+        "id": 5,
+        "title": "Koko Eating Bananas",
+        "difficulty": "Medium",
+        "frequency": 70,
+        "url": "https://leetcode.com/problems/koko-eating-bananas",
+        "topics": [
+          "Array",
+          "Binary Search"
+        ]
+      },
+      {
+        "id": 6,
+        "title": "Longest Common Prefix",
+        "difficulty": "Easy",
+        "frequency": 63,
+        "url": "https://leetcode.com/problems/longest-common-prefix",
+        "topics": [
+          "Array",
+          "String",
+          "Trie"
+        ]
+      },
+      {
+        "id": 7,
+        "title": "House Robber III",
+        "difficulty": "Medium",
+        "frequency": 54,
+        "url": "https://leetcode.com/problems/house-robber-iii",
+        "topics": [
+          "Dynamic Programming",
+          "Tree",
+          "Depth-First Search",
+          "Binary Tree",
+          "DP on Trees"
+        ]
+      },
+      {
+        "id": 8,
+        "title": "Copy List with Random Pointer",
+        "difficulty": "Medium",
+        "frequency": 48,
+        "url": "https://leetcode.com/problems/copy-list-with-random-pointer",
+        "topics": [
+          "Hash Table",
+          "Linked List"
         ]
       }
     ]

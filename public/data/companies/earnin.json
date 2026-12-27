@@ -2,7 +2,7 @@
   "name": "EarnIn",
   "slug": "EarnIn",
   "dataKey": "earnin",
-  "updatedAt": "2026-12-20T02:54:41.593Z",
+  "updatedAt": "2026-12-27T03:32:34.898Z",
   "problems": {
     "1. Thirty Days.csv": [],
     "2. Three Months.csv": [],
@@ -22,9 +22,21 @@
       },
       {
         "id": 2,
+        "title": "Merge Intervals",
+        "difficulty": "Medium",
+        "frequency": 79,
+        "url": "https://leetcode.com/problems/merge-intervals",
+        "topics": [
+          "Array",
+          "Sorting",
+          "Quicksort"
+        ]
+      },
+      {
+        "id": 3,
         "title": "Valid Sudoku",
         "difficulty": "Medium",
-        "frequency": 90,
+        "frequency": 78,
         "url": "https://leetcode.com/problems/valid-sudoku",
         "topics": [
           "Array",
@@ -33,28 +45,16 @@
         ]
       },
       {
-        "id": 3,
+        "id": 4,
         "title": "Longest Palindromic Substring",
         "difficulty": "Medium",
-        "frequency": 90,
+        "frequency": 58,
         "url": "https://leetcode.com/problems/longest-palindromic-substring",
         "topics": [
           "Two Pointers",
           "String",
           "Dynamic Programming",
           "Manacher"
-        ]
-      },
-      {
-        "id": 4,
-        "title": "Merge Intervals",
-        "difficulty": "Medium",
-        "frequency": 90,
-        "url": "https://leetcode.com/problems/merge-intervals",
-        "topics": [
-          "Array",
-          "Sorting",
-          "Quicksort"
         ]
       }
     ],
@@ -73,22 +73,21 @@
       },
       {
         "id": 2,
-        "title": "Longest Palindromic Substring",
+        "title": "Merge Intervals",
         "difficulty": "Medium",
-        "frequency": 84,
-        "url": "https://leetcode.com/problems/longest-palindromic-substring",
+        "frequency": 79,
+        "url": "https://leetcode.com/problems/merge-intervals",
         "topics": [
-          "Two Pointers",
-          "String",
-          "Dynamic Programming",
-          "Manacher"
+          "Array",
+          "Sorting",
+          "Quicksort"
         ]
       },
       {
         "id": 3,
         "title": "Valid Sudoku",
         "difficulty": "Medium",
-        "frequency": 84,
+        "frequency": 78,
         "url": "https://leetcode.com/problems/valid-sudoku",
         "topics": [
           "Array",
@@ -98,14 +97,15 @@
       },
       {
         "id": 4,
-        "title": "Merge Intervals",
+        "title": "Longest Palindromic Substring",
         "difficulty": "Medium",
-        "frequency": 84,
-        "url": "https://leetcode.com/problems/merge-intervals",
+        "frequency": 58,
+        "url": "https://leetcode.com/problems/longest-palindromic-substring",
         "topics": [
-          "Array",
-          "Sorting",
-          "Quicksort"
+          "Two Pointers",
+          "String",
+          "Dynamic Programming",
+          "Manacher"
         ]
       }
     ]

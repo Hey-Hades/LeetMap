@@ -2,9 +2,37 @@
   "name": "Teradata",
   "slug": "Teradata",
   "dataKey": "teradata",
-  "updatedAt": "2026-12-20T02:54:41.709Z",
+  "updatedAt": "2026-12-27T03:32:35.098Z",
   "problems": {
     "1. Thirty Days.csv": [
+      {
+        "id": 1,
+        "title": "Longest Consecutive Sequence",
+        "difficulty": "Medium",
+        "frequency": 100,
+        "url": "https://leetcode.com/problems/longest-consecutive-sequence",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "Union-Find"
+        ]
+      },
+      {
+        "id": 2,
+        "title": "Coin Change",
+        "difficulty": "Medium",
+        "frequency": 100,
+        "url": "https://leetcode.com/problems/coin-change",
+        "topics": [
+          "Array",
+          "Dynamic Programming",
+          "Breadth-First Search",
+          "Knapsack Problem",
+          "Complete Knapsack"
+        ]
+      }
+    ],
+    "2. Three Months.csv": [
       {
         "id": 1,
         "title": "Minimum Cost to Hire K Workers",
@@ -36,104 +64,60 @@
         "id": 3,
         "title": "Find the Sum of the Power of All Subsequences",
         "difficulty": "Hard",
-        "frequency": 91,
+        "frequency": 92,
         "url": "https://leetcode.com/problems/find-the-sum-of-the-power-of-all-subsequences",
         "topics": [
           "Array",
           "Dynamic Programming",
           "Knapsack Problem",
           "0-1 Knapsack"
-        ]
-      }
-    ],
-    "2. Three Months.csv": [
-      {
-        "id": 1,
-        "title": "Maximize the Minimum Powered City",
-        "difficulty": "Hard",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/maximize-the-minimum-powered-city",
-        "topics": [
-          "Array",
-          "Binary Search",
-          "Greedy",
-          "Queue",
-          "Sliding Window",
-          "Prefix Sum"
-        ]
-      },
-      {
-        "id": 2,
-        "title": "Minimum Cost to Hire K Workers",
-        "difficulty": "Hard",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/minimum-cost-to-hire-k-workers",
-        "topics": [
-          "Array",
-          "Greedy",
-          "Sorting",
-          "Heap (Priority Queue)"
-        ]
-      },
-      {
-        "id": 3,
-        "title": "Minimum Jumps to Reach End via Prime Teleportation",
-        "difficulty": "Medium",
-        "frequency": 98,
-        "url": "https://leetcode.com/problems/minimum-jumps-to-reach-end-via-prime-teleportation",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "Math",
-          "Breadth-First Search",
-          "Number Theory"
         ]
       },
       {
         "id": 4,
-        "title": "Find the Sum of the Power of All Subsequences",
-        "difficulty": "Hard",
-        "frequency": 91,
-        "url": "https://leetcode.com/problems/find-the-sum-of-the-power-of-all-subsequences",
+        "title": "Longest Consecutive Sequence",
+        "difficulty": "Medium",
+        "frequency": 64,
+        "url": "https://leetcode.com/problems/longest-consecutive-sequence",
         "topics": [
           "Array",
-          "Dynamic Programming",
-          "Knapsack Problem",
-          "0-1 Knapsack"
+          "Hash Table",
+          "Union-Find"
         ]
       },
       {
         "id": 5,
-        "title": "Reducing Dishes",
-        "difficulty": "Hard",
-        "frequency": 74,
-        "url": "https://leetcode.com/problems/reducing-dishes",
+        "title": "Coin Change",
+        "difficulty": "Medium",
+        "frequency": 64,
+        "url": "https://leetcode.com/problems/coin-change",
         "topics": [
           "Array",
           "Dynamic Programming",
+          "Breadth-First Search",
+          "Knapsack Problem",
+          "Complete Knapsack"
+        ]
+      },
+      {
+        "id": 6,
+        "title": "Task Scheduler",
+        "difficulty": "Medium",
+        "frequency": 62,
+        "url": "https://leetcode.com/problems/task-scheduler",
+        "topics": [
+          "Array",
+          "Hash Table",
           "Greedy",
-          "Sorting"
+          "Sorting",
+          "Heap (Priority Queue)",
+          "Counting"
         ]
       }
     ],
     "3. Six Months.csv": [
       {
         "id": 1,
-        "title": "Maximize the Minimum Powered City",
-        "difficulty": "Hard",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/maximize-the-minimum-powered-city",
-        "topics": [
-          "Array",
-          "Binary Search",
-          "Greedy",
-          "Queue",
-          "Sliding Window",
-          "Prefix Sum"
-        ]
-      },
-      {
-        "id": 2,
         "title": "Minimum Cost to Hire K Workers",
         "difficulty": "Hard",
         "frequency": 100,
@@ -146,10 +130,10 @@
         ]
       },
       {
-        "id": 3,
+        "id": 2,
         "title": "Minimum Jumps to Reach End via Prime Teleportation",
         "difficulty": "Medium",
-        "frequency": 98,
+        "frequency": 99,
         "url": "https://leetcode.com/problems/minimum-jumps-to-reach-end-via-prime-teleportation",
         "topics": [
           "Array",
@@ -157,6 +141,21 @@
           "Math",
           "Breadth-First Search",
           "Number Theory"
+        ]
+      },
+      {
+        "id": 3,
+        "title": "Maximize the Minimum Powered City",
+        "difficulty": "Hard",
+        "frequency": 99,
+        "url": "https://leetcode.com/problems/maximize-the-minimum-powered-city",
+        "topics": [
+          "Array",
+          "Binary Search",
+          "Greedy",
+          "Queue",
+          "Sliding Window",
+          "Prefix Sum"
         ]
       },
       {
@@ -176,13 +175,54 @@
         "id": 5,
         "title": "Reducing Dishes",
         "difficulty": "Hard",
-        "frequency": 74,
+        "frequency": 72,
         "url": "https://leetcode.com/problems/reducing-dishes",
         "topics": [
           "Array",
           "Dynamic Programming",
           "Greedy",
           "Sorting"
+        ]
+      },
+      {
+        "id": 6,
+        "title": "Longest Consecutive Sequence",
+        "difficulty": "Medium",
+        "frequency": 62,
+        "url": "https://leetcode.com/problems/longest-consecutive-sequence",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "Union-Find"
+        ]
+      },
+      {
+        "id": 7,
+        "title": "Coin Change",
+        "difficulty": "Medium",
+        "frequency": 62,
+        "url": "https://leetcode.com/problems/coin-change",
+        "topics": [
+          "Array",
+          "Dynamic Programming",
+          "Breadth-First Search",
+          "Knapsack Problem",
+          "Complete Knapsack"
+        ]
+      },
+      {
+        "id": 8,
+        "title": "Task Scheduler",
+        "difficulty": "Medium",
+        "frequency": 60,
+        "url": "https://leetcode.com/problems/task-scheduler",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "Greedy",
+          "Sorting",
+          "Heap (Priority Queue)",
+          "Counting"
         ]
       }
     ],
@@ -197,19 +237,6 @@
           "Array",
           "Dynamic Programming",
           "Memoization"
-        ]
-      },
-      {
-        "id": 2,
-        "title": "Count Pairs in Two Arrays",
-        "difficulty": "Medium",
-        "frequency": 67,
-        "url": "https://leetcode.com/problems/count-pairs-in-two-arrays",
-        "topics": [
-          "Array",
-          "Two Pointers",
-          "Binary Search",
-          "Sorting"
         ]
       }
     ],
@@ -229,9 +256,23 @@
       },
       {
         "id": 2,
+        "title": "Minimum Jumps to Reach End via Prime Teleportation",
+        "difficulty": "Medium",
+        "frequency": 98,
+        "url": "https://leetcode.com/problems/minimum-jumps-to-reach-end-via-prime-teleportation",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "Math",
+          "Breadth-First Search",
+          "Number Theory"
+        ]
+      },
+      {
+        "id": 3,
         "title": "Maximize the Minimum Powered City",
         "difficulty": "Hard",
-        "frequency": 99,
+        "frequency": 98,
         "url": "https://leetcode.com/problems/maximize-the-minimum-powered-city",
         "topics": [
           "Array",
@@ -243,36 +284,23 @@
         ]
       },
       {
-        "id": 3,
-        "title": "Minimum Jumps to Reach End via Prime Teleportation",
-        "difficulty": "Medium",
-        "frequency": 97,
-        "url": "https://leetcode.com/problems/minimum-jumps-to-reach-end-via-prime-teleportation",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "Math",
-          "Breadth-First Search",
-          "Number Theory"
-        ]
-      },
-      {
         "id": 4,
-        "title": "Remove Boxes",
-        "difficulty": "Hard",
+        "title": "Minimum Operations to Make Binary Palindrome",
+        "difficulty": "Medium",
         "frequency": 91,
-        "url": "https://leetcode.com/problems/remove-boxes",
+        "url": "https://leetcode.com/problems/minimum-operations-to-make-binary-palindrome",
         "topics": [
           "Array",
-          "Dynamic Programming",
-          "Memoization"
+          "Two Pointers",
+          "Binary Search",
+          "Bit Manipulation"
         ]
       },
       {
         "id": 5,
         "title": "Find the Sum of the Power of All Subsequences",
         "difficulty": "Hard",
-        "frequency": 89,
+        "frequency": 90,
         "url": "https://leetcode.com/problems/find-the-sum-of-the-power-of-all-subsequences",
         "topics": [
           "Array",
@@ -283,22 +311,21 @@
       },
       {
         "id": 6,
-        "title": "Minimum Operations to Make Binary Palindrome",
-        "difficulty": "Medium",
-        "frequency": 86,
-        "url": "https://leetcode.com/problems/minimum-operations-to-make-binary-palindrome",
+        "title": "Remove Boxes",
+        "difficulty": "Hard",
+        "frequency": 74,
+        "url": "https://leetcode.com/problems/remove-boxes",
         "topics": [
           "Array",
-          "Two Pointers",
-          "Binary Search",
-          "Bit Manipulation"
+          "Dynamic Programming",
+          "Memoization"
         ]
       },
       {
         "id": 7,
         "title": "Reducing Dishes",
         "difficulty": "Hard",
-        "frequency": 71,
+        "frequency": 70,
         "url": "https://leetcode.com/problems/reducing-dishes",
         "topics": [
           "Array",
@@ -309,15 +336,43 @@
       },
       {
         "id": 8,
-        "title": "Count Pairs in Two Arrays",
+        "title": "Longest Consecutive Sequence",
         "difficulty": "Medium",
-        "frequency": 56,
-        "url": "https://leetcode.com/problems/count-pairs-in-two-arrays",
+        "frequency": 60,
+        "url": "https://leetcode.com/problems/longest-consecutive-sequence",
         "topics": [
           "Array",
-          "Two Pointers",
-          "Binary Search",
-          "Sorting"
+          "Hash Table",
+          "Union-Find"
+        ]
+      },
+      {
+        "id": 9,
+        "title": "Coin Change",
+        "difficulty": "Medium",
+        "frequency": 60,
+        "url": "https://leetcode.com/problems/coin-change",
+        "topics": [
+          "Array",
+          "Dynamic Programming",
+          "Breadth-First Search",
+          "Knapsack Problem",
+          "Complete Knapsack"
+        ]
+      },
+      {
+        "id": 10,
+        "title": "Task Scheduler",
+        "difficulty": "Medium",
+        "frequency": 58,
+        "url": "https://leetcode.com/problems/task-scheduler",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "Greedy",
+          "Sorting",
+          "Heap (Priority Queue)",
+          "Counting"
         ]
       }
     ]

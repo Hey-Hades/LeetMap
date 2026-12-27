@@ -2,7 +2,7 @@
   "name": "Netskope",
   "slug": "Netskope",
   "dataKey": "netskope",
-  "updatedAt": "2026-12-20T02:54:41.682Z",
+  "updatedAt": "2026-12-27T03:32:35.034Z",
   "problems": {
     "1. Thirty Days.csv": [],
     "2. Three Months.csv": [],
@@ -10,21 +10,35 @@
     "4. More Than Six Months.csv": [
       {
         "id": 1,
-        "title": "Palindromic Substrings",
-        "difficulty": "Medium",
+        "title": "Merge k Sorted Lists",
+        "difficulty": "Hard",
         "frequency": 100,
-        "url": "https://leetcode.com/problems/palindromic-substrings",
+        "url": "https://leetcode.com/problems/merge-k-sorted-lists",
         "topics": [
-          "Two Pointers",
-          "String",
-          "Dynamic Programming"
+          "Linked List",
+          "Divide and Conquer",
+          "Heap (Priority Queue)",
+          "Merge Sort",
+          "Tournament Sort"
         ]
       },
       {
         "id": 2,
+        "title": "Longest Substring Without Repeating Characters",
+        "difficulty": "Medium",
+        "frequency": 95,
+        "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters",
+        "topics": [
+          "Hash Table",
+          "String",
+          "Sliding Window"
+        ]
+      },
+      {
+        "id": 3,
         "title": "LFU Cache",
         "difficulty": "Hard",
-        "frequency": 100,
+        "frequency": 93,
         "url": "https://leetcode.com/problems/lfu-cache",
         "topics": [
           "Hash Table",
@@ -34,33 +48,10 @@
         ]
       },
       {
-        "id": 3,
-        "title": "First Missing Positive",
-        "difficulty": "Hard",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/first-missing-positive",
-        "topics": [
-          "Array",
-          "Hash Table"
-        ]
-      },
-      {
         "id": 4,
-        "title": "Longest Substring Without Repeating Characters",
-        "difficulty": "Medium",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters",
-        "topics": [
-          "Hash Table",
-          "String",
-          "Sliding Window"
-        ]
-      },
-      {
-        "id": 5,
         "title": "Regular Expression Matching",
         "difficulty": "Hard",
-        "frequency": 100,
+        "frequency": 91,
         "url": "https://leetcode.com/problems/regular-expression-matching",
         "topics": [
           "String",
@@ -69,10 +60,22 @@
         ]
       },
       {
+        "id": 5,
+        "title": "Palindromic Substrings",
+        "difficulty": "Medium",
+        "frequency": 87,
+        "url": "https://leetcode.com/problems/palindromic-substrings",
+        "topics": [
+          "Two Pointers",
+          "String",
+          "Dynamic Programming"
+        ]
+      },
+      {
         "id": 6,
         "title": "Design In-Memory File System",
         "difficulty": "Hard",
-        "frequency": 100,
+        "frequency": 79,
         "url": "https://leetcode.com/problems/design-in-memory-file-system",
         "topics": [
           "Hash Table",
@@ -84,84 +87,19 @@
       },
       {
         "id": 7,
-        "title": "Merge k Sorted Lists",
+        "title": "First Missing Positive",
         "difficulty": "Hard",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/merge-k-sorted-lists",
+        "frequency": 72,
+        "url": "https://leetcode.com/problems/first-missing-positive",
         "topics": [
-          "Linked List",
-          "Divide and Conquer",
-          "Heap (Priority Queue)",
-          "Merge Sort",
-          "Tournament Sort"
+          "Array",
+          "Hash Table"
         ]
       }
     ],
     "5. All.csv": [
       {
         "id": 1,
-        "title": "Palindromic Substrings",
-        "difficulty": "Medium",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/palindromic-substrings",
-        "topics": [
-          "Two Pointers",
-          "String",
-          "Dynamic Programming"
-        ]
-      },
-      {
-        "id": 2,
-        "title": "LFU Cache",
-        "difficulty": "Hard",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/lfu-cache",
-        "topics": [
-          "Hash Table",
-          "Linked List",
-          "Design",
-          "Doubly-Linked List"
-        ]
-      },
-      {
-        "id": 3,
-        "title": "Longest Substring Without Repeating Characters",
-        "difficulty": "Medium",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters",
-        "topics": [
-          "Hash Table",
-          "String",
-          "Sliding Window"
-        ]
-      },
-      {
-        "id": 4,
-        "title": "First Missing Positive",
-        "difficulty": "Hard",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/first-missing-positive",
-        "topics": [
-          "Array",
-          "Hash Table"
-        ]
-      },
-      {
-        "id": 5,
-        "title": "Design In-Memory File System",
-        "difficulty": "Hard",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/design-in-memory-file-system",
-        "topics": [
-          "Hash Table",
-          "String",
-          "Design",
-          "Trie",
-          "Sorting"
-        ]
-      },
-      {
-        "id": 6,
         "title": "Merge k Sorted Lists",
         "difficulty": "Hard",
         "frequency": 100,
@@ -175,15 +113,77 @@
         ]
       },
       {
-        "id": 7,
+        "id": 2,
+        "title": "Longest Substring Without Repeating Characters",
+        "difficulty": "Medium",
+        "frequency": 95,
+        "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters",
+        "topics": [
+          "Hash Table",
+          "String",
+          "Sliding Window"
+        ]
+      },
+      {
+        "id": 3,
+        "title": "LFU Cache",
+        "difficulty": "Hard",
+        "frequency": 93,
+        "url": "https://leetcode.com/problems/lfu-cache",
+        "topics": [
+          "Hash Table",
+          "Linked List",
+          "Design",
+          "Doubly-Linked List"
+        ]
+      },
+      {
+        "id": 4,
         "title": "Regular Expression Matching",
         "difficulty": "Hard",
-        "frequency": 100,
+        "frequency": 91,
         "url": "https://leetcode.com/problems/regular-expression-matching",
         "topics": [
           "String",
           "Dynamic Programming",
           "Recursion"
+        ]
+      },
+      {
+        "id": 5,
+        "title": "Palindromic Substrings",
+        "difficulty": "Medium",
+        "frequency": 87,
+        "url": "https://leetcode.com/problems/palindromic-substrings",
+        "topics": [
+          "Two Pointers",
+          "String",
+          "Dynamic Programming"
+        ]
+      },
+      {
+        "id": 6,
+        "title": "Design In-Memory File System",
+        "difficulty": "Hard",
+        "frequency": 79,
+        "url": "https://leetcode.com/problems/design-in-memory-file-system",
+        "topics": [
+          "Hash Table",
+          "String",
+          "Design",
+          "Trie",
+          "Sorting"
+        ]
+      },
+      {
+        "id": 7,
+        "title": "First Missing Positive",
+        "difficulty": "Hard",
+        "frequency": 72,
+        "url": "https://leetcode.com/problems/first-missing-positive",
+        "topics": [
+          "Array",
+          "Hash Table"
         ]
       }
     ]

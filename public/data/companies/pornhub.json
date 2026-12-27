@@ -2,62 +2,27 @@
   "name": "PornHub",
   "slug": "PornHub",
   "dataKey": "pornhub",
-  "updatedAt": "2026-12-20T02:54:41.696Z",
+  "updatedAt": "2026-12-27T03:32:35.057Z",
   "problems": {
     "1. Thirty Days.csv": [],
     "2. Three Months.csv": [],
-    "3. Six Months.csv": [],
+    "3. Six Months.csv": [
+      {
+        "id": 1,
+        "title": "Valid Anagram",
+        "difficulty": "Easy",
+        "frequency": 100,
+        "url": "https://leetcode.com/problems/valid-anagram",
+        "topics": [
+          "Hash Table",
+          "String",
+          "Sorting"
+        ]
+      }
+    ],
     "4. More Than Six Months.csv": [
       {
         "id": 1,
-        "title": "Coin Change II",
-        "difficulty": "Medium",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/coin-change-ii",
-        "topics": [
-          "Array",
-          "Dynamic Programming",
-          "Knapsack Problem",
-          "Complete Knapsack"
-        ]
-      },
-      {
-        "id": 2,
-        "title": "Spiral Matrix",
-        "difficulty": "Medium",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/spiral-matrix",
-        "topics": [
-          "Array",
-          "Matrix",
-          "Simulation"
-        ]
-      },
-      {
-        "id": 3,
-        "title": "Longest Palindromic Substring",
-        "difficulty": "Medium",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/longest-palindromic-substring",
-        "topics": [
-          "Two Pointers",
-          "String",
-          "Dynamic Programming",
-          "Manacher"
-        ]
-      },
-      {
-        "id": 4,
-        "title": "Count Salary Categories",
-        "difficulty": "Medium",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/count-salary-categories",
-        "topics": [
-          "Database"
-        ]
-      },
-      {
-        "id": 5,
         "title": "Valid Parenthesis String",
         "difficulty": "Medium",
         "frequency": 100,
@@ -71,31 +36,35 @@
         ]
       },
       {
-        "id": 6,
-        "title": "Next Permutation",
+        "id": 2,
+        "title": "Coin Change II",
         "difficulty": "Medium",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/next-permutation",
+        "frequency": 90,
+        "url": "https://leetcode.com/problems/coin-change-ii",
         "topics": [
           "Array",
-          "Two Pointers"
+          "Dynamic Programming",
+          "Knapsack Problem",
+          "Complete Knapsack"
         ]
       },
       {
-        "id": 7,
-        "title": "Palindrome Number",
-        "difficulty": "Easy",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/palindrome-number",
+        "id": 3,
+        "title": "Container With Most Water",
+        "difficulty": "Medium",
+        "frequency": 84,
+        "url": "https://leetcode.com/problems/container-with-most-water",
         "topics": [
-          "Math"
+          "Array",
+          "Two Pointers",
+          "Greedy"
         ]
       },
       {
-        "id": 8,
+        "id": 4,
         "title": "Trapping Rain Water",
         "difficulty": "Hard",
-        "frequency": 100,
+        "frequency": 78,
         "url": "https://leetcode.com/problems/trapping-rain-water",
         "topics": [
           "Array",
@@ -106,48 +75,10 @@
         ]
       },
       {
-        "id": 9,
-        "title": "Container With Most Water",
-        "difficulty": "Medium",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/container-with-most-water",
-        "topics": [
-          "Array",
-          "Two Pointers",
-          "Greedy"
-        ]
-      }
-    ],
-    "5. All.csv": [
-      {
-        "id": 1,
-        "title": "Next Permutation",
-        "difficulty": "Medium",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/next-permutation",
-        "topics": [
-          "Array",
-          "Two Pointers"
-        ]
-      },
-      {
-        "id": 2,
-        "title": "Coin Change II",
-        "difficulty": "Medium",
-        "frequency": 87,
-        "url": "https://leetcode.com/problems/coin-change-ii",
-        "topics": [
-          "Array",
-          "Dynamic Programming",
-          "Knapsack Problem",
-          "Complete Knapsack"
-        ]
-      },
-      {
-        "id": 3,
+        "id": 5,
         "title": "Spiral Matrix",
         "difficulty": "Medium",
-        "frequency": 87,
+        "frequency": 77,
         "url": "https://leetcode.com/problems/spiral-matrix",
         "topics": [
           "Array",
@@ -156,56 +87,21 @@
         ]
       },
       {
-        "id": 4,
-        "title": "Count Salary Categories",
-        "difficulty": "Medium",
-        "frequency": 87,
-        "url": "https://leetcode.com/problems/count-salary-categories",
-        "topics": [
-          "Database"
-        ]
-      },
-      {
-        "id": 5,
-        "title": "Valid Parenthesis String",
-        "difficulty": "Medium",
-        "frequency": 87,
-        "url": "https://leetcode.com/problems/valid-parenthesis-string",
-        "topics": [
-          "String",
-          "Dynamic Programming",
-          "Stack",
-          "Greedy",
-          "Bracket Sequences"
-        ]
-      },
-      {
         "id": 6,
-        "title": "Palindrome Number",
-        "difficulty": "Easy",
-        "frequency": 87,
-        "url": "https://leetcode.com/problems/palindrome-number",
+        "title": "Next Permutation",
+        "difficulty": "Medium",
+        "frequency": 74,
+        "url": "https://leetcode.com/problems/next-permutation",
         "topics": [
-          "Math"
+          "Array",
+          "Two Pointers"
         ]
       },
       {
         "id": 7,
-        "title": "Container With Most Water",
-        "difficulty": "Medium",
-        "frequency": 87,
-        "url": "https://leetcode.com/problems/container-with-most-water",
-        "topics": [
-          "Array",
-          "Two Pointers",
-          "Greedy"
-        ]
-      },
-      {
-        "id": 8,
         "title": "Longest Palindromic Substring",
         "difficulty": "Medium",
-        "frequency": 87,
+        "frequency": 61,
         "url": "https://leetcode.com/problems/longest-palindromic-substring",
         "topics": [
           "Two Pointers",
@@ -215,10 +111,32 @@
         ]
       },
       {
+        "id": 8,
+        "title": "Count Salary Categories",
+        "difficulty": "Medium",
+        "frequency": 58,
+        "url": "https://leetcode.com/problems/count-salary-categories",
+        "topics": [
+          "Database"
+        ]
+      },
+      {
         "id": 9,
+        "title": "Palindrome Number",
+        "difficulty": "Easy",
+        "frequency": 33,
+        "url": "https://leetcode.com/problems/palindrome-number",
+        "topics": [
+          "Math"
+        ]
+      }
+    ],
+    "5. All.csv": [
+      {
+        "id": 1,
         "title": "Surrounded Regions",
         "difficulty": "Medium",
-        "frequency": 87,
+        "frequency": 100,
         "url": "https://leetcode.com/problems/surrounded-regions",
         "topics": [
           "Array",
@@ -229,22 +147,61 @@
         ]
       },
       {
-        "id": 10,
-        "title": "Subsets",
+        "id": 2,
+        "title": "Valid Parenthesis String",
         "difficulty": "Medium",
-        "frequency": 87,
-        "url": "https://leetcode.com/problems/subsets",
+        "frequency": 96,
+        "url": "https://leetcode.com/problems/valid-parenthesis-string",
         "topics": [
-          "Array",
-          "Backtracking",
-          "Bit Manipulation"
+          "String",
+          "Dynamic Programming",
+          "Stack",
+          "Greedy",
+          "Bracket Sequences"
         ]
       },
       {
-        "id": 11,
+        "id": 3,
+        "title": "Valid Anagram",
+        "difficulty": "Easy",
+        "frequency": 87,
+        "url": "https://leetcode.com/problems/valid-anagram",
+        "topics": [
+          "Hash Table",
+          "String",
+          "Sorting"
+        ]
+      },
+      {
+        "id": 4,
+        "title": "Coin Change II",
+        "difficulty": "Medium",
+        "frequency": 86,
+        "url": "https://leetcode.com/problems/coin-change-ii",
+        "topics": [
+          "Array",
+          "Dynamic Programming",
+          "Knapsack Problem",
+          "Complete Knapsack"
+        ]
+      },
+      {
+        "id": 5,
+        "title": "Container With Most Water",
+        "difficulty": "Medium",
+        "frequency": 80,
+        "url": "https://leetcode.com/problems/container-with-most-water",
+        "topics": [
+          "Array",
+          "Two Pointers",
+          "Greedy"
+        ]
+      },
+      {
+        "id": 6,
         "title": "Trapping Rain Water",
         "difficulty": "Hard",
-        "frequency": 87,
+        "frequency": 74,
         "url": "https://leetcode.com/problems/trapping-rain-water",
         "topics": [
           "Array",
@@ -252,6 +209,62 @@
           "Dynamic Programming",
           "Stack",
           "Monotonic Stack"
+        ]
+      },
+      {
+        "id": 7,
+        "title": "Spiral Matrix",
+        "difficulty": "Medium",
+        "frequency": 73,
+        "url": "https://leetcode.com/problems/spiral-matrix",
+        "topics": [
+          "Array",
+          "Matrix",
+          "Simulation"
+        ]
+      },
+      {
+        "id": 8,
+        "title": "Next Permutation",
+        "difficulty": "Medium",
+        "frequency": 69,
+        "url": "https://leetcode.com/problems/next-permutation",
+        "topics": [
+          "Array",
+          "Two Pointers"
+        ]
+      },
+      {
+        "id": 9,
+        "title": "Longest Palindromic Substring",
+        "difficulty": "Medium",
+        "frequency": 57,
+        "url": "https://leetcode.com/problems/longest-palindromic-substring",
+        "topics": [
+          "Two Pointers",
+          "String",
+          "Dynamic Programming",
+          "Manacher"
+        ]
+      },
+      {
+        "id": 10,
+        "title": "Count Salary Categories",
+        "difficulty": "Medium",
+        "frequency": 53,
+        "url": "https://leetcode.com/problems/count-salary-categories",
+        "topics": [
+          "Database"
+        ]
+      },
+      {
+        "id": 11,
+        "title": "Palindrome Number",
+        "difficulty": "Easy",
+        "frequency": 29,
+        "url": "https://leetcode.com/problems/palindrome-number",
+        "topics": [
+          "Math"
         ]
       }
     ]

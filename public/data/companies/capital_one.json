@@ -2,7 +2,7 @@
   "name": "Capital One",
   "slug": "Capital One",
   "dataKey": "capital_one",
-  "updatedAt": "2026-12-20T02:54:41.574Z",
+  "updatedAt": "2026-12-27T03:32:34.859Z",
   "problems": {
     "1. Thirty Days.csv": [
       {
@@ -22,20 +22,36 @@
     "2. Three Months.csv": [
       {
         "id": 1,
-        "title": "Minimize Result by Adding Parentheses to Expression",
+        "title": "Brightest Position on Street",
         "difficulty": "Medium",
         "frequency": 100,
-        "url": "https://leetcode.com/problems/minimize-result-by-adding-parentheses-to-expression",
+        "url": "https://leetcode.com/problems/brightest-position-on-street",
         "topics": [
-          "String",
-          "Enumeration"
+          "Array",
+          "Sorting",
+          "Prefix Sum",
+          "Ordered Set"
         ]
       },
       {
         "id": 2,
+        "title": "Count Almost Equal Pairs II",
+        "difficulty": "Hard",
+        "frequency": 83,
+        "url": "https://leetcode.com/problems/count-almost-equal-pairs-ii",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "Sorting",
+          "Counting",
+          "Enumeration"
+        ]
+      },
+      {
+        "id": 3,
         "title": "Block Placement Queries",
         "difficulty": "Hard",
-        "frequency": 98,
+        "frequency": 82,
         "url": "https://leetcode.com/problems/block-placement-queries",
         "topics": [
           "Array",
@@ -46,10 +62,74 @@
         ]
       },
       {
+        "id": 4,
+        "title": "Number of Subarrays That Match a Pattern I",
+        "difficulty": "Medium",
+        "frequency": 82,
+        "url": "https://leetcode.com/problems/number-of-subarrays-that-match-a-pattern-i",
+        "topics": [
+          "Array",
+          "Rolling Hash",
+          "String Matching",
+          "Hash Function"
+        ]
+      },
+      {
+        "id": 5,
+        "title": "Simplify Path",
+        "difficulty": "Medium",
+        "frequency": 65,
+        "url": "https://leetcode.com/problems/simplify-path",
+        "topics": [
+          "String",
+          "Stack"
+        ]
+      }
+    ],
+    "3. Six Months.csv": [
+      {
+        "id": 1,
+        "title": "Block Placement Queries",
+        "difficulty": "Hard",
+        "frequency": 100,
+        "url": "https://leetcode.com/problems/block-placement-queries",
+        "topics": [
+          "Array",
+          "Binary Search",
+          "Binary Indexed Tree",
+          "Segment Tree",
+          "Ordered Set"
+        ]
+      },
+      {
+        "id": 2,
+        "title": "Minimize Result by Adding Parentheses to Expression",
+        "difficulty": "Medium",
+        "frequency": 95,
+        "url": "https://leetcode.com/problems/minimize-result-by-adding-parentheses-to-expression",
+        "topics": [
+          "String",
+          "Enumeration"
+        ]
+      },
+      {
         "id": 3,
+        "title": "Brightest Position on Street",
+        "difficulty": "Medium",
+        "frequency": 83,
+        "url": "https://leetcode.com/problems/brightest-position-on-street",
+        "topics": [
+          "Array",
+          "Sorting",
+          "Prefix Sum",
+          "Ordered Set"
+        ]
+      },
+      {
+        "id": 4,
         "title": "Simple Bank System",
         "difficulty": "Medium",
-        "frequency": 89,
+        "frequency": 81,
         "url": "https://leetcode.com/problems/simple-bank-system",
         "topics": [
           "Array",
@@ -59,10 +139,10 @@
         ]
       },
       {
-        "id": 4,
+        "id": 5,
         "title": "Count Positions on Street With Required Brightness",
         "difficulty": "Medium",
-        "frequency": 85,
+        "frequency": 75,
         "url": "https://leetcode.com/problems/count-positions-on-street-with-required-brightness",
         "topics": [
           "Array",
@@ -70,10 +150,10 @@
         ]
       },
       {
-        "id": 5,
+        "id": 6,
         "title": "Design Memory Allocator",
         "difficulty": "Medium",
-        "frequency": 73,
+        "frequency": 74,
         "url": "https://leetcode.com/problems/design-memory-allocator",
         "topics": [
           "Array",
@@ -83,21 +163,23 @@
         ]
       },
       {
-        "id": 6,
-        "title": "Calculate Digit Sum of a String",
-        "difficulty": "Easy",
-        "frequency": 73,
-        "url": "https://leetcode.com/problems/calculate-digit-sum-of-a-string",
+        "id": 7,
+        "title": "Number of Subarrays That Match a Pattern I",
+        "difficulty": "Medium",
+        "frequency": 71,
+        "url": "https://leetcode.com/problems/number-of-subarrays-that-match-a-pattern-i",
         "topics": [
-          "String",
-          "Simulation"
+          "Array",
+          "Rolling Hash",
+          "String Matching",
+          "Hash Function"
         ]
       },
       {
-        "id": 7,
+        "id": 8,
         "title": "Alternating Groups II",
         "difficulty": "Medium",
-        "frequency": 64,
+        "frequency": 68,
         "url": "https://leetcode.com/problems/alternating-groups-ii",
         "topics": [
           "Array",
@@ -105,10 +187,36 @@
         ]
       },
       {
-        "id": 8,
+        "id": 9,
+        "title": "Count Almost Equal Pairs II",
+        "difficulty": "Hard",
+        "frequency": 63,
+        "url": "https://leetcode.com/problems/count-almost-equal-pairs-ii",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "Sorting",
+          "Counting",
+          "Enumeration"
+        ]
+      },
+      {
+        "id": 10,
+        "title": "Rotting Oranges",
+        "difficulty": "Medium",
+        "frequency": 62,
+        "url": "https://leetcode.com/problems/rotting-oranges",
+        "topics": [
+          "Array",
+          "Breadth-First Search",
+          "Matrix"
+        ]
+      },
+      {
+        "id": 11,
         "title": "Employee Free Time",
         "difficulty": "Hard",
-        "frequency": 64,
+        "frequency": 61,
         "url": "https://leetcode.com/problems/employee-free-time",
         "topics": [
           "Array",
@@ -118,36 +226,132 @@
         ]
       },
       {
-        "id": 9,
-        "title": "Brightest Position on Street",
+        "id": 12,
+        "title": "Calculate Digit Sum of a String",
+        "difficulty": "Easy",
+        "frequency": 56,
+        "url": "https://leetcode.com/problems/calculate-digit-sum-of-a-string",
+        "topics": [
+          "String",
+          "Simulation"
+        ]
+      },
+      {
+        "id": 13,
+        "title": "Minimum Time Difference",
         "difficulty": "Medium",
-        "frequency": 64,
-        "url": "https://leetcode.com/problems/brightest-position-on-street",
+        "frequency": 47,
+        "url": "https://leetcode.com/problems/minimum-time-difference",
         "topics": [
           "Array",
-          "Sorting",
-          "Prefix Sum",
-          "Ordered Set"
+          "Math",
+          "String",
+          "Sorting"
+        ]
+      },
+      {
+        "id": 14,
+        "title": "Simplify Path",
+        "difficulty": "Medium",
+        "frequency": 47,
+        "url": "https://leetcode.com/problems/simplify-path",
+        "topics": [
+          "String",
+          "Stack"
         ]
       }
     ],
-    "3. Six Months.csv": [
+    "4. More Than Six Months.csv": [
       {
         "id": 1,
-        "title": "Minimize Result by Adding Parentheses to Expression",
-        "difficulty": "Medium",
+        "title": "Text Justification",
+        "difficulty": "Hard",
         "frequency": 100,
-        "url": "https://leetcode.com/problems/minimize-result-by-adding-parentheses-to-expression",
+        "url": "https://leetcode.com/problems/text-justification",
         "topics": [
+          "Array",
           "String",
-          "Enumeration"
+          "Simulation"
         ]
       },
       {
         "id": 2,
+        "title": "Simple Bank System",
+        "difficulty": "Medium",
+        "frequency": 98,
+        "url": "https://leetcode.com/problems/simple-bank-system",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "Design",
+          "Simulation"
+        ]
+      },
+      {
+        "id": 3,
+        "title": "Candy Crush",
+        "difficulty": "Medium",
+        "frequency": 84,
+        "url": "https://leetcode.com/problems/candy-crush",
+        "topics": [
+          "Array",
+          "Two Pointers",
+          "Matrix",
+          "Simulation"
+        ]
+      },
+      {
+        "id": 4,
+        "title": "Restore the Array From Adjacent Pairs",
+        "difficulty": "Medium",
+        "frequency": 84,
+        "url": "https://leetcode.com/problems/restore-the-array-from-adjacent-pairs",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "Depth-First Search"
+        ]
+      },
+      {
+        "id": 5,
+        "title": "Number of Adjacent Elements With the Same Color",
+        "difficulty": "Medium",
+        "frequency": 83,
+        "url": "https://leetcode.com/problems/number-of-adjacent-elements-with-the-same-color",
+        "topics": [
+          "Array"
+        ]
+      },
+      {
+        "id": 6,
+        "title": "Find the Length of the Longest Common Prefix",
+        "difficulty": "Medium",
+        "frequency": 82,
+        "url": "https://leetcode.com/problems/find-the-length-of-the-longest-common-prefix",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "String",
+          "Trie"
+        ]
+      },
+      {
+        "id": 7,
+        "title": "Spiral Matrix",
+        "difficulty": "Medium",
+        "frequency": 79,
+        "url": "https://leetcode.com/problems/spiral-matrix",
+        "topics": [
+          "Array",
+          "Matrix",
+          "Simulation"
+        ]
+      },
+      {
+        "id": 8,
         "title": "Block Placement Queries",
         "difficulty": "Hard",
-        "frequency": 100,
+        "frequency": 77,
         "url": "https://leetcode.com/problems/block-placement-queries",
         "topics": [
           "Array",
@@ -158,23 +362,35 @@
         ]
       },
       {
-        "id": 3,
-        "title": "Simple Bank System",
+        "id": 9,
+        "title": "Minimum Operations to Write the Letter Y on a Grid",
         "difficulty": "Medium",
-        "frequency": 86,
-        "url": "https://leetcode.com/problems/simple-bank-system",
+        "frequency": 76,
+        "url": "https://leetcode.com/problems/minimum-operations-to-write-the-letter-y-on-a-grid",
         "topics": [
           "Array",
           "Hash Table",
-          "Design",
-          "Simulation"
+          "Matrix",
+          "Counting"
         ]
       },
       {
-        "id": 4,
+        "id": 10,
+        "title": "Number of Black Blocks",
+        "difficulty": "Medium",
+        "frequency": 72,
+        "url": "https://leetcode.com/problems/number-of-black-blocks",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "Enumeration"
+        ]
+      },
+      {
+        "id": 11,
         "title": "Design Memory Allocator",
         "difficulty": "Medium",
-        "frequency": 79,
+        "frequency": 71,
         "url": "https://leetcode.com/problems/design-memory-allocator",
         "topics": [
           "Array",
@@ -184,91 +400,10 @@
         ]
       },
       {
-        "id": 5,
-        "title": "Count Positions on Street With Required Brightness",
-        "difficulty": "Medium",
-        "frequency": 79,
-        "url": "https://leetcode.com/problems/count-positions-on-street-with-required-brightness",
-        "topics": [
-          "Array",
-          "Prefix Sum"
-        ]
-      },
-      {
-        "id": 6,
-        "title": "Alternating Groups II",
-        "difficulty": "Medium",
-        "frequency": 74,
-        "url": "https://leetcode.com/problems/alternating-groups-ii",
-        "topics": [
-          "Array",
-          "Sliding Window"
-        ]
-      },
-      {
-        "id": 7,
-        "title": "Text Justification",
-        "difficulty": "Hard",
-        "frequency": 68,
-        "url": "https://leetcode.com/problems/text-justification",
-        "topics": [
-          "Array",
-          "String",
-          "Simulation"
-        ]
-      },
-      {
-        "id": 8,
-        "title": "Find the Length of the Longest Common Prefix",
-        "difficulty": "Medium",
-        "frequency": 68,
-        "url": "https://leetcode.com/problems/find-the-length-of-the-longest-common-prefix",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "String",
-          "Trie"
-        ]
-      },
-      {
-        "id": 9,
-        "title": "Number of Adjacent Elements With the Same Color",
-        "difficulty": "Medium",
-        "frequency": 68,
-        "url": "https://leetcode.com/problems/number-of-adjacent-elements-with-the-same-color",
-        "topics": [
-          "Array"
-        ]
-      },
-      {
-        "id": 10,
-        "title": "Calculate Digit Sum of a String",
-        "difficulty": "Easy",
-        "frequency": 68,
-        "url": "https://leetcode.com/problems/calculate-digit-sum-of-a-string",
-        "topics": [
-          "String",
-          "Simulation"
-        ]
-      },
-      {
-        "id": 11,
-        "title": "Brightest Position on Street",
-        "difficulty": "Medium",
-        "frequency": 68,
-        "url": "https://leetcode.com/problems/brightest-position-on-street",
-        "topics": [
-          "Array",
-          "Sorting",
-          "Prefix Sum",
-          "Ordered Set"
-        ]
-      },
-      {
         "id": 12,
         "title": "Binary Tree Paths",
         "difficulty": "Easy",
-        "frequency": 59,
+        "frequency": 68,
         "url": "https://leetcode.com/problems/binary-tree-paths",
         "topics": [
           "String",
@@ -280,171 +415,34 @@
       },
       {
         "id": 13,
-        "title": "Merge Intervals",
+        "title": "Number of Islands",
         "difficulty": "Medium",
-        "frequency": 59,
-        "url": "https://leetcode.com/problems/merge-intervals",
+        "frequency": 65,
+        "url": "https://leetcode.com/problems/number-of-islands",
         "topics": [
           "Array",
-          "Sorting",
-          "Quicksort"
+          "Depth-First Search",
+          "Breadth-First Search",
+          "Union-Find",
+          "Matrix"
         ]
       },
       {
         "id": 14,
-        "title": "Employee Free Time",
-        "difficulty": "Hard",
-        "frequency": 59,
-        "url": "https://leetcode.com/problems/employee-free-time",
+        "title": "Count Operations to Obtain Zero",
+        "difficulty": "Easy",
+        "frequency": 62,
+        "url": "https://leetcode.com/problems/count-operations-to-obtain-zero",
         "topics": [
-          "Array",
-          "Sweep Line",
-          "Sorting",
-          "Heap (Priority Queue)"
-        ]
-      }
-    ],
-    "4. More Than Six Months.csv": [
-      {
-        "id": 1,
-        "title": "Simple Bank System",
-        "difficulty": "Medium",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/simple-bank-system",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "Design",
+          "Math",
           "Simulation"
         ]
       },
       {
-        "id": 2,
-        "title": "Text Justification",
-        "difficulty": "Hard",
-        "frequency": 93,
-        "url": "https://leetcode.com/problems/text-justification",
-        "topics": [
-          "Array",
-          "String",
-          "Simulation"
-        ]
-      },
-      {
-        "id": 3,
-        "title": "Candy Crush",
-        "difficulty": "Medium",
-        "frequency": 85,
-        "url": "https://leetcode.com/problems/candy-crush",
-        "topics": [
-          "Array",
-          "Two Pointers",
-          "Matrix",
-          "Simulation"
-        ]
-      },
-      {
-        "id": 4,
-        "title": "Spiral Matrix",
-        "difficulty": "Medium",
-        "frequency": 83,
-        "url": "https://leetcode.com/problems/spiral-matrix",
-        "topics": [
-          "Array",
-          "Matrix",
-          "Simulation"
-        ]
-      },
-      {
-        "id": 5,
-        "title": "Block Placement Queries",
-        "difficulty": "Hard",
-        "frequency": 83,
-        "url": "https://leetcode.com/problems/block-placement-queries",
-        "topics": [
-          "Array",
-          "Binary Search",
-          "Binary Indexed Tree",
-          "Segment Tree",
-          "Ordered Set"
-        ]
-      },
-      {
-        "id": 6,
-        "title": "Minimum Operations to Write the Letter Y on a Grid",
-        "difficulty": "Medium",
-        "frequency": 81,
-        "url": "https://leetcode.com/problems/minimum-operations-to-write-the-letter-y-on-a-grid",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "Matrix",
-          "Counting"
-        ]
-      },
-      {
-        "id": 7,
-        "title": "Restore the Array From Adjacent Pairs",
-        "difficulty": "Medium",
-        "frequency": 78,
-        "url": "https://leetcode.com/problems/restore-the-array-from-adjacent-pairs",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "Depth-First Search"
-        ]
-      },
-      {
-        "id": 8,
-        "title": "Find the Length of the Longest Common Prefix",
-        "difficulty": "Medium",
-        "frequency": 75,
-        "url": "https://leetcode.com/problems/find-the-length-of-the-longest-common-prefix",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "String",
-          "Trie"
-        ]
-      },
-      {
-        "id": 9,
-        "title": "Number of Black Blocks",
-        "difficulty": "Medium",
-        "frequency": 74,
-        "url": "https://leetcode.com/problems/number-of-black-blocks",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "Enumeration"
-        ]
-      },
-      {
-        "id": 10,
-        "title": "Simplify Path",
-        "difficulty": "Medium",
-        "frequency": 72,
-        "url": "https://leetcode.com/problems/simplify-path",
-        "topics": [
-          "String",
-          "Stack"
-        ]
-      },
-      {
-        "id": 11,
-        "title": "Number of Adjacent Elements With the Same Color",
-        "difficulty": "Medium",
-        "frequency": 71,
-        "url": "https://leetcode.com/problems/number-of-adjacent-elements-with-the-same-color",
-        "topics": [
-          "Array"
-        ]
-      },
-      {
-        "id": 12,
+        "id": 15,
         "title": "Longest Continuous Subarray With Absolute Diff Less Than or Equal to Limit",
         "difficulty": "Medium",
-        "frequency": 69,
+        "frequency": 61,
         "url": "https://leetcode.com/problems/longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit",
         "topics": [
           "Array",
@@ -456,10 +454,21 @@
         ]
       },
       {
-        "id": 13,
+        "id": 16,
+        "title": "Simplify Path",
+        "difficulty": "Medium",
+        "frequency": 59,
+        "url": "https://leetcode.com/problems/simplify-path",
+        "topics": [
+          "String",
+          "Stack"
+        ]
+      },
+      {
+        "id": 17,
         "title": "Rotate Image",
         "difficulty": "Medium",
-        "frequency": 67,
+        "frequency": 58,
         "url": "https://leetcode.com/problems/rotate-image",
         "topics": [
           "Array",
@@ -468,34 +477,10 @@
         ]
       },
       {
-        "id": 14,
-        "title": "Count Operations to Obtain Zero",
-        "difficulty": "Easy",
-        "frequency": 67,
-        "url": "https://leetcode.com/problems/count-operations-to-obtain-zero",
-        "topics": [
-          "Math",
-          "Simulation"
-        ]
-      },
-      {
-        "id": 15,
-        "title": "Design Memory Allocator",
-        "difficulty": "Medium",
-        "frequency": 67,
-        "url": "https://leetcode.com/problems/design-memory-allocator",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "Design",
-          "Simulation"
-        ]
-      },
-      {
-        "id": 16,
+        "id": 18,
         "title": "Largest Rectangle in Histogram",
         "difficulty": "Hard",
-        "frequency": 64,
+        "frequency": 57,
         "url": "https://leetcode.com/problems/largest-rectangle-in-histogram",
         "topics": [
           "Array",
@@ -505,24 +490,35 @@
         ]
       },
       {
-        "id": 17,
-        "title": "Number of Islands",
+        "id": 19,
+        "title": "Merge Intervals",
         "difficulty": "Medium",
-        "frequency": 64,
-        "url": "https://leetcode.com/problems/number-of-islands",
+        "frequency": 56,
+        "url": "https://leetcode.com/problems/merge-intervals",
         "topics": [
           "Array",
-          "Depth-First Search",
-          "Breadth-First Search",
-          "Union-Find",
-          "Matrix"
+          "Sorting",
+          "Quicksort"
         ]
       },
       {
-        "id": 18,
+        "id": 20,
+        "title": "Distribute Elements Into Two Arrays II",
+        "difficulty": "Hard",
+        "frequency": 52,
+        "url": "https://leetcode.com/problems/distribute-elements-into-two-arrays-ii",
+        "topics": [
+          "Array",
+          "Binary Indexed Tree",
+          "Segment Tree",
+          "Simulation"
+        ]
+      },
+      {
+        "id": 21,
         "title": "Rotating the Box",
         "difficulty": "Medium",
-        "frequency": 62,
+        "frequency": 52,
         "url": "https://leetcode.com/problems/rotating-the-box",
         "topics": [
           "Array",
@@ -531,10 +527,23 @@
         ]
       },
       {
-        "id": 19,
+        "id": 22,
+        "title": "Number of Pairs of Strings With Concatenation Equal to Target",
+        "difficulty": "Medium",
+        "frequency": 50,
+        "url": "https://leetcode.com/problems/number-of-pairs-of-strings-with-concatenation-equal-to-target",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "String",
+          "Counting"
+        ]
+      },
+      {
+        "id": 23,
         "title": "Count Prefix and Suffix Pairs II",
         "difficulty": "Hard",
-        "frequency": 59,
+        "frequency": 50,
         "url": "https://leetcode.com/problems/count-prefix-and-suffix-pairs-ii",
         "topics": [
           "Array",
@@ -547,94 +556,10 @@
         ]
       },
       {
-        "id": 20,
-        "title": "Binary Tree Paths",
-        "difficulty": "Easy",
-        "frequency": 55,
-        "url": "https://leetcode.com/problems/binary-tree-paths",
-        "topics": [
-          "String",
-          "Backtracking",
-          "Tree",
-          "Depth-First Search",
-          "Binary Tree"
-        ]
-      },
-      {
-        "id": 21,
-        "title": "Palindrome Number",
-        "difficulty": "Easy",
-        "frequency": 55,
-        "url": "https://leetcode.com/problems/palindrome-number",
-        "topics": [
-          "Math"
-        ]
-      },
-      {
-        "id": 22,
-        "title": "Number of Subarrays That Match a Pattern I",
-        "difficulty": "Medium",
-        "frequency": 55,
-        "url": "https://leetcode.com/problems/number-of-subarrays-that-match-a-pattern-i",
-        "topics": [
-          "Array",
-          "Rolling Hash",
-          "String Matching",
-          "Hash Function"
-        ]
-      },
-      {
-        "id": 23,
-        "title": "Container With Most Water",
-        "difficulty": "Medium",
-        "frequency": 55,
-        "url": "https://leetcode.com/problems/container-with-most-water",
-        "topics": [
-          "Array",
-          "Two Pointers",
-          "Greedy"
-        ]
-      },
-      {
         "id": 24,
-        "title": "Add Strings",
-        "difficulty": "Easy",
-        "frequency": 51,
-        "url": "https://leetcode.com/problems/add-strings",
-        "topics": [
-          "Math",
-          "String",
-          "Simulation"
-        ]
-      },
-      {
-        "id": 25,
-        "title": "Minimum Time Difference",
-        "difficulty": "Medium",
-        "frequency": 51,
-        "url": "https://leetcode.com/problems/minimum-time-difference",
-        "topics": [
-          "Array",
-          "Math",
-          "String",
-          "Sorting"
-        ]
-      },
-      {
-        "id": 26,
-        "title": "Monotonic Array",
-        "difficulty": "Easy",
-        "frequency": 51,
-        "url": "https://leetcode.com/problems/monotonic-array",
-        "topics": [
-          "Array"
-        ]
-      },
-      {
-        "id": 27,
         "title": "Minimum Absolute Difference Between Elements With Constraint",
         "difficulty": "Medium",
-        "frequency": 51,
+        "frequency": 49,
         "url": "https://leetcode.com/problems/minimum-absolute-difference-between-elements-with-constraint",
         "topics": [
           "Array",
@@ -643,47 +568,10 @@
         ]
       },
       {
-        "id": 28,
-        "title": "Design File System",
-        "difficulty": "Medium",
-        "frequency": 45,
-        "url": "https://leetcode.com/problems/design-file-system",
-        "topics": [
-          "Hash Table",
-          "String",
-          "Design",
-          "Trie"
-        ]
-      },
-      {
-        "id": 29,
-        "title": "Add Two Numbers",
-        "difficulty": "Medium",
-        "frequency": 45,
-        "url": "https://leetcode.com/problems/add-two-numbers",
-        "topics": [
-          "Linked List",
-          "Math",
-          "Recursion"
-        ]
-      },
-      {
-        "id": 30,
-        "title": "Merge Intervals",
-        "difficulty": "Medium",
-        "frequency": 45,
-        "url": "https://leetcode.com/problems/merge-intervals",
-        "topics": [
-          "Array",
-          "Sorting",
-          "Quicksort"
-        ]
-      },
-      {
-        "id": 31,
+        "id": 25,
         "title": "Brightest Position on Street",
         "difficulty": "Medium",
-        "frequency": 45,
+        "frequency": 49,
         "url": "https://leetcode.com/problems/brightest-position-on-street",
         "topics": [
           "Array",
@@ -693,211 +581,67 @@
         ]
       },
       {
-        "id": 32,
-        "title": "Letter Combinations of a Phone Number",
-        "difficulty": "Medium",
-        "frequency": 45,
-        "url": "https://leetcode.com/problems/letter-combinations-of-a-phone-number",
-        "topics": [
-          "Hash Table",
-          "String",
-          "Backtracking"
-        ]
-      },
-      {
-        "id": 33,
-        "title": "Grumpy Bookstore Owner",
-        "difficulty": "Medium",
-        "frequency": 45,
-        "url": "https://leetcode.com/problems/grumpy-bookstore-owner",
-        "topics": [
-          "Array",
-          "Sliding Window"
-        ]
-      },
-      {
-        "id": 34,
-        "title": "Number of Pairs of Strings With Concatenation Equal to Target",
-        "difficulty": "Medium",
-        "frequency": 45,
-        "url": "https://leetcode.com/problems/number-of-pairs-of-strings-with-concatenation-equal-to-target",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "String",
-          "Counting"
-        ]
-      },
-      {
-        "id": 35,
-        "title": "Distribute Elements Into Two Arrays II",
-        "difficulty": "Hard",
-        "frequency": 45,
-        "url": "https://leetcode.com/problems/distribute-elements-into-two-arrays-ii",
-        "topics": [
-          "Array",
-          "Binary Indexed Tree",
-          "Segment Tree",
-          "Simulation"
-        ]
-      },
-      {
-        "id": 36,
-        "title": "Best Time to Buy and Sell Stock",
-        "difficulty": "Easy",
-        "frequency": 37,
-        "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock",
-        "topics": [
-          "Array",
-          "Dynamic Programming"
-        ]
-      },
-      {
-        "id": 37,
-        "title": "Count Prefix and Suffix Pairs I",
-        "difficulty": "Easy",
-        "frequency": 37,
-        "url": "https://leetcode.com/problems/count-prefix-and-suffix-pairs-i",
-        "topics": [
-          "Array",
-          "String",
-          "Trie",
-          "Rolling Hash",
-          "String Matching",
-          "Hash Function"
-        ]
-      },
-      {
-        "id": 38,
-        "title": "LRU Cache",
-        "difficulty": "Medium",
-        "frequency": 37,
-        "url": "https://leetcode.com/problems/lru-cache",
-        "topics": [
-          "Hash Table",
-          "Linked List",
-          "Design",
-          "Doubly-Linked List"
-        ]
-      },
-      {
-        "id": 39,
-        "title": "Subarrays with K Different Integers",
-        "difficulty": "Hard",
-        "frequency": 37,
-        "url": "https://leetcode.com/problems/subarrays-with-k-different-integers",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "Sliding Window",
-          "Counting"
-        ]
-      },
-      {
-        "id": 40,
-        "title": "Flood Fill",
-        "difficulty": "Easy",
-        "frequency": 37,
-        "url": "https://leetcode.com/problems/flood-fill",
-        "topics": [
-          "Array",
-          "Depth-First Search",
-          "Breadth-First Search",
-          "Matrix"
-        ]
-      },
-      {
-        "id": 41,
-        "title": "Alternating Digit Sum",
-        "difficulty": "Easy",
-        "frequency": 37,
-        "url": "https://leetcode.com/problems/alternating-digit-sum",
-        "topics": [
-          "Math"
-        ]
-      },
-      {
-        "id": 42,
-        "title": "Word Ladder",
-        "difficulty": "Hard",
-        "frequency": 37,
-        "url": "https://leetcode.com/problems/word-ladder",
-        "topics": [
-          "Hash Table",
-          "String",
-          "Breadth-First Search",
-          "Bidirectional Search"
-        ]
-      },
-      {
-        "id": 43,
-        "title": "Count Nice Pairs in an Array",
-        "difficulty": "Medium",
-        "frequency": 37,
-        "url": "https://leetcode.com/problems/count-nice-pairs-in-an-array",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "Math",
-          "Counting"
-        ]
-      },
-      {
-        "id": 44,
-        "title": "Two Sum",
-        "difficulty": "Easy",
-        "frequency": 37,
-        "url": "https://leetcode.com/problems/two-sum",
-        "topics": [
-          "Array",
-          "Hash Table"
-        ]
-      },
-      {
-        "id": 45,
-        "title": "Reconstruct Itinerary",
-        "difficulty": "Hard",
-        "frequency": 37,
-        "url": "https://leetcode.com/problems/reconstruct-itinerary",
-        "topics": [
-          "Array",
-          "String",
-          "Depth-First Search",
-          "Graph Theory",
-          "Sorting",
-          "Heap (Priority Queue)",
-          "Eulerian Circuit",
-          "Eulerian Path",
-          "Semi-Eulerian Graph"
-        ]
-      },
-      {
-        "id": 46,
+        "id": 26,
         "title": "Number of Changing Keys",
         "difficulty": "Easy",
-        "frequency": 37,
+        "frequency": 49,
         "url": "https://leetcode.com/problems/number-of-changing-keys",
         "topics": [
           "String"
         ]
       },
       {
-        "id": 47,
-        "title": "Subarray Sum Equals K",
-        "difficulty": "Medium",
-        "frequency": 37,
-        "url": "https://leetcode.com/problems/subarray-sum-equals-k",
+        "id": 27,
+        "title": "Monotonic Array",
+        "difficulty": "Easy",
+        "frequency": 48,
+        "url": "https://leetcode.com/problems/monotonic-array",
         "topics": [
-          "Array",
-          "Hash Table",
-          "Prefix Sum"
+          "Array"
         ]
       },
       {
-        "id": 48,
+        "id": 28,
+        "title": "Add Strings",
+        "difficulty": "Easy",
+        "frequency": 47,
+        "url": "https://leetcode.com/problems/add-strings",
+        "topics": [
+          "Math",
+          "String",
+          "Simulation"
+        ]
+      },
+      {
+        "id": 29,
+        "title": "Number of Subarrays That Match a Pattern I",
+        "difficulty": "Medium",
+        "frequency": 47,
+        "url": "https://leetcode.com/problems/number-of-subarrays-that-match-a-pattern-i",
+        "topics": [
+          "Array",
+          "Rolling Hash",
+          "String Matching",
+          "Hash Function"
+        ]
+      },
+      {
+        "id": 30,
+        "title": "Palindromic Substrings",
+        "difficulty": "Medium",
+        "frequency": 42,
+        "url": "https://leetcode.com/problems/palindromic-substrings",
+        "topics": [
+          "Two Pointers",
+          "String",
+          "Dynamic Programming"
+        ]
+      },
+      {
+        "id": 31,
         "title": "Maximum Running Time of N Computers",
         "difficulty": "Hard",
-        "frequency": 37,
+        "frequency": 42,
         "url": "https://leetcode.com/problems/maximum-running-time-of-n-computers",
         "topics": [
           "Array",
@@ -907,27 +651,270 @@
         ]
       },
       {
-        "id": 49,
-        "title": "Palindromic Substrings",
+        "id": 32,
+        "title": "Minimum Time Difference",
         "difficulty": "Medium",
-        "frequency": 37,
-        "url": "https://leetcode.com/problems/palindromic-substrings",
+        "frequency": 42,
+        "url": "https://leetcode.com/problems/minimum-time-difference",
         "topics": [
-          "Two Pointers",
+          "Array",
+          "Math",
           "String",
-          "Dynamic Programming"
+          "Sorting"
         ]
       },
       {
-        "id": 50,
+        "id": 33,
+        "title": "Sort Colors",
+        "difficulty": "Medium",
+        "frequency": 39,
+        "url": "https://leetcode.com/problems/sort-colors",
+        "topics": [
+          "Array",
+          "Two Pointers",
+          "Sorting",
+          "Quicksort",
+          "Bubble Sort"
+        ]
+      },
+      {
+        "id": 34,
+        "title": "Subarray Sum Equals K",
+        "difficulty": "Medium",
+        "frequency": 38,
+        "url": "https://leetcode.com/problems/subarray-sum-equals-k",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "Prefix Sum"
+        ]
+      },
+      {
+        "id": 35,
+        "title": "Container With Most Water",
+        "difficulty": "Medium",
+        "frequency": 37,
+        "url": "https://leetcode.com/problems/container-with-most-water",
+        "topics": [
+          "Array",
+          "Two Pointers",
+          "Greedy"
+        ]
+      },
+      {
+        "id": 36,
+        "title": "Word Ladder",
+        "difficulty": "Hard",
+        "frequency": 36,
+        "url": "https://leetcode.com/problems/word-ladder",
+        "topics": [
+          "Hash Table",
+          "String",
+          "Breadth-First Search",
+          "Bidirectional Search"
+        ]
+      },
+      {
+        "id": 37,
+        "title": "Subarrays with K Different Integers",
+        "difficulty": "Hard",
+        "frequency": 35,
+        "url": "https://leetcode.com/problems/subarrays-with-k-different-integers",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "Sliding Window",
+          "Counting"
+        ]
+      },
+      {
+        "id": 38,
         "title": "Fizz Buzz",
         "difficulty": "Easy",
-        "frequency": 37,
+        "frequency": 34,
         "url": "https://leetcode.com/problems/fizz-buzz",
         "topics": [
           "Math",
           "String",
           "Simulation"
+        ]
+      },
+      {
+        "id": 39,
+        "title": "Palindrome Number",
+        "difficulty": "Easy",
+        "frequency": 33,
+        "url": "https://leetcode.com/problems/palindrome-number",
+        "topics": [
+          "Math"
+        ]
+      },
+      {
+        "id": 40,
+        "title": "Count Nice Pairs in an Array",
+        "difficulty": "Medium",
+        "frequency": 33,
+        "url": "https://leetcode.com/problems/count-nice-pairs-in-an-array",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "Math",
+          "Counting"
+        ]
+      },
+      {
+        "id": 41,
+        "title": "Max Consecutive Ones III",
+        "difficulty": "Medium",
+        "frequency": 33,
+        "url": "https://leetcode.com/problems/max-consecutive-ones-iii",
+        "topics": [
+          "Array",
+          "Binary Search",
+          "Sliding Window",
+          "Prefix Sum"
+        ]
+      },
+      {
+        "id": 42,
+        "title": "Design File System",
+        "difficulty": "Medium",
+        "frequency": 32,
+        "url": "https://leetcode.com/problems/design-file-system",
+        "topics": [
+          "Hash Table",
+          "String",
+          "Design",
+          "Trie"
+        ]
+      },
+      {
+        "id": 43,
+        "title": "LRU Cache",
+        "difficulty": "Medium",
+        "frequency": 32,
+        "url": "https://leetcode.com/problems/lru-cache",
+        "topics": [
+          "Hash Table",
+          "Linked List",
+          "Design",
+          "Doubly-Linked List"
+        ]
+      },
+      {
+        "id": 44,
+        "title": "Letter Combinations of a Phone Number",
+        "difficulty": "Medium",
+        "frequency": 31,
+        "url": "https://leetcode.com/problems/letter-combinations-of-a-phone-number",
+        "topics": [
+          "Hash Table",
+          "String",
+          "Backtracking"
+        ]
+      },
+      {
+        "id": 45,
+        "title": "Minimize Result by Adding Parentheses to Expression",
+        "difficulty": "Medium",
+        "frequency": 30,
+        "url": "https://leetcode.com/problems/minimize-result-by-adding-parentheses-to-expression",
+        "topics": [
+          "String",
+          "Enumeration"
+        ]
+      },
+      {
+        "id": 46,
+        "title": "Grumpy Bookstore Owner",
+        "difficulty": "Medium",
+        "frequency": 29,
+        "url": "https://leetcode.com/problems/grumpy-bookstore-owner",
+        "topics": [
+          "Array",
+          "Sliding Window"
+        ]
+      },
+      {
+        "id": 47,
+        "title": "Two Sum",
+        "difficulty": "Easy",
+        "frequency": 23,
+        "url": "https://leetcode.com/problems/two-sum",
+        "topics": [
+          "Array",
+          "Hash Table"
+        ]
+      },
+      {
+        "id": 48,
+        "title": "Finding Pairs With a Certain Sum",
+        "difficulty": "Medium",
+        "frequency": 21,
+        "url": "https://leetcode.com/problems/finding-pairs-with-a-certain-sum",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "Design"
+        ]
+      },
+      {
+        "id": 49,
+        "title": "Flood Fill",
+        "difficulty": "Easy",
+        "frequency": 21,
+        "url": "https://leetcode.com/problems/flood-fill",
+        "topics": [
+          "Array",
+          "Depth-First Search",
+          "Breadth-First Search",
+          "Matrix"
+        ]
+      },
+      {
+        "id": 50,
+        "title": "Best Time to Buy and Sell Stock",
+        "difficulty": "Easy",
+        "frequency": 18,
+        "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock",
+        "topics": [
+          "Array",
+          "Dynamic Programming"
+        ]
+      },
+      {
+        "id": 51,
+        "title": "Alternating Digit Sum",
+        "difficulty": "Easy",
+        "frequency": 15,
+        "url": "https://leetcode.com/problems/alternating-digit-sum",
+        "topics": [
+          "Math"
+        ]
+      },
+      {
+        "id": 52,
+        "title": "Longest Palindromic Substring",
+        "difficulty": "Medium",
+        "frequency": 10,
+        "url": "https://leetcode.com/problems/longest-palindromic-substring",
+        "topics": [
+          "Two Pointers",
+          "String",
+          "Dynamic Programming",
+          "Manacher"
+        ]
+      },
+      {
+        "id": 53,
+        "title": "Add Two Numbers",
+        "difficulty": "Medium",
+        "frequency": 5,
+        "url": "https://leetcode.com/problems/add-two-numbers",
+        "topics": [
+          "Linked List",
+          "Math",
+          "Recursion"
         ]
       }
     ],
@@ -947,21 +934,9 @@
       },
       {
         "id": 2,
-        "title": "Text Justification",
-        "difficulty": "Hard",
-        "frequency": 92,
-        "url": "https://leetcode.com/problems/text-justification",
-        "topics": [
-          "Array",
-          "String",
-          "Simulation"
-        ]
-      },
-      {
-        "id": 3,
         "title": "Block Placement Queries",
         "difficulty": "Hard",
-        "frequency": 90,
+        "frequency": 97,
         "url": "https://leetcode.com/problems/block-placement-queries",
         "topics": [
           "Array",
@@ -972,10 +947,57 @@
         ]
       },
       {
+        "id": 3,
+        "title": "Text Justification",
+        "difficulty": "Hard",
+        "frequency": 96,
+        "url": "https://leetcode.com/problems/text-justification",
+        "topics": [
+          "Array",
+          "String",
+          "Simulation"
+        ]
+      },
+      {
         "id": 4,
-        "title": "Candy Crush",
+        "title": "Minimize Result by Adding Parentheses to Expression",
+        "difficulty": "Medium",
+        "frequency": 84,
+        "url": "https://leetcode.com/problems/minimize-result-by-adding-parentheses-to-expression",
+        "topics": [
+          "String",
+          "Enumeration"
+        ]
+      },
+      {
+        "id": 5,
+        "title": "Four Divisors",
         "difficulty": "Medium",
         "frequency": 83,
+        "url": "https://leetcode.com/problems/four-divisors",
+        "topics": [
+          "Array",
+          "Math",
+          "Prime Factorization",
+          "Sieve Theory"
+        ]
+      },
+      {
+        "id": 6,
+        "title": "Count Alternating Subarrays",
+        "difficulty": "Medium",
+        "frequency": 83,
+        "url": "https://leetcode.com/problems/count-alternating-subarrays",
+        "topics": [
+          "Array",
+          "Math"
+        ]
+      },
+      {
+        "id": 7,
+        "title": "Candy Crush",
+        "difficulty": "Medium",
+        "frequency": 80,
         "url": "https://leetcode.com/problems/candy-crush",
         "topics": [
           "Array",
@@ -985,70 +1007,10 @@
         ]
       },
       {
-        "id": 5,
-        "title": "Spiral Matrix",
-        "difficulty": "Medium",
-        "frequency": 82,
-        "url": "https://leetcode.com/problems/spiral-matrix",
-        "topics": [
-          "Array",
-          "Matrix",
-          "Simulation"
-        ]
-      },
-      {
-        "id": 6,
-        "title": "Minimum Operations to Write the Letter Y on a Grid",
-        "difficulty": "Medium",
-        "frequency": 79,
-        "url": "https://leetcode.com/problems/minimum-operations-to-write-the-letter-y-on-a-grid",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "Matrix",
-          "Counting"
-        ]
-      },
-      {
-        "id": 7,
-        "title": "Find the Length of the Longest Common Prefix",
-        "difficulty": "Medium",
-        "frequency": 77,
-        "url": "https://leetcode.com/problems/find-the-length-of-the-longest-common-prefix",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "String",
-          "Trie"
-        ]
-      },
-      {
         "id": 8,
-        "title": "Restore the Array From Adjacent Pairs",
-        "difficulty": "Medium",
-        "frequency": 76,
-        "url": "https://leetcode.com/problems/restore-the-array-from-adjacent-pairs",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "Depth-First Search"
-        ]
-      },
-      {
-        "id": 9,
-        "title": "Number of Adjacent Elements With the Same Color",
-        "difficulty": "Medium",
-        "frequency": 73,
-        "url": "https://leetcode.com/problems/number-of-adjacent-elements-with-the-same-color",
-        "topics": [
-          "Array"
-        ]
-      },
-      {
-        "id": 10,
         "title": "Design Memory Allocator",
         "difficulty": "Medium",
-        "frequency": 73,
+        "frequency": 80,
         "url": "https://leetcode.com/problems/design-memory-allocator",
         "topics": [
           "Array",
@@ -1058,21 +1020,83 @@
         ]
       },
       {
-        "id": 11,
-        "title": "Simplify Path",
+        "id": 9,
+        "title": "Restore the Array From Adjacent Pairs",
         "difficulty": "Medium",
-        "frequency": 71,
-        "url": "https://leetcode.com/problems/simplify-path",
+        "frequency": 80,
+        "url": "https://leetcode.com/problems/restore-the-array-from-adjacent-pairs",
         "topics": [
+          "Array",
+          "Hash Table",
+          "Depth-First Search"
+        ]
+      },
+      {
+        "id": 10,
+        "title": "Number of Adjacent Elements With the Same Color",
+        "difficulty": "Medium",
+        "frequency": 78,
+        "url": "https://leetcode.com/problems/number-of-adjacent-elements-with-the-same-color",
+        "topics": [
+          "Array"
+        ]
+      },
+      {
+        "id": 11,
+        "title": "Find the Length of the Longest Common Prefix",
+        "difficulty": "Medium",
+        "frequency": 78,
+        "url": "https://leetcode.com/problems/find-the-length-of-the-longest-common-prefix",
+        "topics": [
+          "Array",
+          "Hash Table",
           "String",
-          "Stack"
+          "Trie"
         ]
       },
       {
         "id": 12,
+        "title": "Spiral Matrix",
+        "difficulty": "Medium",
+        "frequency": 77,
+        "url": "https://leetcode.com/problems/spiral-matrix",
+        "topics": [
+          "Array",
+          "Matrix",
+          "Simulation"
+        ]
+      },
+      {
+        "id": 13,
+        "title": "Brightest Position on Street",
+        "difficulty": "Medium",
+        "frequency": 76,
+        "url": "https://leetcode.com/problems/brightest-position-on-street",
+        "topics": [
+          "Array",
+          "Sorting",
+          "Prefix Sum",
+          "Ordered Set"
+        ]
+      },
+      {
+        "id": 14,
+        "title": "Minimum Operations to Write the Letter Y on a Grid",
+        "difficulty": "Medium",
+        "frequency": 72,
+        "url": "https://leetcode.com/problems/minimum-operations-to-write-the-letter-y-on-a-grid",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "Matrix",
+          "Counting"
+        ]
+      },
+      {
+        "id": 15,
         "title": "Number of Black Blocks",
         "difficulty": "Medium",
-        "frequency": 71,
+        "frequency": 68,
         "url": "https://leetcode.com/problems/number-of-black-blocks",
         "topics": [
           "Array",
@@ -1081,33 +1105,51 @@
         ]
       },
       {
-        "id": 13,
-        "title": "Minimize Result by Adding Parentheses to Expression",
+        "id": 16,
+        "title": "Number of Subarrays That Match a Pattern I",
         "difficulty": "Medium",
-        "frequency": 71,
-        "url": "https://leetcode.com/problems/minimize-result-by-adding-parentheses-to-expression",
+        "frequency": 67,
+        "url": "https://leetcode.com/problems/number-of-subarrays-that-match-a-pattern-i",
         "topics": [
-          "String",
-          "Enumeration"
+          "Array",
+          "Rolling Hash",
+          "String Matching",
+          "Hash Function"
         ]
       },
       {
-        "id": 14,
-        "title": "Rotate Image",
+        "id": 17,
+        "title": "Number of Islands",
         "difficulty": "Medium",
         "frequency": 66,
-        "url": "https://leetcode.com/problems/rotate-image",
+        "url": "https://leetcode.com/problems/number-of-islands",
         "topics": [
           "Array",
-          "Math",
+          "Depth-First Search",
+          "Breadth-First Search",
+          "Union-Find",
           "Matrix"
         ]
       },
       {
-        "id": 15,
+        "id": 18,
+        "title": "Binary Tree Paths",
+        "difficulty": "Easy",
+        "frequency": 64,
+        "url": "https://leetcode.com/problems/binary-tree-paths",
+        "topics": [
+          "String",
+          "Backtracking",
+          "Tree",
+          "Depth-First Search",
+          "Binary Tree"
+        ]
+      },
+      {
+        "id": 19,
         "title": "Longest Continuous Subarray With Absolute Diff Less Than or Equal to Limit",
         "difficulty": "Medium",
-        "frequency": 66,
+        "frequency": 64,
         "url": "https://leetcode.com/problems/longest-continuous-subarray-with-absolute-diff-less-than-or-equal-to-limit",
         "topics": [
           "Array",
@@ -1119,23 +1161,56 @@
         ]
       },
       {
-        "id": 16,
-        "title": "Four Divisors",
+        "id": 20,
+        "title": "Count Positions on Street With Required Brightness",
         "difficulty": "Medium",
-        "frequency": 64,
-        "url": "https://leetcode.com/problems/four-divisors",
+        "frequency": 62,
+        "url": "https://leetcode.com/problems/count-positions-on-street-with-required-brightness",
         "topics": [
           "Array",
-          "Math",
-          "Prime Factorization",
-          "Sieve Theory"
+          "Prefix Sum"
         ]
       },
       {
-        "id": 17,
+        "id": 21,
+        "title": "Simplify Path",
+        "difficulty": "Medium",
+        "frequency": 62,
+        "url": "https://leetcode.com/problems/simplify-path",
+        "topics": [
+          "String",
+          "Stack"
+        ]
+      },
+      {
+        "id": 22,
+        "title": "Merge Intervals",
+        "difficulty": "Medium",
+        "frequency": 59,
+        "url": "https://leetcode.com/problems/merge-intervals",
+        "topics": [
+          "Array",
+          "Sorting",
+          "Quicksort"
+        ]
+      },
+      {
+        "id": 23,
+        "title": "Rotate Image",
+        "difficulty": "Medium",
+        "frequency": 58,
+        "url": "https://leetcode.com/problems/rotate-image",
+        "topics": [
+          "Array",
+          "Math",
+          "Matrix"
+        ]
+      },
+      {
+        "id": 24,
         "title": "Largest Rectangle in Histogram",
         "difficulty": "Hard",
-        "frequency": 64,
+        "frequency": 58,
         "url": "https://leetcode.com/problems/largest-rectangle-in-histogram",
         "topics": [
           "Array",
@@ -1145,24 +1220,10 @@
         ]
       },
       {
-        "id": 18,
-        "title": "Number of Islands",
-        "difficulty": "Medium",
-        "frequency": 64,
-        "url": "https://leetcode.com/problems/number-of-islands",
-        "topics": [
-          "Array",
-          "Depth-First Search",
-          "Breadth-First Search",
-          "Union-Find",
-          "Matrix"
-        ]
-      },
-      {
-        "id": 19,
+        "id": 25,
         "title": "Count Operations to Obtain Zero",
         "difficulty": "Easy",
-        "frequency": 64,
+        "frequency": 57,
         "url": "https://leetcode.com/problems/count-operations-to-obtain-zero",
         "topics": [
           "Math",
@@ -1170,35 +1231,73 @@
         ]
       },
       {
-        "id": 20,
-        "title": "Count Alternating Subarrays",
+        "id": 26,
+        "title": "Alternating Groups II",
         "difficulty": "Medium",
-        "frequency": 62,
-        "url": "https://leetcode.com/problems/count-alternating-subarrays",
+        "frequency": 55,
+        "url": "https://leetcode.com/problems/alternating-groups-ii",
         "topics": [
           "Array",
-          "Math"
+          "Sliding Window"
         ]
       },
       {
-        "id": 21,
-        "title": "Binary Tree Paths",
-        "difficulty": "Easy",
-        "frequency": 59,
-        "url": "https://leetcode.com/problems/binary-tree-paths",
+        "id": 27,
+        "title": "Minimum Time Difference",
+        "difficulty": "Medium",
+        "frequency": 51,
+        "url": "https://leetcode.com/problems/minimum-time-difference",
         "topics": [
+          "Array",
+          "Math",
           "String",
-          "Backtracking",
-          "Tree",
-          "Depth-First Search",
-          "Binary Tree"
+          "Sorting"
         ]
       },
       {
-        "id": 22,
+        "id": 28,
+        "title": "Count Almost Equal Pairs II",
+        "difficulty": "Hard",
+        "frequency": 50,
+        "url": "https://leetcode.com/problems/count-almost-equal-pairs-ii",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "Sorting",
+          "Counting",
+          "Enumeration"
+        ]
+      },
+      {
+        "id": 29,
+        "title": "Rotting Oranges",
+        "difficulty": "Medium",
+        "frequency": 49,
+        "url": "https://leetcode.com/problems/rotting-oranges",
+        "topics": [
+          "Array",
+          "Breadth-First Search",
+          "Matrix"
+        ]
+      },
+      {
+        "id": 30,
+        "title": "Distribute Elements Into Two Arrays II",
+        "difficulty": "Hard",
+        "frequency": 48,
+        "url": "https://leetcode.com/problems/distribute-elements-into-two-arrays-ii",
+        "topics": [
+          "Array",
+          "Binary Indexed Tree",
+          "Segment Tree",
+          "Simulation"
+        ]
+      },
+      {
+        "id": 31,
         "title": "Rotating the Box",
         "difficulty": "Medium",
-        "frequency": 59,
+        "frequency": 48,
         "url": "https://leetcode.com/problems/rotating-the-box",
         "topics": [
           "Array",
@@ -1207,20 +1306,36 @@
         ]
       },
       {
-        "id": 23,
-        "title": "Palindrome Number",
-        "difficulty": "Easy",
-        "frequency": 56,
-        "url": "https://leetcode.com/problems/palindrome-number",
+        "id": 32,
+        "title": "Employee Free Time",
+        "difficulty": "Hard",
+        "frequency": 48,
+        "url": "https://leetcode.com/problems/employee-free-time",
         "topics": [
-          "Math"
+          "Array",
+          "Sweep Line",
+          "Sorting",
+          "Heap (Priority Queue)"
         ]
       },
       {
-        "id": 24,
+        "id": 33,
+        "title": "Number of Pairs of Strings With Concatenation Equal to Target",
+        "difficulty": "Medium",
+        "frequency": 46,
+        "url": "https://leetcode.com/problems/number-of-pairs-of-strings-with-concatenation-equal-to-target",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "String",
+          "Counting"
+        ]
+      },
+      {
+        "id": 34,
         "title": "Count Prefix and Suffix Pairs II",
         "difficulty": "Hard",
-        "frequency": 56,
+        "frequency": 45,
         "url": "https://leetcode.com/problems/count-prefix-and-suffix-pairs-ii",
         "topics": [
           "Array",
@@ -1233,96 +1348,10 @@
         ]
       },
       {
-        "id": 25,
-        "title": "Number of Subarrays That Match a Pattern I",
-        "difficulty": "Medium",
-        "frequency": 56,
-        "url": "https://leetcode.com/problems/number-of-subarrays-that-match-a-pattern-i",
-        "topics": [
-          "Array",
-          "Rolling Hash",
-          "String Matching",
-          "Hash Function"
-        ]
-      },
-      {
-        "id": 26,
-        "title": "Container With Most Water",
-        "difficulty": "Medium",
-        "frequency": 56,
-        "url": "https://leetcode.com/problems/container-with-most-water",
-        "topics": [
-          "Array",
-          "Two Pointers",
-          "Greedy"
-        ]
-      },
-      {
-        "id": 27,
-        "title": "Brightest Position on Street",
-        "difficulty": "Medium",
-        "frequency": 56,
-        "url": "https://leetcode.com/problems/brightest-position-on-street",
-        "topics": [
-          "Array",
-          "Sorting",
-          "Prefix Sum",
-          "Ordered Set"
-        ]
-      },
-      {
-        "id": 28,
-        "title": "Merge Intervals",
-        "difficulty": "Medium",
-        "frequency": 53,
-        "url": "https://leetcode.com/problems/merge-intervals",
-        "topics": [
-          "Array",
-          "Sorting",
-          "Quicksort"
-        ]
-      },
-      {
-        "id": 29,
-        "title": "Minimum Time Difference",
-        "difficulty": "Medium",
-        "frequency": 53,
-        "url": "https://leetcode.com/problems/minimum-time-difference",
-        "topics": [
-          "Array",
-          "Math",
-          "String",
-          "Sorting"
-        ]
-      },
-      {
-        "id": 30,
-        "title": "Count Positions on Street With Required Brightness",
-        "difficulty": "Medium",
-        "frequency": 53,
-        "url": "https://leetcode.com/problems/count-positions-on-street-with-required-brightness",
-        "topics": [
-          "Array",
-          "Prefix Sum"
-        ]
-      },
-      {
-        "id": 31,
-        "title": "Add Strings",
-        "difficulty": "Easy",
-        "frequency": 48,
-        "url": "https://leetcode.com/problems/add-strings",
-        "topics": [
-          "Math",
-          "String",
-          "Simulation"
-        ]
-      },
-      {
-        "id": 32,
+        "id": 35,
         "title": "Minimum Absolute Difference Between Elements With Constraint",
         "difficulty": "Medium",
-        "frequency": 48,
+        "frequency": 45,
         "url": "https://leetcode.com/problems/minimum-absolute-difference-between-elements-with-constraint",
         "topics": [
           "Array",
@@ -1331,43 +1360,125 @@
         ]
       },
       {
-        "id": 33,
+        "id": 36,
+        "title": "Number of Changing Keys",
+        "difficulty": "Easy",
+        "frequency": 44,
+        "url": "https://leetcode.com/problems/number-of-changing-keys",
+        "topics": [
+          "String"
+        ]
+      },
+      {
+        "id": 37,
         "title": "Monotonic Array",
         "difficulty": "Easy",
-        "frequency": 48,
+        "frequency": 44,
         "url": "https://leetcode.com/problems/monotonic-array",
         "topics": [
           "Array"
         ]
       },
       {
-        "id": 34,
-        "title": "Alternating Groups II",
-        "difficulty": "Medium",
-        "frequency": 48,
-        "url": "https://leetcode.com/problems/alternating-groups-ii",
-        "topics": [
-          "Array",
-          "Sliding Window"
-        ]
-      },
-      {
-        "id": 35,
-        "title": "Add Two Numbers",
-        "difficulty": "Medium",
-        "frequency": 43,
-        "url": "https://leetcode.com/problems/add-two-numbers",
-        "topics": [
-          "Linked List",
-          "Math",
-          "Recursion"
-        ]
-      },
-      {
-        "id": 36,
-        "title": "Best Time to Buy and Sell Stock",
+        "id": 38,
+        "title": "Add Strings",
         "difficulty": "Easy",
         "frequency": 43,
+        "url": "https://leetcode.com/problems/add-strings",
+        "topics": [
+          "Math",
+          "String",
+          "Simulation"
+        ]
+      },
+      {
+        "id": 39,
+        "title": "Calculate Digit Sum of a String",
+        "difficulty": "Easy",
+        "frequency": 43,
+        "url": "https://leetcode.com/problems/calculate-digit-sum-of-a-string",
+        "topics": [
+          "String",
+          "Simulation"
+        ]
+      },
+      {
+        "id": 40,
+        "title": "Robot Return to Origin",
+        "difficulty": "Easy",
+        "frequency": 42,
+        "url": "https://leetcode.com/problems/robot-return-to-origin",
+        "topics": [
+          "String",
+          "Simulation"
+        ]
+      },
+      {
+        "id": 41,
+        "title": "Container With Most Water",
+        "difficulty": "Medium",
+        "frequency": 41,
+        "url": "https://leetcode.com/problems/container-with-most-water",
+        "topics": [
+          "Array",
+          "Two Pointers",
+          "Greedy"
+        ]
+      },
+      {
+        "id": 42,
+        "title": "Palindrome Number",
+        "difficulty": "Easy",
+        "frequency": 39,
+        "url": "https://leetcode.com/problems/palindrome-number",
+        "topics": [
+          "Math"
+        ]
+      },
+      {
+        "id": 43,
+        "title": "Palindromic Substrings",
+        "difficulty": "Medium",
+        "frequency": 38,
+        "url": "https://leetcode.com/problems/palindromic-substrings",
+        "topics": [
+          "Two Pointers",
+          "String",
+          "Dynamic Programming"
+        ]
+      },
+      {
+        "id": 44,
+        "title": "Maximum Running Time of N Computers",
+        "difficulty": "Hard",
+        "frequency": 37,
+        "url": "https://leetcode.com/problems/maximum-running-time-of-n-computers",
+        "topics": [
+          "Array",
+          "Binary Search",
+          "Greedy",
+          "Sorting"
+        ]
+      },
+      {
+        "id": 45,
+        "title": "Sort Colors",
+        "difficulty": "Medium",
+        "frequency": 34,
+        "url": "https://leetcode.com/problems/sort-colors",
+        "topics": [
+          "Array",
+          "Two Pointers",
+          "Sorting",
+          "Quicksort",
+          "Bubble Sort"
+        ]
+      },
+      {
+        "id": 46,
+        "title": "Best Time to Buy and Sell Stock",
+        "difficulty": "Easy",
+        "frequency": 33,
         "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock",
         "topics": [
           "Array",
@@ -1375,23 +1486,59 @@
         ]
       },
       {
-        "id": 37,
-        "title": "Design File System",
+        "id": 47,
+        "title": "Subarray Sum Equals K",
         "difficulty": "Medium",
-        "frequency": 43,
-        "url": "https://leetcode.com/problems/design-file-system",
+        "frequency": 33,
+        "url": "https://leetcode.com/problems/subarray-sum-equals-k",
         "topics": [
+          "Array",
           "Hash Table",
-          "String",
-          "Design",
-          "Trie"
+          "Prefix Sum"
         ]
       },
       {
-        "id": 38,
+        "id": 48,
+        "title": "Two Sum",
+        "difficulty": "Easy",
+        "frequency": 32,
+        "url": "https://leetcode.com/problems/two-sum",
+        "topics": [
+          "Array",
+          "Hash Table"
+        ]
+      },
+      {
+        "id": 49,
+        "title": "Word Ladder",
+        "difficulty": "Hard",
+        "frequency": 31,
+        "url": "https://leetcode.com/problems/word-ladder",
+        "topics": [
+          "Hash Table",
+          "String",
+          "Breadth-First Search",
+          "Bidirectional Search"
+        ]
+      },
+      {
+        "id": 50,
+        "title": "Subarrays with K Different Integers",
+        "difficulty": "Hard",
+        "frequency": 31,
+        "url": "https://leetcode.com/problems/subarrays-with-k-different-integers",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "Sliding Window",
+          "Counting"
+        ]
+      },
+      {
+        "id": 51,
         "title": "Count Prefix and Suffix Pairs I",
         "difficulty": "Easy",
-        "frequency": 43,
+        "frequency": 30,
         "url": "https://leetcode.com/problems/count-prefix-and-suffix-pairs-i",
         "topics": [
           "Array",
@@ -1403,140 +1550,22 @@
         ]
       },
       {
-        "id": 39,
-        "title": "Grumpy Bookstore Owner",
-        "difficulty": "Medium",
-        "frequency": 43,
-        "url": "https://leetcode.com/problems/grumpy-bookstore-owner",
-        "topics": [
-          "Array",
-          "Sliding Window"
-        ]
-      },
-      {
-        "id": 40,
-        "title": "Number of Changing Keys",
+        "id": 52,
+        "title": "Fizz Buzz",
         "difficulty": "Easy",
-        "frequency": 43,
-        "url": "https://leetcode.com/problems/number-of-changing-keys",
+        "frequency": 30,
+        "url": "https://leetcode.com/problems/fizz-buzz",
         "topics": [
-          "String"
-        ]
-      },
-      {
-        "id": 41,
-        "title": "Letter Combinations of a Phone Number",
-        "difficulty": "Medium",
-        "frequency": 43,
-        "url": "https://leetcode.com/problems/letter-combinations-of-a-phone-number",
-        "topics": [
-          "Hash Table",
-          "String",
-          "Backtracking"
-        ]
-      },
-      {
-        "id": 42,
-        "title": "Number of Pairs of Strings With Concatenation Equal to Target",
-        "difficulty": "Medium",
-        "frequency": 43,
-        "url": "https://leetcode.com/problems/number-of-pairs-of-strings-with-concatenation-equal-to-target",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "String",
-          "Counting"
-        ]
-      },
-      {
-        "id": 43,
-        "title": "Distribute Elements Into Two Arrays II",
-        "difficulty": "Hard",
-        "frequency": 43,
-        "url": "https://leetcode.com/problems/distribute-elements-into-two-arrays-ii",
-        "topics": [
-          "Array",
-          "Binary Indexed Tree",
-          "Segment Tree",
-          "Simulation"
-        ]
-      },
-      {
-        "id": 44,
-        "title": "Two Sum",
-        "difficulty": "Easy",
-        "frequency": 43,
-        "url": "https://leetcode.com/problems/two-sum",
-        "topics": [
-          "Array",
-          "Hash Table"
-        ]
-      },
-      {
-        "id": 45,
-        "title": "Calculate Digit Sum of a String",
-        "difficulty": "Easy",
-        "frequency": 43,
-        "url": "https://leetcode.com/problems/calculate-digit-sum-of-a-string",
-        "topics": [
+          "Math",
           "String",
           "Simulation"
         ]
       },
       {
-        "id": 46,
-        "title": "LRU Cache",
-        "difficulty": "Medium",
-        "frequency": 35,
-        "url": "https://leetcode.com/problems/lru-cache",
-        "topics": [
-          "Hash Table",
-          "Linked List",
-          "Design",
-          "Doubly-Linked List"
-        ]
-      },
-      {
-        "id": 47,
-        "title": "Subarrays with K Different Integers",
-        "difficulty": "Hard",
-        "frequency": 35,
-        "url": "https://leetcode.com/problems/subarrays-with-k-different-integers",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "Sliding Window",
-          "Counting"
-        ]
-      },
-      {
-        "id": 48,
-        "title": "Flood Fill",
-        "difficulty": "Easy",
-        "frequency": 35,
-        "url": "https://leetcode.com/problems/flood-fill",
-        "topics": [
-          "Array",
-          "Depth-First Search",
-          "Breadth-First Search",
-          "Matrix"
-        ]
-      },
-      {
-        "id": 49,
-        "title": "Alternating Digit Sum",
-        "difficulty": "Easy",
-        "frequency": 35,
-        "url": "https://leetcode.com/problems/alternating-digit-sum",
-        "topics": [
-          "Math"
-        ]
-      },
-      {
-        "id": 50,
+        "id": 53,
         "title": "Count Nice Pairs in an Array",
         "difficulty": "Medium",
-        "frequency": 35,
+        "frequency": 29,
         "url": "https://leetcode.com/problems/count-nice-pairs-in-an-array",
         "topics": [
           "Array",
@@ -1546,129 +1575,10 @@
         ]
       },
       {
-        "id": 51,
-        "title": "Reconstruct Itinerary",
-        "difficulty": "Hard",
-        "frequency": 35,
-        "url": "https://leetcode.com/problems/reconstruct-itinerary",
-        "topics": [
-          "Array",
-          "String",
-          "Depth-First Search",
-          "Graph Theory",
-          "Sorting",
-          "Heap (Priority Queue)",
-          "Eulerian Circuit",
-          "Eulerian Path",
-          "Semi-Eulerian Graph"
-        ]
-      },
-      {
-        "id": 52,
-        "title": "Word Ladder",
-        "difficulty": "Hard",
-        "frequency": 35,
-        "url": "https://leetcode.com/problems/word-ladder",
-        "topics": [
-          "Hash Table",
-          "String",
-          "Breadth-First Search",
-          "Bidirectional Search"
-        ]
-      },
-      {
-        "id": 53,
-        "title": "Subarray Sum Equals K",
-        "difficulty": "Medium",
-        "frequency": 35,
-        "url": "https://leetcode.com/problems/subarray-sum-equals-k",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "Prefix Sum"
-        ]
-      },
-      {
         "id": 54,
-        "title": "Maximum Running Time of N Computers",
-        "difficulty": "Hard",
-        "frequency": 35,
-        "url": "https://leetcode.com/problems/maximum-running-time-of-n-computers",
-        "topics": [
-          "Array",
-          "Binary Search",
-          "Greedy",
-          "Sorting"
-        ]
-      },
-      {
-        "id": 55,
-        "title": "Palindromic Substrings",
-        "difficulty": "Medium",
-        "frequency": 35,
-        "url": "https://leetcode.com/problems/palindromic-substrings",
-        "topics": [
-          "Two Pointers",
-          "String",
-          "Dynamic Programming"
-        ]
-      },
-      {
-        "id": 56,
-        "title": "Fizz Buzz",
-        "difficulty": "Easy",
-        "frequency": 35,
-        "url": "https://leetcode.com/problems/fizz-buzz",
-        "topics": [
-          "Math",
-          "String",
-          "Simulation"
-        ]
-      },
-      {
-        "id": 57,
-        "title": "Sort Colors",
-        "difficulty": "Medium",
-        "frequency": 35,
-        "url": "https://leetcode.com/problems/sort-colors",
-        "topics": [
-          "Array",
-          "Two Pointers",
-          "Sorting",
-          "Quicksort",
-          "Bubble Sort"
-        ]
-      },
-      {
-        "id": 58,
-        "title": "Finding Pairs With a Certain Sum",
-        "difficulty": "Medium",
-        "frequency": 35,
-        "url": "https://leetcode.com/problems/finding-pairs-with-a-certain-sum",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "Design"
-        ]
-      },
-      {
-        "id": 59,
-        "title": "Longest Palindromic Substring",
-        "difficulty": "Medium",
-        "frequency": 35,
-        "url": "https://leetcode.com/problems/longest-palindromic-substring",
-        "topics": [
-          "Two Pointers",
-          "String",
-          "Dynamic Programming",
-          "Manacher"
-        ]
-      },
-      {
-        "id": 60,
         "title": "Max Consecutive Ones III",
         "difficulty": "Medium",
-        "frequency": 35,
+        "frequency": 28,
         "url": "https://leetcode.com/problems/max-consecutive-ones-iii",
         "topics": [
           "Array",
@@ -1678,16 +1588,112 @@
         ]
       },
       {
-        "id": 61,
-        "title": "Employee Free Time",
-        "difficulty": "Hard",
-        "frequency": 35,
-        "url": "https://leetcode.com/problems/employee-free-time",
+        "id": 55,
+        "title": "Design File System",
+        "difficulty": "Medium",
+        "frequency": 28,
+        "url": "https://leetcode.com/problems/design-file-system",
+        "topics": [
+          "Hash Table",
+          "String",
+          "Design",
+          "Trie"
+        ]
+      },
+      {
+        "id": 56,
+        "title": "LRU Cache",
+        "difficulty": "Medium",
+        "frequency": 27,
+        "url": "https://leetcode.com/problems/lru-cache",
+        "topics": [
+          "Hash Table",
+          "Linked List",
+          "Design",
+          "Doubly-Linked List"
+        ]
+      },
+      {
+        "id": 57,
+        "title": "Letter Combinations of a Phone Number",
+        "difficulty": "Medium",
+        "frequency": 26,
+        "url": "https://leetcode.com/problems/letter-combinations-of-a-phone-number",
+        "topics": [
+          "Hash Table",
+          "String",
+          "Backtracking"
+        ]
+      },
+      {
+        "id": 58,
+        "title": "Grumpy Bookstore Owner",
+        "difficulty": "Medium",
+        "frequency": 25,
+        "url": "https://leetcode.com/problems/grumpy-bookstore-owner",
         "topics": [
           "Array",
-          "Sweep Line",
-          "Sorting",
-          "Heap (Priority Queue)"
+          "Sliding Window"
+        ]
+      },
+      {
+        "id": 59,
+        "title": "Finding Pairs With a Certain Sum",
+        "difficulty": "Medium",
+        "frequency": 17,
+        "url": "https://leetcode.com/problems/finding-pairs-with-a-certain-sum",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "Design"
+        ]
+      },
+      {
+        "id": 60,
+        "title": "Flood Fill",
+        "difficulty": "Easy",
+        "frequency": 17,
+        "url": "https://leetcode.com/problems/flood-fill",
+        "topics": [
+          "Array",
+          "Depth-First Search",
+          "Breadth-First Search",
+          "Matrix"
+        ]
+      },
+      {
+        "id": 61,
+        "title": "Alternating Digit Sum",
+        "difficulty": "Easy",
+        "frequency": 12,
+        "url": "https://leetcode.com/problems/alternating-digit-sum",
+        "topics": [
+          "Math"
+        ]
+      },
+      {
+        "id": 62,
+        "title": "Longest Palindromic Substring",
+        "difficulty": "Medium",
+        "frequency": 7,
+        "url": "https://leetcode.com/problems/longest-palindromic-substring",
+        "topics": [
+          "Two Pointers",
+          "String",
+          "Dynamic Programming",
+          "Manacher"
+        ]
+      },
+      {
+        "id": 63,
+        "title": "Add Two Numbers",
+        "difficulty": "Medium",
+        "frequency": 5,
+        "url": "https://leetcode.com/problems/add-two-numbers",
+        "topics": [
+          "Linked List",
+          "Math",
+          "Recursion"
         ]
       }
     ]

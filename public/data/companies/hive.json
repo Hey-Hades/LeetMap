@@ -2,7 +2,7 @@
   "name": "Hive",
   "slug": "Hive",
   "dataKey": "hive",
-  "updatedAt": "2026-12-20T02:54:41.635Z",
+  "updatedAt": "2026-12-27T03:32:34.952Z",
   "problems": {
     "1. Thirty Days.csv": [],
     "2. Three Months.csv": [],
@@ -37,9 +37,23 @@
       },
       {
         "id": 2,
+        "title": "Trapping Rain Water",
+        "difficulty": "Hard",
+        "frequency": 95,
+        "url": "https://leetcode.com/problems/trapping-rain-water",
+        "topics": [
+          "Array",
+          "Two Pointers",
+          "Dynamic Programming",
+          "Stack",
+          "Monotonic Stack"
+        ]
+      },
+      {
+        "id": 3,
         "title": "Serialize and Deserialize Binary Tree",
         "difficulty": "Hard",
-        "frequency": 88,
+        "frequency": 90,
         "url": "https://leetcode.com/problems/serialize-and-deserialize-binary-tree",
         "topics": [
           "String",
@@ -51,10 +65,10 @@
         ]
       },
       {
-        "id": 3,
+        "id": 4,
         "title": "As Far from Land as Possible",
         "difficulty": "Medium",
-        "frequency": 88,
+        "frequency": 83,
         "url": "https://leetcode.com/problems/as-far-from-land-as-possible",
         "topics": [
           "Array",
@@ -64,34 +78,15 @@
         ]
       },
       {
-        "id": 4,
-        "title": "Trapping Rain Water",
-        "difficulty": "Hard",
-        "frequency": 88,
-        "url": "https://leetcode.com/problems/trapping-rain-water",
-        "topics": [
-          "Array",
-          "Two Pointers",
-          "Dynamic Programming",
-          "Stack",
-          "Monotonic Stack"
-        ]
-      },
-      {
         "id": 5,
-        "title": "Sort an Array",
-        "difficulty": "Medium",
-        "frequency": 78,
-        "url": "https://leetcode.com/problems/sort-an-array",
+        "title": "Text Justification",
+        "difficulty": "Hard",
+        "frequency": 71,
+        "url": "https://leetcode.com/problems/text-justification",
         "topics": [
           "Array",
-          "Divide and Conquer",
-          "Sorting",
-          "Heap (Priority Queue)",
-          "Merge Sort",
-          "Bucket Sort",
-          "Radix Sort",
-          "Counting Sort"
+          "String",
+          "Simulation"
         ]
       }
     ],
@@ -112,9 +107,35 @@
       },
       {
         "id": 2,
+        "title": "Trapping Rain Water",
+        "difficulty": "Hard",
+        "frequency": 95,
+        "url": "https://leetcode.com/problems/trapping-rain-water",
+        "topics": [
+          "Array",
+          "Two Pointers",
+          "Dynamic Programming",
+          "Stack",
+          "Monotonic Stack"
+        ]
+      },
+      {
+        "id": 3,
+        "title": "Text Justification",
+        "difficulty": "Hard",
+        "frequency": 93,
+        "url": "https://leetcode.com/problems/text-justification",
+        "topics": [
+          "Array",
+          "String",
+          "Simulation"
+        ]
+      },
+      {
+        "id": 4,
         "title": "Serialize and Deserialize Binary Tree",
         "difficulty": "Hard",
-        "frequency": 87,
+        "frequency": 89,
         "url": "https://leetcode.com/problems/serialize-and-deserialize-binary-tree",
         "topics": [
           "String",
@@ -126,59 +147,16 @@
         ]
       },
       {
-        "id": 3,
+        "id": 5,
         "title": "As Far from Land as Possible",
         "difficulty": "Medium",
-        "frequency": 87,
+        "frequency": 83,
         "url": "https://leetcode.com/problems/as-far-from-land-as-possible",
         "topics": [
           "Array",
           "Dynamic Programming",
           "Breadth-First Search",
           "Matrix"
-        ]
-      },
-      {
-        "id": 4,
-        "title": "Trapping Rain Water",
-        "difficulty": "Hard",
-        "frequency": 87,
-        "url": "https://leetcode.com/problems/trapping-rain-water",
-        "topics": [
-          "Array",
-          "Two Pointers",
-          "Dynamic Programming",
-          "Stack",
-          "Monotonic Stack"
-        ]
-      },
-      {
-        "id": 5,
-        "title": "Text Justification",
-        "difficulty": "Hard",
-        "frequency": 87,
-        "url": "https://leetcode.com/problems/text-justification",
-        "topics": [
-          "Array",
-          "String",
-          "Simulation"
-        ]
-      },
-      {
-        "id": 6,
-        "title": "Sort an Array",
-        "difficulty": "Medium",
-        "frequency": 78,
-        "url": "https://leetcode.com/problems/sort-an-array",
-        "topics": [
-          "Array",
-          "Divide and Conquer",
-          "Sorting",
-          "Heap (Priority Queue)",
-          "Merge Sort",
-          "Bucket Sort",
-          "Radix Sort",
-          "Counting Sort"
         ]
       }
     ]

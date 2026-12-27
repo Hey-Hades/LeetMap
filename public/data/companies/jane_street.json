@@ -2,28 +2,30 @@
   "name": "Jane Street",
   "slug": "Jane Street",
   "dataKey": "jane_street",
-  "updatedAt": "2026-12-20T02:54:41.645Z",
+  "updatedAt": "2026-12-27T03:32:34.969Z",
   "problems": {
     "1. Thirty Days.csv": [],
     "2. Three Months.csv": [],
-    "3. Six Months.csv": [],
+    "3. Six Months.csv": [
+      {
+        "id": 1,
+        "title": "Add Strings",
+        "difficulty": "Easy",
+        "frequency": 100,
+        "url": "https://leetcode.com/problems/add-strings",
+        "topics": [
+          "Math",
+          "String",
+          "Simulation"
+        ]
+      }
+    ],
     "4. More Than Six Months.csv": [
       {
         "id": 1,
-        "title": "Teemo Attacking",
-        "difficulty": "Easy",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/teemo-attacking",
-        "topics": [
-          "Array",
-          "Simulation"
-        ]
-      },
-      {
-        "id": 2,
         "title": "Count Common Words With One Occurrence",
         "difficulty": "Easy",
-        "frequency": 92,
+        "frequency": 100,
         "url": "https://leetcode.com/problems/count-common-words-with-one-occurrence",
         "topics": [
           "Array",
@@ -33,10 +35,10 @@
         ]
       },
       {
-        "id": 3,
+        "id": 2,
         "title": "Design a Text Editor",
         "difficulty": "Hard",
-        "frequency": 92,
+        "frequency": 97,
         "url": "https://leetcode.com/problems/design-a-text-editor",
         "topics": [
           "Linked List",
@@ -48,10 +50,44 @@
         ]
       },
       {
+        "id": 3,
+        "title": "Teemo Attacking",
+        "difficulty": "Easy",
+        "frequency": 90,
+        "url": "https://leetcode.com/problems/teemo-attacking",
+        "topics": [
+          "Array",
+          "Simulation"
+        ]
+      },
+      {
         "id": 4,
+        "title": "Number of Orders in the Backlog",
+        "difficulty": "Medium",
+        "frequency": 73,
+        "url": "https://leetcode.com/problems/number-of-orders-in-the-backlog",
+        "topics": [
+          "Array",
+          "Heap (Priority Queue)",
+          "Simulation"
+        ]
+      },
+      {
+        "id": 5,
+        "title": "Two Sum",
+        "difficulty": "Easy",
+        "frequency": 71,
+        "url": "https://leetcode.com/problems/two-sum",
+        "topics": [
+          "Array",
+          "Hash Table"
+        ]
+      },
+      {
+        "id": 6,
         "title": "LRU Cache",
         "difficulty": "Medium",
-        "frequency": 92,
+        "frequency": 65,
         "url": "https://leetcode.com/problems/lru-cache",
         "topics": [
           "Hash Table",
@@ -61,59 +97,10 @@
         ]
       },
       {
-        "id": 5,
-        "title": "Number of Orders in the Backlog",
-        "difficulty": "Medium",
-        "frequency": 92,
-        "url": "https://leetcode.com/problems/number-of-orders-in-the-backlog",
-        "topics": [
-          "Array",
-          "Heap (Priority Queue)",
-          "Simulation"
-        ]
-      },
-      {
-        "id": 6,
-        "title": "Stream of Characters",
-        "difficulty": "Hard",
-        "frequency": 80,
-        "url": "https://leetcode.com/problems/stream-of-characters",
-        "topics": [
-          "Array",
-          "String",
-          "Design",
-          "Trie",
-          "Data Stream",
-          "Aho–Corasick Algorithm"
-        ]
-      },
-      {
         "id": 7,
-        "title": "Add Strings",
-        "difficulty": "Easy",
-        "frequency": 80,
-        "url": "https://leetcode.com/problems/add-strings",
-        "topics": [
-          "Math",
-          "String",
-          "Simulation"
-        ]
-      },
-      {
-        "id": 8,
-        "title": "Add Two Integers",
-        "difficulty": "Easy",
-        "frequency": 80,
-        "url": "https://leetcode.com/problems/add-two-integers",
-        "topics": [
-          "Math"
-        ]
-      },
-      {
-        "id": 9,
         "title": "Longest Common Prefix",
         "difficulty": "Easy",
-        "frequency": 80,
+        "frequency": 55,
         "url": "https://leetcode.com/problems/longest-common-prefix",
         "topics": [
           "Array",
@@ -122,10 +109,20 @@
         ]
       },
       {
-        "id": 10,
+        "id": 8,
+        "title": "Add Two Integers",
+        "difficulty": "Easy",
+        "frequency": 47,
+        "url": "https://leetcode.com/problems/add-two-integers",
+        "topics": [
+          "Math"
+        ]
+      },
+      {
+        "id": 9,
         "title": "Valid Parentheses",
         "difficulty": "Easy",
-        "frequency": 80,
+        "frequency": 46,
         "url": "https://leetcode.com/problems/valid-parentheses",
         "topics": [
           "String",
@@ -134,21 +131,10 @@
         ]
       },
       {
-        "id": 11,
-        "title": "Two Sum",
-        "difficulty": "Easy",
-        "frequency": 80,
-        "url": "https://leetcode.com/problems/two-sum",
-        "topics": [
-          "Array",
-          "Hash Table"
-        ]
-      },
-      {
-        "id": 12,
+        "id": 10,
         "title": "Add Two Numbers",
         "difficulty": "Medium",
-        "frequency": 80,
+        "frequency": 43,
         "url": "https://leetcode.com/problems/add-two-numbers",
         "topics": [
           "Linked List",
@@ -175,7 +161,7 @@
         "id": 2,
         "title": "Minimum Time to Make Array Sum At Most x",
         "difficulty": "Hard",
-        "frequency": 93,
+        "frequency": 96,
         "url": "https://leetcode.com/problems/minimum-time-to-make-array-sum-at-most-x",
         "topics": [
           "Array",
@@ -187,7 +173,7 @@
         "id": 3,
         "title": "Walking Robot Simulation",
         "difficulty": "Medium",
-        "frequency": 93,
+        "frequency": 96,
         "url": "https://leetcode.com/problems/walking-robot-simulation",
         "topics": [
           "Array",
@@ -197,9 +183,21 @@
       },
       {
         "id": 4,
+        "title": "Add Strings",
+        "difficulty": "Easy",
+        "frequency": 65,
+        "url": "https://leetcode.com/problems/add-strings",
+        "topics": [
+          "Math",
+          "String",
+          "Simulation"
+        ]
+      },
+      {
+        "id": 5,
         "title": "Design a Text Editor",
         "difficulty": "Hard",
-        "frequency": 75,
+        "frequency": 61,
         "url": "https://leetcode.com/problems/design-a-text-editor",
         "topics": [
           "Linked List",
@@ -211,10 +209,21 @@
         ]
       },
       {
-        "id": 5,
+        "id": 6,
+        "title": "Two Sum",
+        "difficulty": "Easy",
+        "frequency": 59,
+        "url": "https://leetcode.com/problems/two-sum",
+        "topics": [
+          "Array",
+          "Hash Table"
+        ]
+      },
+      {
+        "id": 7,
         "title": "Teemo Attacking",
         "difficulty": "Easy",
-        "frequency": 75,
+        "frequency": 57,
         "url": "https://leetcode.com/problems/teemo-attacking",
         "topics": [
           "Array",
@@ -222,10 +231,22 @@
         ]
       },
       {
-        "id": 6,
+        "id": 8,
+        "title": "Number of Orders in the Backlog",
+        "difficulty": "Medium",
+        "frequency": 45,
+        "url": "https://leetcode.com/problems/number-of-orders-in-the-backlog",
+        "topics": [
+          "Array",
+          "Heap (Priority Queue)",
+          "Simulation"
+        ]
+      },
+      {
+        "id": 9,
         "title": "LRU Cache",
         "difficulty": "Medium",
-        "frequency": 75,
+        "frequency": 39,
         "url": "https://leetcode.com/problems/lru-cache",
         "topics": [
           "Hash Table",
@@ -235,57 +256,10 @@
         ]
       },
       {
-        "id": 7,
-        "title": "Add Strings",
-        "difficulty": "Easy",
-        "frequency": 68,
-        "url": "https://leetcode.com/problems/add-strings",
-        "topics": [
-          "Math",
-          "String",
-          "Simulation"
-        ]
-      },
-      {
-        "id": 8,
-        "title": "Two Sum",
-        "difficulty": "Easy",
-        "frequency": 68,
-        "url": "https://leetcode.com/problems/two-sum",
-        "topics": [
-          "Array",
-          "Hash Table"
-        ]
-      },
-      {
-        "id": 9,
-        "title": "Number of Orders in the Backlog",
-        "difficulty": "Medium",
-        "frequency": 68,
-        "url": "https://leetcode.com/problems/number-of-orders-in-the-backlog",
-        "topics": [
-          "Array",
-          "Heap (Priority Queue)",
-          "Simulation"
-        ]
-      },
-      {
         "id": 10,
-        "title": "Add Two Numbers",
-        "difficulty": "Medium",
-        "frequency": 68,
-        "url": "https://leetcode.com/problems/add-two-numbers",
-        "topics": [
-          "Linked List",
-          "Math",
-          "Recursion"
-        ]
-      },
-      {
-        "id": 11,
         "title": "Longest Common Prefix",
         "difficulty": "Easy",
-        "frequency": 59,
+        "frequency": 32,
         "url": "https://leetcode.com/problems/longest-common-prefix",
         "topics": [
           "Array",
@@ -294,40 +268,37 @@
         ]
       },
       {
-        "id": 12,
-        "title": "Stream of Characters",
-        "difficulty": "Hard",
-        "frequency": 59,
-        "url": "https://leetcode.com/problems/stream-of-characters",
-        "topics": [
-          "Array",
-          "String",
-          "Design",
-          "Trie",
-          "Data Stream",
-          "Aho–Corasick Algorithm"
-        ]
-      },
-      {
-        "id": 13,
+        "id": 11,
         "title": "Add Two Integers",
         "difficulty": "Easy",
-        "frequency": 59,
+        "frequency": 27,
         "url": "https://leetcode.com/problems/add-two-integers",
         "topics": [
           "Math"
         ]
       },
       {
-        "id": 14,
+        "id": 12,
         "title": "Valid Parentheses",
         "difficulty": "Easy",
-        "frequency": 59,
+        "frequency": 25,
         "url": "https://leetcode.com/problems/valid-parentheses",
         "topics": [
           "String",
           "Stack",
           "Bracket Sequences"
+        ]
+      },
+      {
+        "id": 13,
+        "title": "Add Two Numbers",
+        "difficulty": "Medium",
+        "frequency": 23,
+        "url": "https://leetcode.com/problems/add-two-numbers",
+        "topics": [
+          "Linked List",
+          "Math",
+          "Recursion"
         ]
       }
     ]

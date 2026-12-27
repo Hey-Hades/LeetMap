@@ -2,7 +2,7 @@
   "name": "BNY Mellon",
   "slug": "BNY Mellon",
   "dataKey": "bny_mellon",
-  "updatedAt": "2026-12-20T02:54:41.554Z",
+  "updatedAt": "2026-12-27T03:32:34.827Z",
   "problems": {
     "1. Thirty Days.csv": [],
     "2. Three Months.csv": [
@@ -72,22 +72,9 @@
       },
       {
         "id": 2,
-        "title": "Lexicographically Maximum MEX Array",
-        "difficulty": "Hard",
-        "frequency": 88,
-        "url": "https://leetcode.com/problems/lexicographically-maximum-mex-array",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "Greedy",
-          "Queue"
-        ]
-      },
-      {
-        "id": 3,
         "title": "LFU Cache",
         "difficulty": "Hard",
-        "frequency": 78,
+        "frequency": 88,
         "url": "https://leetcode.com/problems/lfu-cache",
         "topics": [
           "Hash Table",
@@ -97,27 +84,28 @@
         ]
       },
       {
+        "id": 3,
+        "title": "Lexicographically Maximum MEX Array",
+        "difficulty": "Hard",
+        "frequency": 85,
+        "url": "https://leetcode.com/problems/lexicographically-maximum-mex-array",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "Greedy",
+          "Queue"
+        ]
+      },
+      {
         "id": 4,
         "title": "Find the Maximum Length of a Good Subsequence II",
         "difficulty": "Hard",
-        "frequency": 78,
+        "frequency": 68,
         "url": "https://leetcode.com/problems/find-the-maximum-length-of-a-good-subsequence-ii",
         "topics": [
           "Array",
           "Hash Table",
           "Dynamic Programming"
-        ]
-      },
-      {
-        "id": 5,
-        "title": "Merge Intervals",
-        "difficulty": "Medium",
-        "frequency": 78,
-        "url": "https://leetcode.com/problems/merge-intervals",
-        "topics": [
-          "Array",
-          "Sorting",
-          "Quicksort"
         ]
       }
     ],
@@ -139,22 +127,9 @@
       },
       {
         "id": 2,
-        "title": "Car Fleet",
-        "difficulty": "Medium",
-        "frequency": 86,
-        "url": "https://leetcode.com/problems/car-fleet",
-        "topics": [
-          "Array",
-          "Stack",
-          "Sorting",
-          "Monotonic Stack"
-        ]
-      },
-      {
-        "id": 3,
         "title": "Bitwise ORs of Subarrays",
         "difficulty": "Medium",
-        "frequency": 86,
+        "frequency": 81,
         "url": "https://leetcode.com/problems/bitwise-ors-of-subarrays",
         "topics": [
           "Array",
@@ -163,34 +138,35 @@
         ]
       },
       {
-        "id": 4,
-        "title": "Count Number of Maximum Bitwise-OR Subsets",
-        "difficulty": "Medium",
-        "frequency": 76,
-        "url": "https://leetcode.com/problems/count-number-of-maximum-bitwise-or-subsets",
+        "id": 3,
+        "title": "Count Good Subarrays",
+        "difficulty": "Hard",
+        "frequency": 79,
+        "url": "https://leetcode.com/problems/count-good-subarrays",
         "topics": [
           "Array",
-          "Backtracking",
+          "Stack",
           "Bit Manipulation",
-          "Enumeration"
+          "Monotonic Stack"
+        ]
+      },
+      {
+        "id": 4,
+        "title": "Longest Substring Without Repeating Characters",
+        "difficulty": "Medium",
+        "frequency": 78,
+        "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters",
+        "topics": [
+          "Hash Table",
+          "String",
+          "Sliding Window"
         ]
       },
       {
         "id": 5,
-        "title": "Best Time to Buy and Sell Stock",
-        "difficulty": "Easy",
-        "frequency": 76,
-        "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock",
-        "topics": [
-          "Array",
-          "Dynamic Programming"
-        ]
-      },
-      {
-        "id": 6,
         "title": "Kth Largest Element in an Array",
         "difficulty": "Medium",
-        "frequency": 76,
+        "frequency": 74,
         "url": "https://leetcode.com/problems/kth-largest-element-in-an-array",
         "topics": [
           "Array",
@@ -201,40 +177,53 @@
         ]
       },
       {
-        "id": 7,
-        "title": "Palindromic Substrings",
+        "id": 6,
+        "title": "Merge Intervals",
         "difficulty": "Medium",
-        "frequency": 76,
-        "url": "https://leetcode.com/problems/palindromic-substrings",
+        "frequency": 67,
+        "url": "https://leetcode.com/problems/merge-intervals",
         "topics": [
-          "Two Pointers",
-          "String",
-          "Dynamic Programming"
+          "Array",
+          "Sorting",
+          "Quicksort"
+        ]
+      },
+      {
+        "id": 7,
+        "title": "Count Number of Maximum Bitwise-OR Subsets",
+        "difficulty": "Medium",
+        "frequency": 65,
+        "url": "https://leetcode.com/problems/count-number-of-maximum-bitwise-or-subsets",
+        "topics": [
+          "Array",
+          "Backtracking",
+          "Bit Manipulation",
+          "Enumeration"
         ]
       },
       {
         "id": 8,
-        "title": "Count Good Subarrays",
-        "difficulty": "Hard",
-        "frequency": 76,
-        "url": "https://leetcode.com/problems/count-good-subarrays",
+        "title": "Car Fleet",
+        "difficulty": "Medium",
+        "frequency": 64,
+        "url": "https://leetcode.com/problems/car-fleet",
         "topics": [
           "Array",
           "Stack",
-          "Bit Manipulation",
+          "Sorting",
           "Monotonic Stack"
         ]
       },
       {
         "id": 9,
-        "title": "Longest Substring Without Repeating Characters",
+        "title": "Palindromic Substrings",
         "difficulty": "Medium",
-        "frequency": 76,
-        "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters",
+        "frequency": 53,
+        "url": "https://leetcode.com/problems/palindromic-substrings",
         "topics": [
-          "Hash Table",
+          "Two Pointers",
           "String",
-          "Sliding Window"
+          "Dynamic Programming"
         ]
       }
     ],
@@ -294,9 +283,47 @@
       },
       {
         "id": 5,
+        "title": "Cherry Pickup",
+        "difficulty": "Hard",
+        "frequency": 82,
+        "url": "https://leetcode.com/problems/cherry-pickup",
+        "topics": [
+          "Array",
+          "Dynamic Programming",
+          "Matrix"
+        ]
+      },
+      {
+        "id": 6,
+        "title": "LFU Cache",
+        "difficulty": "Hard",
+        "frequency": 71,
+        "url": "https://leetcode.com/problems/lfu-cache",
+        "topics": [
+          "Hash Table",
+          "Linked List",
+          "Design",
+          "Doubly-Linked List"
+        ]
+      },
+      {
+        "id": 7,
+        "title": "Lexicographically Maximum MEX Array",
+        "difficulty": "Hard",
+        "frequency": 68,
+        "url": "https://leetcode.com/problems/lexicographically-maximum-mex-array",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "Greedy",
+          "Queue"
+        ]
+      },
+      {
+        "id": 8,
         "title": "Minimize Malware Spread",
         "difficulty": "Hard",
-        "frequency": 88,
+        "frequency": 68,
         "url": "https://leetcode.com/problems/minimize-malware-spread",
         "topics": [
           "Array",
@@ -308,73 +335,10 @@
         ]
       },
       {
-        "id": 6,
-        "title": "Cherry Pickup",
-        "difficulty": "Hard",
-        "frequency": 88,
-        "url": "https://leetcode.com/problems/cherry-pickup",
-        "topics": [
-          "Array",
-          "Dynamic Programming",
-          "Matrix"
-        ]
-      },
-      {
-        "id": 7,
-        "title": "Car Fleet",
-        "difficulty": "Medium",
-        "frequency": 75,
-        "url": "https://leetcode.com/problems/car-fleet",
-        "topics": [
-          "Array",
-          "Stack",
-          "Sorting",
-          "Monotonic Stack"
-        ]
-      },
-      {
-        "id": 8,
-        "title": "Bitwise ORs of Subarrays",
-        "difficulty": "Medium",
-        "frequency": 75,
-        "url": "https://leetcode.com/problems/bitwise-ors-of-subarrays",
-        "topics": [
-          "Array",
-          "Dynamic Programming",
-          "Bit Manipulation"
-        ]
-      },
-      {
         "id": 9,
-        "title": "LFU Cache",
-        "difficulty": "Hard",
-        "frequency": 75,
-        "url": "https://leetcode.com/problems/lfu-cache",
-        "topics": [
-          "Hash Table",
-          "Linked List",
-          "Design",
-          "Doubly-Linked List"
-        ]
-      },
-      {
-        "id": 10,
-        "title": "Lexicographically Maximum MEX Array",
-        "difficulty": "Hard",
-        "frequency": 75,
-        "url": "https://leetcode.com/problems/lexicographically-maximum-mex-array",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "Greedy",
-          "Queue"
-        ]
-      },
-      {
-        "id": 11,
         "title": "Merge Intervals",
         "difficulty": "Medium",
-        "frequency": 75,
+        "frequency": 59,
         "url": "https://leetcode.com/problems/merge-intervals",
         "topics": [
           "Array",
@@ -383,34 +347,59 @@
         ]
       },
       {
-        "id": 12,
-        "title": "Count Number of Maximum Bitwise-OR Subsets",
+        "id": 10,
+        "title": "Bitwise ORs of Subarrays",
         "difficulty": "Medium",
-        "frequency": 65,
-        "url": "https://leetcode.com/problems/count-number-of-maximum-bitwise-or-subsets",
+        "frequency": 52,
+        "url": "https://leetcode.com/problems/bitwise-ors-of-subarrays",
         "topics": [
           "Array",
-          "Backtracking",
+          "Dynamic Programming",
+          "Bit Manipulation"
+        ]
+      },
+      {
+        "id": 11,
+        "title": "Find the Maximum Length of a Good Subsequence II",
+        "difficulty": "Hard",
+        "frequency": 51,
+        "url": "https://leetcode.com/problems/find-the-maximum-length-of-a-good-subsequence-ii",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "Dynamic Programming"
+        ]
+      },
+      {
+        "id": 12,
+        "title": "Count Good Subarrays",
+        "difficulty": "Hard",
+        "frequency": 50,
+        "url": "https://leetcode.com/problems/count-good-subarrays",
+        "topics": [
+          "Array",
+          "Stack",
           "Bit Manipulation",
-          "Enumeration"
+          "Monotonic Stack"
         ]
       },
       {
         "id": 13,
-        "title": "Best Time to Buy and Sell Stock",
-        "difficulty": "Easy",
-        "frequency": 65,
-        "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock",
+        "title": "Longest Substring Without Repeating Characters",
+        "difficulty": "Medium",
+        "frequency": 50,
+        "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters",
         "topics": [
-          "Array",
-          "Dynamic Programming"
+          "Hash Table",
+          "String",
+          "Sliding Window"
         ]
       },
       {
         "id": 14,
         "title": "Kth Largest Element in an Array",
         "difficulty": "Medium",
-        "frequency": 65,
+        "frequency": 46,
         "url": "https://leetcode.com/problems/kth-largest-element-in-an-array",
         "topics": [
           "Array",
@@ -422,50 +411,51 @@
       },
       {
         "id": 15,
-        "title": "Palindromic Substrings",
+        "title": "Maximum Number of Upgradable Servers",
         "difficulty": "Medium",
-        "frequency": 65,
-        "url": "https://leetcode.com/problems/palindromic-substrings",
+        "frequency": 40,
+        "url": "https://leetcode.com/problems/maximum-number-of-upgradable-servers",
         "topics": [
-          "Two Pointers",
-          "String",
-          "Dynamic Programming"
+          "Array",
+          "Math",
+          "Binary Search"
         ]
       },
       {
         "id": 16,
-        "title": "Longest Substring Without Repeating Characters",
+        "title": "Count Number of Maximum Bitwise-OR Subsets",
         "difficulty": "Medium",
-        "frequency": 65,
-        "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters",
+        "frequency": 39,
+        "url": "https://leetcode.com/problems/count-number-of-maximum-bitwise-or-subsets",
         "topics": [
-          "Hash Table",
-          "String",
-          "Sliding Window"
+          "Array",
+          "Backtracking",
+          "Bit Manipulation",
+          "Enumeration"
         ]
       },
       {
         "id": 17,
-        "title": "Count Good Subarrays",
-        "difficulty": "Hard",
-        "frequency": 65,
-        "url": "https://leetcode.com/problems/count-good-subarrays",
+        "title": "Car Fleet",
+        "difficulty": "Medium",
+        "frequency": 39,
+        "url": "https://leetcode.com/problems/car-fleet",
         "topics": [
           "Array",
           "Stack",
-          "Bit Manipulation",
+          "Sorting",
           "Monotonic Stack"
         ]
       },
       {
         "id": 18,
-        "title": "Find the Maximum Length of a Good Subsequence II",
-        "difficulty": "Hard",
-        "frequency": 65,
-        "url": "https://leetcode.com/problems/find-the-maximum-length-of-a-good-subsequence-ii",
+        "title": "Palindromic Substrings",
+        "difficulty": "Medium",
+        "frequency": 30,
+        "url": "https://leetcode.com/problems/palindromic-substrings",
         "topics": [
-          "Array",
-          "Hash Table",
+          "Two Pointers",
+          "String",
           "Dynamic Programming"
         ]
       }

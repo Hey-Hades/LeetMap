@@ -2,62 +2,21 @@
   "name": "Juspay",
   "slug": "Juspay",
   "dataKey": "juspay",
-  "updatedAt": "2026-12-20T02:54:41.645Z",
+  "updatedAt": "2026-12-27T03:32:34.972Z",
   "problems": {
     "1. Thirty Days.csv": [],
     "2. Three Months.csv": [
       {
         "id": 1,
-        "title": "Minimum Cost Homecoming of a Robot in a Grid",
-        "difficulty": "Medium",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/minimum-cost-homecoming-of-a-robot-in-a-grid",
-        "topics": [
-          "Array",
-          "Greedy"
-        ]
-      },
-      {
-        "id": 2,
         "title": "Minimum Number of Operations to Make Array Continuous",
         "difficulty": "Hard",
-        "frequency": 93,
+        "frequency": 100,
         "url": "https://leetcode.com/problems/minimum-number-of-operations-to-make-array-continuous",
         "topics": [
           "Array",
           "Hash Table",
           "Binary Search",
           "Sliding Window"
-        ]
-      },
-      {
-        "id": 3,
-        "title": "Operations on Tree",
-        "difficulty": "Medium",
-        "frequency": 93,
-        "url": "https://leetcode.com/problems/operations-on-tree",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "Tree",
-          "Depth-First Search",
-          "Breadth-First Search",
-          "Design"
-        ]
-      },
-      {
-        "id": 4,
-        "title": "Sliding Window Maximum",
-        "difficulty": "Hard",
-        "frequency": 83,
-        "url": "https://leetcode.com/problems/sliding-window-maximum",
-        "topics": [
-          "Array",
-          "Queue",
-          "Sliding Window",
-          "Heap (Priority Queue)",
-          "Monotonic Queue",
-          "Range Minimum/Maximum Query"
         ]
       }
     ],
@@ -79,7 +38,7 @@
         "id": 2,
         "title": "Operations on Tree",
         "difficulty": "Medium",
-        "frequency": 100,
+        "frequency": 87,
         "url": "https://leetcode.com/problems/operations-on-tree",
         "topics": [
           "Array",
@@ -94,7 +53,7 @@
         "id": 3,
         "title": "Minimum Cost Homecoming of a Robot in a Grid",
         "difficulty": "Medium",
-        "frequency": 95,
+        "frequency": 86,
         "url": "https://leetcode.com/problems/minimum-cost-homecoming-of-a-robot-in-a-grid",
         "topics": [
           "Array",
@@ -105,7 +64,7 @@
         "id": 4,
         "title": "Sliding Window Maximum",
         "difficulty": "Hard",
-        "frequency": 78,
+        "frequency": 70,
         "url": "https://leetcode.com/problems/sliding-window-maximum",
         "topics": [
           "Array",
@@ -114,17 +73,6 @@
           "Heap (Priority Queue)",
           "Monotonic Queue",
           "Range Minimum/Maximum Query"
-        ]
-      },
-      {
-        "id": 5,
-        "title": "Find Closest Node to Given Two Nodes",
-        "difficulty": "Medium",
-        "frequency": 78,
-        "url": "https://leetcode.com/problems/find-closest-node-to-given-two-nodes",
-        "topics": [
-          "Depth-First Search",
-          "Graph Theory"
         ]
       }
     ],
@@ -148,7 +96,7 @@
         "id": 2,
         "title": "Longest Subsequence With Decreasing Adjacent Difference",
         "difficulty": "Medium",
-        "frequency": 85,
+        "frequency": 76,
         "url": "https://leetcode.com/problems/longest-subsequence-with-decreasing-adjacent-difference",
         "topics": [
           "Array",
@@ -157,9 +105,20 @@
       },
       {
         "id": 3,
+        "title": "Find Closest Node to Given Two Nodes",
+        "difficulty": "Medium",
+        "frequency": 62,
+        "url": "https://leetcode.com/problems/find-closest-node-to-given-two-nodes",
+        "topics": [
+          "Depth-First Search",
+          "Graph Theory"
+        ]
+      },
+      {
+        "id": 4,
         "title": "Sliding Window Maximum",
         "difficulty": "Hard",
-        "frequency": 64,
+        "frequency": 61,
         "url": "https://leetcode.com/problems/sliding-window-maximum",
         "topics": [
           "Array",
@@ -171,21 +130,24 @@
         ]
       },
       {
-        "id": 4,
-        "title": "Find Closest Node to Given Two Nodes",
-        "difficulty": "Medium",
-        "frequency": 59,
-        "url": "https://leetcode.com/problems/find-closest-node-to-given-two-nodes",
+        "id": 5,
+        "title": "Shortest Path in a Weighted Tree",
+        "difficulty": "Hard",
+        "frequency": 51,
+        "url": "https://leetcode.com/problems/shortest-path-in-a-weighted-tree",
         "topics": [
+          "Array",
+          "Tree",
           "Depth-First Search",
-          "Graph Theory"
+          "Binary Indexed Tree",
+          "Segment Tree"
         ]
       },
       {
-        "id": 5,
+        "id": 6,
         "title": "Largest Color Value in a Directed Graph",
         "difficulty": "Hard",
-        "frequency": 59,
+        "frequency": 51,
         "url": "https://leetcode.com/problems/largest-color-value-in-a-directed-graph",
         "topics": [
           "Hash Table",
@@ -199,47 +161,34 @@
         ]
       },
       {
-        "id": 6,
-        "title": "Shortest Path in a Weighted Tree",
-        "difficulty": "Hard",
-        "frequency": 59,
-        "url": "https://leetcode.com/problems/shortest-path-in-a-weighted-tree",
-        "topics": [
-          "Array",
-          "Tree",
-          "Depth-First Search",
-          "Binary Indexed Tree",
-          "Segment Tree"
-        ]
-      },
-      {
         "id": 7,
-        "title": "Set Matrix Zeroes",
+        "title": "Merge Intervals",
         "difficulty": "Medium",
-        "frequency": 50,
-        "url": "https://leetcode.com/problems/set-matrix-zeroes",
+        "frequency": 49,
+        "url": "https://leetcode.com/problems/merge-intervals",
         "topics": [
           "Array",
-          "Hash Table",
-          "Matrix"
+          "Sorting",
+          "Quicksort"
         ]
       },
       {
         "id": 8,
-        "title": "Gas Station",
+        "title": "Asteroid Collision",
         "difficulty": "Medium",
-        "frequency": 50,
-        "url": "https://leetcode.com/problems/gas-station",
+        "frequency": 45,
+        "url": "https://leetcode.com/problems/asteroid-collision",
         "topics": [
           "Array",
-          "Greedy"
+          "Stack",
+          "Simulation"
         ]
       },
       {
         "id": 9,
         "title": "Maximum Score From Removing Substrings",
         "difficulty": "Medium",
-        "frequency": 50,
+        "frequency": 44,
         "url": "https://leetcode.com/problems/maximum-score-from-removing-substrings",
         "topics": [
           "String",
@@ -249,33 +198,32 @@
       },
       {
         "id": 10,
-        "title": "Asteroid Collision",
+        "title": "Gas Station",
         "difficulty": "Medium",
-        "frequency": 50,
-        "url": "https://leetcode.com/problems/asteroid-collision",
+        "frequency": 44,
+        "url": "https://leetcode.com/problems/gas-station",
         "topics": [
           "Array",
-          "Stack",
-          "Simulation"
+          "Greedy"
         ]
       },
       {
         "id": 11,
-        "title": "Merge Intervals",
+        "title": "Set Matrix Zeroes",
         "difficulty": "Medium",
-        "frequency": 50,
-        "url": "https://leetcode.com/problems/merge-intervals",
+        "frequency": 39,
+        "url": "https://leetcode.com/problems/set-matrix-zeroes",
         "topics": [
           "Array",
-          "Sorting",
-          "Quicksort"
+          "Hash Table",
+          "Matrix"
         ]
       },
       {
         "id": 12,
         "title": "Maximum Product Subarray",
         "difficulty": "Medium",
-        "frequency": 50,
+        "frequency": 35,
         "url": "https://leetcode.com/problems/maximum-product-subarray",
         "topics": [
           "Array",
@@ -303,7 +251,7 @@
         "id": 2,
         "title": "Find Closest Node to Given Two Nodes",
         "difficulty": "Medium",
-        "frequency": 84,
+        "frequency": 97,
         "url": "https://leetcode.com/problems/find-closest-node-to-given-two-nodes",
         "topics": [
           "Depth-First Search",
@@ -312,20 +260,9 @@
       },
       {
         "id": 3,
-        "title": "Longest Subsequence With Decreasing Adjacent Difference",
-        "difficulty": "Medium",
-        "frequency": 81,
-        "url": "https://leetcode.com/problems/longest-subsequence-with-decreasing-adjacent-difference",
-        "topics": [
-          "Array",
-          "Dynamic Programming"
-        ]
-      },
-      {
-        "id": 4,
         "title": "Longest Cycle in a Graph",
         "difficulty": "Hard",
-        "frequency": 77,
+        "frequency": 93,
         "url": "https://leetcode.com/problems/longest-cycle-in-a-graph",
         "topics": [
           "Depth-First Search",
@@ -337,10 +274,10 @@
         ]
       },
       {
-        "id": 5,
+        "id": 4,
         "title": "Node With Highest Edge Score",
         "difficulty": "Medium",
-        "frequency": 75,
+        "frequency": 92,
         "url": "https://leetcode.com/problems/node-with-highest-edge-score",
         "topics": [
           "Hash Table",
@@ -348,10 +285,10 @@
         ]
       },
       {
-        "id": 6,
+        "id": 5,
         "title": "Toggle Light Bulbs",
         "difficulty": "Easy",
-        "frequency": 75,
+        "frequency": 92,
         "url": "https://leetcode.com/problems/toggle-light-bulbs",
         "topics": [
           "Array",
@@ -361,7 +298,31 @@
         ]
       },
       {
+        "id": 6,
+        "title": "Minimum Number of Operations to Make Array Continuous",
+        "difficulty": "Hard",
+        "frequency": 86,
+        "url": "https://leetcode.com/problems/minimum-number-of-operations-to-make-array-continuous",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "Binary Search",
+          "Sliding Window"
+        ]
+      },
+      {
         "id": 7,
+        "title": "Minimum Cost Homecoming of a Robot in a Grid",
+        "difficulty": "Medium",
+        "frequency": 70,
+        "url": "https://leetcode.com/problems/minimum-cost-homecoming-of-a-robot-in-a-grid",
+        "topics": [
+          "Array",
+          "Greedy"
+        ]
+      },
+      {
+        "id": 8,
         "title": "Sliding Window Maximum",
         "difficulty": "Hard",
         "frequency": 69,
@@ -376,23 +337,35 @@
         ]
       },
       {
-        "id": 8,
-        "title": "Minimum Number of Operations to Make Array Continuous",
-        "difficulty": "Hard",
-        "frequency": 69,
-        "url": "https://leetcode.com/problems/minimum-number-of-operations-to-make-array-continuous",
+        "id": 9,
+        "title": "Longest Subsequence With Decreasing Adjacent Difference",
+        "difficulty": "Medium",
+        "frequency": 68,
+        "url": "https://leetcode.com/problems/longest-subsequence-with-decreasing-adjacent-difference",
         "topics": [
           "Array",
-          "Hash Table",
-          "Binary Search",
-          "Sliding Window"
+          "Dynamic Programming"
         ]
       },
       {
-        "id": 9,
+        "id": 10,
+        "title": "Shortest Path in a Weighted Tree",
+        "difficulty": "Hard",
+        "frequency": 58,
+        "url": "https://leetcode.com/problems/shortest-path-in-a-weighted-tree",
+        "topics": [
+          "Array",
+          "Tree",
+          "Depth-First Search",
+          "Binary Indexed Tree",
+          "Segment Tree"
+        ]
+      },
+      {
+        "id": 11,
         "title": "Largest Color Value in a Directed Graph",
         "difficulty": "Hard",
-        "frequency": 61,
+        "frequency": 57,
         "url": "https://leetcode.com/problems/largest-color-value-in-a-directed-graph",
         "topics": [
           "Hash Table",
@@ -406,114 +379,7 @@
         ]
       },
       {
-        "id": 10,
-        "title": "Minimum Cost Homecoming of a Robot in a Grid",
-        "difficulty": "Medium",
-        "frequency": 61,
-        "url": "https://leetcode.com/problems/minimum-cost-homecoming-of-a-robot-in-a-grid",
-        "topics": [
-          "Array",
-          "Greedy"
-        ]
-      },
-      {
-        "id": 11,
-        "title": "Shortest Path in a Weighted Tree",
-        "difficulty": "Hard",
-        "frequency": 55,
-        "url": "https://leetcode.com/problems/shortest-path-in-a-weighted-tree",
-        "topics": [
-          "Array",
-          "Tree",
-          "Depth-First Search",
-          "Binary Indexed Tree",
-          "Segment Tree"
-        ]
-      },
-      {
         "id": 12,
-        "title": "Set Matrix Zeroes",
-        "difficulty": "Medium",
-        "frequency": 47,
-        "url": "https://leetcode.com/problems/set-matrix-zeroes",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "Matrix"
-        ]
-      },
-      {
-        "id": 13,
-        "title": "Maximum Score From Removing Substrings",
-        "difficulty": "Medium",
-        "frequency": 47,
-        "url": "https://leetcode.com/problems/maximum-score-from-removing-substrings",
-        "topics": [
-          "String",
-          "Stack",
-          "Greedy"
-        ]
-      },
-      {
-        "id": 14,
-        "title": "Gas Station",
-        "difficulty": "Medium",
-        "frequency": 47,
-        "url": "https://leetcode.com/problems/gas-station",
-        "topics": [
-          "Array",
-          "Greedy"
-        ]
-      },
-      {
-        "id": 15,
-        "title": "Asteroid Collision",
-        "difficulty": "Medium",
-        "frequency": 47,
-        "url": "https://leetcode.com/problems/asteroid-collision",
-        "topics": [
-          "Array",
-          "Stack",
-          "Simulation"
-        ]
-      },
-      {
-        "id": 16,
-        "title": "Merge Intervals",
-        "difficulty": "Medium",
-        "frequency": 47,
-        "url": "https://leetcode.com/problems/merge-intervals",
-        "topics": [
-          "Array",
-          "Sorting",
-          "Quicksort"
-        ]
-      },
-      {
-        "id": 17,
-        "title": "Maximum Product Subarray",
-        "difficulty": "Medium",
-        "frequency": 47,
-        "url": "https://leetcode.com/problems/maximum-product-subarray",
-        "topics": [
-          "Array",
-          "Dynamic Programming"
-        ]
-      },
-      {
-        "id": 18,
-        "title": "Container With Most Water",
-        "difficulty": "Medium",
-        "frequency": 47,
-        "url": "https://leetcode.com/problems/container-with-most-water",
-        "topics": [
-          "Array",
-          "Two Pointers",
-          "Greedy"
-        ]
-      },
-      {
-        "id": 19,
         "title": "Number of Islands",
         "difficulty": "Medium",
         "frequency": 47,
@@ -524,6 +390,101 @@
           "Breadth-First Search",
           "Union-Find",
           "Matrix"
+        ]
+      },
+      {
+        "id": 13,
+        "title": "Container With Most Water",
+        "difficulty": "Medium",
+        "frequency": 46,
+        "url": "https://leetcode.com/problems/container-with-most-water",
+        "topics": [
+          "Array",
+          "Two Pointers",
+          "Greedy"
+        ]
+      },
+      {
+        "id": 14,
+        "title": "Merge Intervals",
+        "difficulty": "Medium",
+        "frequency": 40,
+        "url": "https://leetcode.com/problems/merge-intervals",
+        "topics": [
+          "Array",
+          "Sorting",
+          "Quicksort"
+        ]
+      },
+      {
+        "id": 15,
+        "title": "Longest Palindromic Substring",
+        "difficulty": "Medium",
+        "frequency": 38,
+        "url": "https://leetcode.com/problems/longest-palindromic-substring",
+        "topics": [
+          "Two Pointers",
+          "String",
+          "Dynamic Programming",
+          "Manacher"
+        ]
+      },
+      {
+        "id": 16,
+        "title": "Asteroid Collision",
+        "difficulty": "Medium",
+        "frequency": 36,
+        "url": "https://leetcode.com/problems/asteroid-collision",
+        "topics": [
+          "Array",
+          "Stack",
+          "Simulation"
+        ]
+      },
+      {
+        "id": 17,
+        "title": "Maximum Score From Removing Substrings",
+        "difficulty": "Medium",
+        "frequency": 36,
+        "url": "https://leetcode.com/problems/maximum-score-from-removing-substrings",
+        "topics": [
+          "String",
+          "Stack",
+          "Greedy"
+        ]
+      },
+      {
+        "id": 18,
+        "title": "Gas Station",
+        "difficulty": "Medium",
+        "frequency": 35,
+        "url": "https://leetcode.com/problems/gas-station",
+        "topics": [
+          "Array",
+          "Greedy"
+        ]
+      },
+      {
+        "id": 19,
+        "title": "Set Matrix Zeroes",
+        "difficulty": "Medium",
+        "frequency": 30,
+        "url": "https://leetcode.com/problems/set-matrix-zeroes",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "Matrix"
+        ]
+      },
+      {
+        "id": 20,
+        "title": "Maximum Product Subarray",
+        "difficulty": "Medium",
+        "frequency": 27,
+        "url": "https://leetcode.com/problems/maximum-product-subarray",
+        "topics": [
+          "Array",
+          "Dynamic Programming"
         ]
       }
     ]

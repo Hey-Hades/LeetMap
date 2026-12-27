@@ -2,9 +2,24 @@
   "name": "Databricks",
   "slug": "Databricks",
   "dataKey": "databricks",
-  "updatedAt": "2026-12-20T02:54:41.588Z",
+  "updatedAt": "2026-12-27T03:32:34.887Z",
   "problems": {
-    "1. Thirty Days.csv": [],
+    "1. Thirty Days.csv": [
+      {
+        "id": 1,
+        "title": "Design Hit Counter",
+        "difficulty": "Medium",
+        "frequency": 100,
+        "url": "https://leetcode.com/problems/design-hit-counter",
+        "topics": [
+          "Array",
+          "Binary Search",
+          "Design",
+          "Queue",
+          "Data Stream"
+        ]
+      }
+    ],
     "2. Three Months.csv": [
       {
         "id": 1,
@@ -22,9 +37,47 @@
       },
       {
         "id": 2,
+        "title": "Design Tic-Tac-Toe",
+        "difficulty": "Medium",
+        "frequency": 93,
+        "url": "https://leetcode.com/problems/design-tic-tac-toe",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "Design",
+          "Matrix",
+          "Simulation"
+        ]
+      },
+      {
+        "id": 3,
+        "title": "IP to CIDR",
+        "difficulty": "Medium",
+        "frequency": 92,
+        "url": "https://leetcode.com/problems/ip-to-cidr",
+        "topics": [
+          "String",
+          "Bit Manipulation"
+        ]
+      },
+      {
+        "id": 4,
+        "title": "RLE Iterator",
+        "difficulty": "Medium",
+        "frequency": 82,
+        "url": "https://leetcode.com/problems/rle-iterator",
+        "topics": [
+          "Array",
+          "Design",
+          "Counting",
+          "Iterator"
+        ]
+      },
+      {
+        "id": 5,
         "title": "Find All Anagrams in a String",
         "difficulty": "Medium",
-        "frequency": 100,
+        "frequency": 81,
         "url": "https://leetcode.com/problems/find-all-anagrams-in-a-string",
         "topics": [
           "Hash Table",
@@ -50,59 +103,9 @@
       },
       {
         "id": 2,
-        "title": "Find All Anagrams in a String",
-        "difficulty": "Medium",
-        "frequency": 90,
-        "url": "https://leetcode.com/problems/find-all-anagrams-in-a-string",
-        "topics": [
-          "Hash Table",
-          "String",
-          "Sliding Window"
-        ]
-      },
-      {
-        "id": 3,
-        "title": "IP to CIDR",
-        "difficulty": "Medium",
-        "frequency": 70,
-        "url": "https://leetcode.com/problems/ip-to-cidr",
-        "topics": [
-          "String",
-          "Bit Manipulation"
-        ]
-      }
-    ],
-    "4. More Than Six Months.csv": [
-      {
-        "id": 1,
-        "title": "IP to CIDR",
-        "difficulty": "Medium",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/ip-to-cidr",
-        "topics": [
-          "String",
-          "Bit Manipulation"
-        ]
-      },
-      {
-        "id": 2,
-        "title": "Design Hit Counter",
-        "difficulty": "Medium",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/design-hit-counter",
-        "topics": [
-          "Array",
-          "Binary Search",
-          "Design",
-          "Queue",
-          "Data Stream"
-        ]
-      },
-      {
-        "id": 3,
         "title": "Design Tic-Tac-Toe",
         "difficulty": "Medium",
-        "frequency": 95,
+        "frequency": 91,
         "url": "https://leetcode.com/problems/design-tic-tac-toe",
         "topics": [
           "Array",
@@ -113,25 +116,21 @@
         ]
       },
       {
-        "id": 4,
-        "title": "Step-By-Step Directions From a Binary Tree Node to Another",
+        "id": 3,
+        "title": "IP to CIDR",
         "difficulty": "Medium",
-        "frequency": 85,
-        "url": "https://leetcode.com/problems/step-by-step-directions-from-a-binary-tree-node-to-another",
+        "frequency": 90,
+        "url": "https://leetcode.com/problems/ip-to-cidr",
         "topics": [
           "String",
-          "Tree",
-          "Depth-First Search",
-          "Binary Tree",
-          "Binary Lifting",
-          "Lowest Common Ancestor"
+          "Bit Manipulation"
         ]
       },
       {
-        "id": 5,
+        "id": 4,
         "title": "Find All Anagrams in a String",
         "difficulty": "Medium",
-        "frequency": 85,
+        "frequency": 82,
         "url": "https://leetcode.com/problems/find-all-anagrams-in-a-string",
         "topics": [
           "Hash Table",
@@ -140,45 +139,10 @@
         ]
       },
       {
-        "id": 6,
-        "title": "House Robber",
-        "difficulty": "Medium",
-        "frequency": 82,
-        "url": "https://leetcode.com/problems/house-robber",
-        "topics": [
-          "Array",
-          "Dynamic Programming"
-        ]
-      },
-      {
-        "id": 7,
-        "title": "House Robber II",
-        "difficulty": "Medium",
-        "frequency": 79,
-        "url": "https://leetcode.com/problems/house-robber-ii",
-        "topics": [
-          "Array",
-          "Dynamic Programming"
-        ]
-      },
-      {
-        "id": 8,
-        "title": "Time Based Key-Value Store",
-        "difficulty": "Medium",
-        "frequency": 69,
-        "url": "https://leetcode.com/problems/time-based-key-value-store",
-        "topics": [
-          "Hash Table",
-          "String",
-          "Binary Search",
-          "Design"
-        ]
-      },
-      {
-        "id": 9,
+        "id": 5,
         "title": "RLE Iterator",
         "difficulty": "Medium",
-        "frequency": 67,
+        "frequency": 75,
         "url": "https://leetcode.com/problems/rle-iterator",
         "topics": [
           "Array",
@@ -186,181 +150,9 @@
           "Counting",
           "Iterator"
         ]
-      },
-      {
-        "id": 10,
-        "title": "Number of Recent Calls",
-        "difficulty": "Easy",
-        "frequency": 65,
-        "url": "https://leetcode.com/problems/number-of-recent-calls",
-        "topics": [
-          "Design",
-          "Queue",
-          "Data Stream"
-        ]
-      },
-      {
-        "id": 11,
-        "title": "Shortest Path in a Grid with Obstacles Elimination",
-        "difficulty": "Hard",
-        "frequency": 65,
-        "url": "https://leetcode.com/problems/shortest-path-in-a-grid-with-obstacles-elimination",
-        "topics": [
-          "Array",
-          "Breadth-First Search",
-          "Matrix"
-        ]
-      },
-      {
-        "id": 12,
-        "title": "Snapshot Array",
-        "difficulty": "Medium",
-        "frequency": 62,
-        "url": "https://leetcode.com/problems/snapshot-array",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "Binary Search",
-          "Design",
-          "Persistent Data Structure"
-        ]
-      },
-      {
-        "id": 13,
-        "title": "Unique Paths III",
-        "difficulty": "Hard",
-        "frequency": 56,
-        "url": "https://leetcode.com/problems/unique-paths-iii",
-        "topics": [
-          "Array",
-          "Backtracking",
-          "Bit Manipulation",
-          "Matrix",
-          "Hamiltonian Path"
-        ]
-      },
-      {
-        "id": 14,
-        "title": "Permutation in String",
-        "difficulty": "Medium",
-        "frequency": 56,
-        "url": "https://leetcode.com/problems/permutation-in-string",
-        "topics": [
-          "Hash Table",
-          "Two Pointers",
-          "String",
-          "Sliding Window"
-        ]
-      },
-      {
-        "id": 15,
-        "title": "Shortest Path in Binary Matrix",
-        "difficulty": "Medium",
-        "frequency": 46,
-        "url": "https://leetcode.com/problems/shortest-path-in-binary-matrix",
-        "topics": [
-          "Array",
-          "Breadth-First Search",
-          "Matrix"
-        ]
-      },
-      {
-        "id": 16,
-        "title": "Minimum Cost to Reach Destination in Time",
-        "difficulty": "Hard",
-        "frequency": 46,
-        "url": "https://leetcode.com/problems/minimum-cost-to-reach-destination-in-time",
-        "topics": [
-          "Array",
-          "Dynamic Programming",
-          "Graph Theory",
-          "Dijkstra's Algorithm"
-        ]
-      },
-      {
-        "id": 17,
-        "title": "Minimum Knight Moves",
-        "difficulty": "Medium",
-        "frequency": 46,
-        "url": "https://leetcode.com/problems/minimum-knight-moves",
-        "topics": [
-          "Breadth-First Search",
-          "Heuristic Search",
-          "Bidirectional Search",
-          "A* Search"
-        ]
-      },
-      {
-        "id": 18,
-        "title": "Count Integers in Intervals",
-        "difficulty": "Hard",
-        "frequency": 46,
-        "url": "https://leetcode.com/problems/count-integers-in-intervals",
-        "topics": [
-          "Design",
-          "Segment Tree",
-          "Ordered Set"
-        ]
-      },
-      {
-        "id": 19,
-        "title": "Text Justification",
-        "difficulty": "Hard",
-        "frequency": 39,
-        "url": "https://leetcode.com/problems/text-justification",
-        "topics": [
-          "Array",
-          "String",
-          "Simulation"
-        ]
-      },
-      {
-        "id": 20,
-        "title": "String to Integer (atoi)",
-        "difficulty": "Medium",
-        "frequency": 39,
-        "url": "https://leetcode.com/problems/string-to-integer-atoi",
-        "topics": [
-          "String"
-        ]
-      },
-      {
-        "id": 21,
-        "title": "Merge Intervals",
-        "difficulty": "Medium",
-        "frequency": 39,
-        "url": "https://leetcode.com/problems/merge-intervals",
-        "topics": [
-          "Array",
-          "Sorting",
-          "Quicksort"
-        ]
-      },
-      {
-        "id": 22,
-        "title": "Rotting Oranges",
-        "difficulty": "Medium",
-        "frequency": 39,
-        "url": "https://leetcode.com/problems/rotting-oranges",
-        "topics": [
-          "Array",
-          "Breadth-First Search",
-          "Matrix"
-        ]
-      },
-      {
-        "id": 23,
-        "title": "Two Sum",
-        "difficulty": "Easy",
-        "frequency": 39,
-        "url": "https://leetcode.com/problems/two-sum",
-        "topics": [
-          "Array",
-          "Hash Table"
-        ]
       }
     ],
-    "5. All.csv": [
+    "4. More Than Six Months.csv": [
       {
         "id": 1,
         "title": "Design Hit Counter",
@@ -390,7 +182,7 @@
         "id": 3,
         "title": "Design Tic-Tac-Toe",
         "difficulty": "Medium",
-        "frequency": 93,
+        "frequency": 91,
         "url": "https://leetcode.com/problems/design-tic-tac-toe",
         "topics": [
           "Array",
@@ -404,7 +196,7 @@
         "id": 4,
         "title": "Find All Anagrams in a String",
         "difficulty": "Medium",
-        "frequency": 87,
+        "frequency": 88,
         "url": "https://leetcode.com/problems/find-all-anagrams-in-a-string",
         "topics": [
           "Hash Table",
@@ -416,7 +208,7 @@
         "id": 5,
         "title": "Step-By-Step Directions From a Binary Tree Node to Another",
         "difficulty": "Medium",
-        "frequency": 84,
+        "frequency": 86,
         "url": "https://leetcode.com/problems/step-by-step-directions-from-a-binary-tree-node-to-another",
         "topics": [
           "String",
@@ -431,7 +223,7 @@
         "id": 6,
         "title": "House Robber",
         "difficulty": "Medium",
-        "frequency": 80,
+        "frequency": 72,
         "url": "https://leetcode.com/problems/house-robber",
         "topics": [
           "Array",
@@ -440,57 +232,9 @@
       },
       {
         "id": 7,
-        "title": "Time Based Key-Value Store",
-        "difficulty": "Medium",
-        "frequency": 78,
-        "url": "https://leetcode.com/problems/time-based-key-value-store",
-        "topics": [
-          "Hash Table",
-          "String",
-          "Binary Search",
-          "Design"
-        ]
-      },
-      {
-        "id": 8,
-        "title": "House Robber II",
-        "difficulty": "Medium",
-        "frequency": 77,
-        "url": "https://leetcode.com/problems/house-robber-ii",
-        "topics": [
-          "Array",
-          "Dynamic Programming"
-        ]
-      },
-      {
-        "id": 9,
-        "title": "Number of Recent Calls",
-        "difficulty": "Easy",
-        "frequency": 65,
-        "url": "https://leetcode.com/problems/number-of-recent-calls",
-        "topics": [
-          "Design",
-          "Queue",
-          "Data Stream"
-        ]
-      },
-      {
-        "id": 10,
-        "title": "Shortest Path in a Grid with Obstacles Elimination",
-        "difficulty": "Hard",
-        "frequency": 65,
-        "url": "https://leetcode.com/problems/shortest-path-in-a-grid-with-obstacles-elimination",
-        "topics": [
-          "Array",
-          "Breadth-First Search",
-          "Matrix"
-        ]
-      },
-      {
-        "id": 11,
         "title": "RLE Iterator",
         "difficulty": "Medium",
-        "frequency": 65,
+        "frequency": 69,
         "url": "https://leetcode.com/problems/rle-iterator",
         "topics": [
           "Array",
@@ -500,24 +244,46 @@
         ]
       },
       {
-        "id": 12,
-        "title": "Longest Palindrome by Concatenating Two Letter Words",
+        "id": 8,
+        "title": "Time Based Key-Value Store",
         "difficulty": "Medium",
-        "frequency": 63,
-        "url": "https://leetcode.com/problems/longest-palindrome-by-concatenating-two-letter-words",
+        "frequency": 64,
+        "url": "https://leetcode.com/problems/time-based-key-value-store",
         "topics": [
-          "Array",
           "Hash Table",
           "String",
-          "Greedy",
-          "Counting"
+          "Binary Search",
+          "Design"
         ]
       },
       {
-        "id": 13,
-        "title": "Snapshot Array",
+        "id": 9,
+        "title": "House Robber II",
         "difficulty": "Medium",
         "frequency": 63,
+        "url": "https://leetcode.com/problems/house-robber-ii",
+        "topics": [
+          "Array",
+          "Dynamic Programming"
+        ]
+      },
+      {
+        "id": 10,
+        "title": "Shortest Path in a Grid with Obstacles Elimination",
+        "difficulty": "Hard",
+        "frequency": 57,
+        "url": "https://leetcode.com/problems/shortest-path-in-a-grid-with-obstacles-elimination",
+        "topics": [
+          "Array",
+          "Breadth-First Search",
+          "Matrix"
+        ]
+      },
+      {
+        "id": 11,
+        "title": "Snapshot Array",
+        "difficulty": "Medium",
+        "frequency": 54,
         "url": "https://leetcode.com/problems/snapshot-array",
         "topics": [
           "Array",
@@ -528,23 +294,35 @@
         ]
       },
       {
-        "id": 14,
-        "title": "Closest Leaf in a Binary Tree",
+        "id": 12,
+        "title": "Permutation in String",
         "difficulty": "Medium",
-        "frequency": 63,
-        "url": "https://leetcode.com/problems/closest-leaf-in-a-binary-tree",
+        "frequency": 52,
+        "url": "https://leetcode.com/problems/permutation-in-string",
         "topics": [
-          "Tree",
-          "Depth-First Search",
-          "Breadth-First Search",
-          "Binary Tree"
+          "Hash Table",
+          "Two Pointers",
+          "String",
+          "Sliding Window"
         ]
       },
       {
-        "id": 15,
+        "id": 13,
+        "title": "Number of Recent Calls",
+        "difficulty": "Easy",
+        "frequency": 48,
+        "url": "https://leetcode.com/problems/number-of-recent-calls",
+        "topics": [
+          "Design",
+          "Queue",
+          "Data Stream"
+        ]
+      },
+      {
+        "id": 14,
         "title": "Unique Paths III",
         "difficulty": "Hard",
-        "frequency": 54,
+        "frequency": 47,
         "url": "https://leetcode.com/problems/unique-paths-iii",
         "topics": [
           "Array",
@@ -555,32 +333,32 @@
         ]
       },
       {
-        "id": 16,
-        "title": "Permutation in String",
+        "id": 15,
+        "title": "Minimum Knight Moves",
         "difficulty": "Medium",
-        "frequency": 54,
-        "url": "https://leetcode.com/problems/permutation-in-string",
+        "frequency": 47,
+        "url": "https://leetcode.com/problems/minimum-knight-moves",
         "topics": [
-          "Hash Table",
-          "Two Pointers",
-          "String",
-          "Sliding Window"
+          "Breadth-First Search",
+          "Heuristic Search",
+          "Bidirectional Search",
+          "A* Search"
+        ]
+      },
+      {
+        "id": 16,
+        "title": "Count Integers in Intervals",
+        "difficulty": "Hard",
+        "frequency": 44,
+        "url": "https://leetcode.com/problems/count-integers-in-intervals",
+        "topics": [
+          "Design",
+          "Segment Tree",
+          "Ordered Set"
         ]
       },
       {
         "id": 17,
-        "title": "Shortest Path in Binary Matrix",
-        "difficulty": "Medium",
-        "frequency": 44,
-        "url": "https://leetcode.com/problems/shortest-path-in-binary-matrix",
-        "topics": [
-          "Array",
-          "Breadth-First Search",
-          "Matrix"
-        ]
-      },
-      {
-        "id": 18,
         "title": "Minimum Cost to Reach Destination in Time",
         "difficulty": "Hard",
         "frequency": 44,
@@ -593,35 +371,22 @@
         ]
       },
       {
-        "id": 19,
-        "title": "Count Integers in Intervals",
-        "difficulty": "Hard",
-        "frequency": 44,
-        "url": "https://leetcode.com/problems/count-integers-in-intervals",
-        "topics": [
-          "Design",
-          "Segment Tree",
-          "Ordered Set"
-        ]
-      },
-      {
-        "id": 20,
-        "title": "Minimum Knight Moves",
+        "id": 18,
+        "title": "Shortest Path in Binary Matrix",
         "difficulty": "Medium",
         "frequency": 44,
-        "url": "https://leetcode.com/problems/minimum-knight-moves",
+        "url": "https://leetcode.com/problems/shortest-path-in-binary-matrix",
         "topics": [
+          "Array",
           "Breadth-First Search",
-          "Heuristic Search",
-          "Bidirectional Search",
-          "A* Search"
+          "Matrix"
         ]
       },
       {
-        "id": 21,
+        "id": 19,
         "title": "Rotting Oranges",
         "difficulty": "Medium",
-        "frequency": 44,
+        "frequency": 38,
         "url": "https://leetcode.com/problems/rotting-oranges",
         "topics": [
           "Array",
@@ -630,29 +395,7 @@
         ]
       },
       {
-        "id": 22,
-        "title": "Text Justification",
-        "difficulty": "Hard",
-        "frequency": 37,
-        "url": "https://leetcode.com/problems/text-justification",
-        "topics": [
-          "Array",
-          "String",
-          "Simulation"
-        ]
-      },
-      {
-        "id": 23,
-        "title": "String to Integer (atoi)",
-        "difficulty": "Medium",
-        "frequency": 37,
-        "url": "https://leetcode.com/problems/string-to-integer-atoi",
-        "topics": [
-          "String"
-        ]
-      },
-      {
-        "id": 24,
+        "id": 20,
         "title": "Merge Intervals",
         "difficulty": "Medium",
         "frequency": 37,
@@ -664,14 +407,307 @@
         ]
       },
       {
-        "id": 25,
+        "id": 21,
         "title": "Two Sum",
         "difficulty": "Easy",
-        "frequency": 37,
+        "frequency": 35,
         "url": "https://leetcode.com/problems/two-sum",
         "topics": [
           "Array",
           "Hash Table"
+        ]
+      }
+    ],
+    "5. All.csv": [
+      {
+        "id": 1,
+        "title": "Design Hit Counter",
+        "difficulty": "Medium",
+        "frequency": 100,
+        "url": "https://leetcode.com/problems/design-hit-counter",
+        "topics": [
+          "Array",
+          "Binary Search",
+          "Design",
+          "Queue",
+          "Data Stream"
+        ]
+      },
+      {
+        "id": 2,
+        "title": "IP to CIDR",
+        "difficulty": "Medium",
+        "frequency": 97,
+        "url": "https://leetcode.com/problems/ip-to-cidr",
+        "topics": [
+          "String",
+          "Bit Manipulation"
+        ]
+      },
+      {
+        "id": 3,
+        "title": "Design Tic-Tac-Toe",
+        "difficulty": "Medium",
+        "frequency": 92,
+        "url": "https://leetcode.com/problems/design-tic-tac-toe",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "Design",
+          "Matrix",
+          "Simulation"
+        ]
+      },
+      {
+        "id": 4,
+        "title": "Find All Anagrams in a String",
+        "difficulty": "Medium",
+        "frequency": 88,
+        "url": "https://leetcode.com/problems/find-all-anagrams-in-a-string",
+        "topics": [
+          "Hash Table",
+          "String",
+          "Sliding Window"
+        ]
+      },
+      {
+        "id": 5,
+        "title": "Time Based Key-Value Store",
+        "difficulty": "Medium",
+        "frequency": 84,
+        "url": "https://leetcode.com/problems/time-based-key-value-store",
+        "topics": [
+          "Hash Table",
+          "String",
+          "Binary Search",
+          "Design"
+        ]
+      },
+      {
+        "id": 6,
+        "title": "Step-By-Step Directions From a Binary Tree Node to Another",
+        "difficulty": "Medium",
+        "frequency": 83,
+        "url": "https://leetcode.com/problems/step-by-step-directions-from-a-binary-tree-node-to-another",
+        "topics": [
+          "String",
+          "Tree",
+          "Depth-First Search",
+          "Binary Tree",
+          "Binary Lifting",
+          "Lowest Common Ancestor"
+        ]
+      },
+      {
+        "id": 7,
+        "title": "Longest Palindrome by Concatenating Two Letter Words",
+        "difficulty": "Medium",
+        "frequency": 76,
+        "url": "https://leetcode.com/problems/longest-palindrome-by-concatenating-two-letter-words",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "String",
+          "Greedy",
+          "Counting"
+        ]
+      },
+      {
+        "id": 8,
+        "title": "Closest Leaf in a Binary Tree",
+        "difficulty": "Medium",
+        "frequency": 76,
+        "url": "https://leetcode.com/problems/closest-leaf-in-a-binary-tree",
+        "topics": [
+          "Tree",
+          "Depth-First Search",
+          "Breadth-First Search",
+          "Binary Tree"
+        ]
+      },
+      {
+        "id": 9,
+        "title": "RLE Iterator",
+        "difficulty": "Medium",
+        "frequency": 71,
+        "url": "https://leetcode.com/problems/rle-iterator",
+        "topics": [
+          "Array",
+          "Design",
+          "Counting",
+          "Iterator"
+        ]
+      },
+      {
+        "id": 10,
+        "title": "House Robber",
+        "difficulty": "Medium",
+        "frequency": 68,
+        "url": "https://leetcode.com/problems/house-robber",
+        "topics": [
+          "Array",
+          "Dynamic Programming"
+        ]
+      },
+      {
+        "id": 11,
+        "title": "House Robber II",
+        "difficulty": "Medium",
+        "frequency": 59,
+        "url": "https://leetcode.com/problems/house-robber-ii",
+        "topics": [
+          "Array",
+          "Dynamic Programming"
+        ]
+      },
+      {
+        "id": 12,
+        "title": "Snapshot Array",
+        "difficulty": "Medium",
+        "frequency": 57,
+        "url": "https://leetcode.com/problems/snapshot-array",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "Binary Search",
+          "Design",
+          "Persistent Data Structure"
+        ]
+      },
+      {
+        "id": 13,
+        "title": "Shortest Path in a Grid with Obstacles Elimination",
+        "difficulty": "Hard",
+        "frequency": 53,
+        "url": "https://leetcode.com/problems/shortest-path-in-a-grid-with-obstacles-elimination",
+        "topics": [
+          "Array",
+          "Breadth-First Search",
+          "Matrix"
+        ]
+      },
+      {
+        "id": 14,
+        "title": "Count Integers in Intervals",
+        "difficulty": "Hard",
+        "frequency": 51,
+        "url": "https://leetcode.com/problems/count-integers-in-intervals",
+        "topics": [
+          "Design",
+          "Segment Tree",
+          "Ordered Set"
+        ]
+      },
+      {
+        "id": 15,
+        "title": "Permutation in String",
+        "difficulty": "Medium",
+        "frequency": 48,
+        "url": "https://leetcode.com/problems/permutation-in-string",
+        "topics": [
+          "Hash Table",
+          "Two Pointers",
+          "String",
+          "Sliding Window"
+        ]
+      },
+      {
+        "id": 16,
+        "title": "Rotting Oranges",
+        "difficulty": "Medium",
+        "frequency": 45,
+        "url": "https://leetcode.com/problems/rotting-oranges",
+        "topics": [
+          "Array",
+          "Breadth-First Search",
+          "Matrix"
+        ]
+      },
+      {
+        "id": 17,
+        "title": "Number of Recent Calls",
+        "difficulty": "Easy",
+        "frequency": 44,
+        "url": "https://leetcode.com/problems/number-of-recent-calls",
+        "topics": [
+          "Design",
+          "Queue",
+          "Data Stream"
+        ]
+      },
+      {
+        "id": 18,
+        "title": "Unique Paths III",
+        "difficulty": "Hard",
+        "frequency": 43,
+        "url": "https://leetcode.com/problems/unique-paths-iii",
+        "topics": [
+          "Array",
+          "Backtracking",
+          "Bit Manipulation",
+          "Matrix",
+          "Hamiltonian Path"
+        ]
+      },
+      {
+        "id": 19,
+        "title": "Minimum Knight Moves",
+        "difficulty": "Medium",
+        "frequency": 43,
+        "url": "https://leetcode.com/problems/minimum-knight-moves",
+        "topics": [
+          "Breadth-First Search",
+          "Heuristic Search",
+          "Bidirectional Search",
+          "A* Search"
+        ]
+      },
+      {
+        "id": 20,
+        "title": "Minimum Cost to Reach Destination in Time",
+        "difficulty": "Hard",
+        "frequency": 40,
+        "url": "https://leetcode.com/problems/minimum-cost-to-reach-destination-in-time",
+        "topics": [
+          "Array",
+          "Dynamic Programming",
+          "Graph Theory",
+          "Dijkstra's Algorithm"
+        ]
+      },
+      {
+        "id": 21,
+        "title": "Shortest Path in Binary Matrix",
+        "difficulty": "Medium",
+        "frequency": 40,
+        "url": "https://leetcode.com/problems/shortest-path-in-binary-matrix",
+        "topics": [
+          "Array",
+          "Breadth-First Search",
+          "Matrix"
+        ]
+      },
+      {
+        "id": 22,
+        "title": "Two Sum",
+        "difficulty": "Easy",
+        "frequency": 39,
+        "url": "https://leetcode.com/problems/two-sum",
+        "topics": [
+          "Array",
+          "Hash Table"
+        ]
+      },
+      {
+        "id": 23,
+        "title": "Merge Intervals",
+        "difficulty": "Medium",
+        "frequency": 33,
+        "url": "https://leetcode.com/problems/merge-intervals",
+        "topics": [
+          "Array",
+          "Sorting",
+          "Quicksort"
         ]
       }
     ]

@@ -2,7 +2,7 @@
   "name": "Harness",
   "slug": "Harness",
   "dataKey": "harness",
-  "updatedAt": "2026-12-20T02:54:41.634Z",
+  "updatedAt": "2026-12-27T03:32:34.950Z",
   "problems": {
     "1. Thirty Days.csv": [
       {
@@ -49,33 +49,9 @@
     "4. More Than Six Months.csv": [
       {
         "id": 1,
-        "title": "3Sum Closest",
-        "difficulty": "Medium",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/3sum-closest",
-        "topics": [
-          "Array",
-          "Two Pointers",
-          "Sorting"
-        ]
-      },
-      {
-        "id": 2,
-        "title": "Minimum Window Substring",
-        "difficulty": "Hard",
-        "frequency": 89,
-        "url": "https://leetcode.com/problems/minimum-window-substring",
-        "topics": [
-          "Hash Table",
-          "String",
-          "Sliding Window"
-        ]
-      },
-      {
-        "id": 3,
         "title": "Count Good Subarrays",
         "difficulty": "Hard",
-        "frequency": 89,
+        "frequency": 100,
         "url": "https://leetcode.com/problems/count-good-subarrays",
         "topics": [
           "Array",
@@ -83,14 +59,25 @@
           "Bit Manipulation",
           "Monotonic Stack"
         ]
-      }
-    ],
-    "5. All.csv": [
+      },
       {
-        "id": 1,
+        "id": 2,
+        "title": "Longest Substring with At Least K Repeating Characters",
+        "difficulty": "Medium",
+        "frequency": 96,
+        "url": "https://leetcode.com/problems/longest-substring-with-at-least-k-repeating-characters",
+        "topics": [
+          "Hash Table",
+          "String",
+          "Divide and Conquer",
+          "Sliding Window"
+        ]
+      },
+      {
+        "id": 3,
         "title": "3Sum Closest",
         "difficulty": "Medium",
-        "frequency": 100,
+        "frequency": 87,
         "url": "https://leetcode.com/problems/3sum-closest",
         "topics": [
           "Array",
@@ -99,22 +86,49 @@
         ]
       },
       {
-        "id": 2,
+        "id": 4,
         "title": "Minimum Window Substring",
         "difficulty": "Hard",
-        "frequency": 89,
+        "frequency": 83,
         "url": "https://leetcode.com/problems/minimum-window-substring",
         "topics": [
           "Hash Table",
           "String",
           "Sliding Window"
         ]
+      }
+    ],
+    "5. All.csv": [
+      {
+        "id": 1,
+        "title": "Cherry Pickup",
+        "difficulty": "Hard",
+        "frequency": 100,
+        "url": "https://leetcode.com/problems/cherry-pickup",
+        "topics": [
+          "Array",
+          "Dynamic Programming",
+          "Matrix"
+        ]
+      },
+      {
+        "id": 2,
+        "title": "LRU Cache",
+        "difficulty": "Medium",
+        "frequency": 94,
+        "url": "https://leetcode.com/problems/lru-cache",
+        "topics": [
+          "Hash Table",
+          "Linked List",
+          "Design",
+          "Doubly-Linked List"
+        ]
       },
       {
         "id": 3,
         "title": "Count Good Subarrays",
         "difficulty": "Hard",
-        "frequency": 89,
+        "frequency": 88,
         "url": "https://leetcode.com/problems/count-good-subarrays",
         "topics": [
           "Array",
@@ -127,7 +141,7 @@
         "id": 4,
         "title": "Longest Substring with At Least K Repeating Characters",
         "difficulty": "Medium",
-        "frequency": 89,
+        "frequency": 84,
         "url": "https://leetcode.com/problems/longest-substring-with-at-least-k-repeating-characters",
         "topics": [
           "Hash Table",
@@ -138,27 +152,26 @@
       },
       {
         "id": 5,
-        "title": "LRU Cache",
+        "title": "3Sum Closest",
         "difficulty": "Medium",
-        "frequency": 89,
-        "url": "https://leetcode.com/problems/lru-cache",
+        "frequency": 76,
+        "url": "https://leetcode.com/problems/3sum-closest",
         "topics": [
-          "Hash Table",
-          "Linked List",
-          "Design",
-          "Doubly-Linked List"
+          "Array",
+          "Two Pointers",
+          "Sorting"
         ]
       },
       {
         "id": 6,
-        "title": "Cherry Pickup",
+        "title": "Minimum Window Substring",
         "difficulty": "Hard",
-        "frequency": 89,
-        "url": "https://leetcode.com/problems/cherry-pickup",
+        "frequency": 72,
+        "url": "https://leetcode.com/problems/minimum-window-substring",
         "topics": [
-          "Array",
-          "Dynamic Programming",
-          "Matrix"
+          "Hash Table",
+          "String",
+          "Sliding Window"
         ]
       }
     ]

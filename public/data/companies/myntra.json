@@ -2,7 +2,7 @@
   "name": "Myntra",
   "slug": "Myntra",
   "dataKey": "myntra",
-  "updatedAt": "2026-12-20T02:54:41.681Z",
+  "updatedAt": "2026-12-27T03:32:35.030Z",
   "problems": {
     "1. Thirty Days.csv": [],
     "2. Three Months.csv": [],
@@ -10,44 +10,6 @@
     "4. More Than Six Months.csv": [
       {
         "id": 1,
-        "title": "Best Time to Buy and Sell Stock",
-        "difficulty": "Easy",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock",
-        "topics": [
-          "Array",
-          "Dynamic Programming"
-        ]
-      },
-      {
-        "id": 2,
-        "title": "Target Sum",
-        "difficulty": "Medium",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/target-sum",
-        "topics": [
-          "Array",
-          "Dynamic Programming",
-          "Backtracking",
-          "Knapsack Problem",
-          "0-1 Knapsack"
-        ]
-      },
-      {
-        "id": 3,
-        "title": "Deepest Leaves Sum",
-        "difficulty": "Medium",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/deepest-leaves-sum",
-        "topics": [
-          "Tree",
-          "Depth-First Search",
-          "Breadth-First Search",
-          "Binary Tree"
-        ]
-      },
-      {
-        "id": 4,
         "title": "Find Pivot Index",
         "difficulty": "Easy",
         "frequency": 100,
@@ -58,105 +20,35 @@
         ]
       },
       {
-        "id": 5,
-        "title": "3Sum",
+        "id": 2,
+        "title": "Capacity To Ship Packages Within D Days",
         "difficulty": "Medium",
-        "frequency": 87,
-        "url": "https://leetcode.com/problems/3sum",
+        "frequency": 98,
+        "url": "https://leetcode.com/problems/capacity-to-ship-packages-within-d-days",
         "topics": [
           "Array",
-          "Two Pointers",
-          "Sorting"
+          "Binary Search"
         ]
       },
       {
-        "id": 6,
-        "title": "First Missing Positive",
-        "difficulty": "Hard",
-        "frequency": 87,
-        "url": "https://leetcode.com/problems/first-missing-positive",
-        "topics": [
-          "Array",
-          "Hash Table"
-        ]
-      },
-      {
-        "id": 7,
-        "title": "Wiggle Sort",
+        "id": 3,
+        "title": "Target Sum",
         "difficulty": "Medium",
-        "frequency": 87,
-        "url": "https://leetcode.com/problems/wiggle-sort",
+        "frequency": 95,
+        "url": "https://leetcode.com/problems/target-sum",
         "topics": [
           "Array",
-          "Greedy",
-          "Sorting"
+          "Dynamic Programming",
+          "Backtracking",
+          "Knapsack Problem",
+          "0-1 Knapsack"
         ]
       },
       {
-        "id": 8,
-        "title": "Largest Rectangle in Histogram",
-        "difficulty": "Hard",
-        "frequency": 87,
-        "url": "https://leetcode.com/problems/largest-rectangle-in-histogram",
-        "topics": [
-          "Array",
-          "Stack",
-          "Monotonic Stack",
-          "Range Minimum/Maximum Query"
-        ]
-      },
-      {
-        "id": 9,
-        "title": "Rotting Oranges",
-        "difficulty": "Medium",
-        "frequency": 87,
-        "url": "https://leetcode.com/problems/rotting-oranges",
-        "topics": [
-          "Array",
-          "Breadth-First Search",
-          "Matrix"
-        ]
-      },
-      {
-        "id": 10,
-        "title": "Remove Duplicates from Sorted Array",
-        "difficulty": "Easy",
-        "frequency": 87,
-        "url": "https://leetcode.com/problems/remove-duplicates-from-sorted-array",
-        "topics": [
-          "Array",
-          "Two Pointers"
-        ]
-      },
-      {
-        "id": 11,
-        "title": "Minimum Moves to Equal Array Elements II",
-        "difficulty": "Medium",
-        "frequency": 87,
-        "url": "https://leetcode.com/problems/minimum-moves-to-equal-array-elements-ii",
-        "topics": [
-          "Array",
-          "Math",
-          "Sorting"
-        ]
-      },
-      {
-        "id": 12,
-        "title": "Longest Substring Without Repeating Characters",
-        "difficulty": "Medium",
-        "frequency": 87,
-        "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters",
-        "topics": [
-          "Hash Table",
-          "String",
-          "Sliding Window"
-        ]
-      },
-      {
-        "id": 13,
+        "id": 4,
         "title": "Container With Most Water",
         "difficulty": "Medium",
-        "frequency": 87,
+        "frequency": 82,
         "url": "https://leetcode.com/problems/container-with-most-water",
         "topics": [
           "Array",
@@ -165,10 +57,68 @@
         ]
       },
       {
-        "id": 14,
+        "id": 5,
+        "title": "Longest Substring Without Repeating Characters",
+        "difficulty": "Medium",
+        "frequency": 81,
+        "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters",
+        "topics": [
+          "Hash Table",
+          "String",
+          "Sliding Window"
+        ]
+      },
+      {
+        "id": 6,
+        "title": "Longest Consecutive Sequence",
+        "difficulty": "Medium",
+        "frequency": 78,
+        "url": "https://leetcode.com/problems/longest-consecutive-sequence",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "Union-Find"
+        ]
+      },
+      {
+        "id": 7,
+        "title": "Minimum Moves to Equal Array Elements II",
+        "difficulty": "Medium",
+        "frequency": 76,
+        "url": "https://leetcode.com/problems/minimum-moves-to-equal-array-elements-ii",
+        "topics": [
+          "Array",
+          "Math",
+          "Sorting"
+        ]
+      },
+      {
+        "id": 8,
+        "title": "Best Time to Buy and Sell Stock",
+        "difficulty": "Easy",
+        "frequency": 76,
+        "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock",
+        "topics": [
+          "Array",
+          "Dynamic Programming"
+        ]
+      },
+      {
+        "id": 9,
+        "title": "Remove Duplicates from Sorted Array",
+        "difficulty": "Easy",
+        "frequency": 67,
+        "url": "https://leetcode.com/problems/remove-duplicates-from-sorted-array",
+        "topics": [
+          "Array",
+          "Two Pointers"
+        ]
+      },
+      {
+        "id": 10,
         "title": "Generate Parentheses",
         "difficulty": "Medium",
-        "frequency": 87,
+        "frequency": 66,
         "url": "https://leetcode.com/problems/generate-parentheses",
         "topics": [
           "String",
@@ -178,26 +128,28 @@
         ]
       },
       {
-        "id": 15,
-        "title": "Longest Consecutive Sequence",
+        "id": 11,
+        "title": "Deepest Leaves Sum",
         "difficulty": "Medium",
-        "frequency": 87,
-        "url": "https://leetcode.com/problems/longest-consecutive-sequence",
+        "frequency": 55,
+        "url": "https://leetcode.com/problems/deepest-leaves-sum",
         "topics": [
-          "Array",
-          "Hash Table",
-          "Union-Find"
+          "Tree",
+          "Depth-First Search",
+          "Breadth-First Search",
+          "Binary Tree"
         ]
       },
       {
-        "id": 16,
-        "title": "Capacity To Ship Packages Within D Days",
+        "id": 12,
+        "title": "Rotting Oranges",
         "difficulty": "Medium",
-        "frequency": 87,
-        "url": "https://leetcode.com/problems/capacity-to-ship-packages-within-d-days",
+        "frequency": 50,
+        "url": "https://leetcode.com/problems/rotting-oranges",
         "topics": [
           "Array",
-          "Binary Search"
+          "Breadth-First Search",
+          "Matrix"
         ]
       }
     ],
@@ -218,33 +170,31 @@
       },
       {
         "id": 2,
-        "title": "Best Time to Buy and Sell Stock",
+        "title": "Find Pivot Index",
         "difficulty": "Easy",
-        "frequency": 73,
-        "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock",
+        "frequency": 55,
+        "url": "https://leetcode.com/problems/find-pivot-index",
         "topics": [
           "Array",
-          "Dynamic Programming"
+          "Prefix Sum"
         ]
       },
       {
         "id": 3,
-        "title": "Largest Rectangle in Histogram",
-        "difficulty": "Hard",
-        "frequency": 73,
-        "url": "https://leetcode.com/problems/largest-rectangle-in-histogram",
+        "title": "Capacity To Ship Packages Within D Days",
+        "difficulty": "Medium",
+        "frequency": 54,
+        "url": "https://leetcode.com/problems/capacity-to-ship-packages-within-d-days",
         "topics": [
           "Array",
-          "Stack",
-          "Monotonic Stack",
-          "Range Minimum/Maximum Query"
+          "Binary Search"
         ]
       },
       {
         "id": 4,
         "title": "Target Sum",
         "difficulty": "Medium",
-        "frequency": 73,
+        "frequency": 52,
         "url": "https://leetcode.com/problems/target-sum",
         "topics": [
           "Array",
@@ -256,92 +206,9 @@
       },
       {
         "id": 5,
-        "title": "Deepest Leaves Sum",
-        "difficulty": "Medium",
-        "frequency": 73,
-        "url": "https://leetcode.com/problems/deepest-leaves-sum",
-        "topics": [
-          "Tree",
-          "Depth-First Search",
-          "Breadth-First Search",
-          "Binary Tree"
-        ]
-      },
-      {
-        "id": 6,
-        "title": "Find Pivot Index",
-        "difficulty": "Easy",
-        "frequency": 73,
-        "url": "https://leetcode.com/problems/find-pivot-index",
-        "topics": [
-          "Array",
-          "Prefix Sum"
-        ]
-      },
-      {
-        "id": 7,
-        "title": "First Missing Positive",
-        "difficulty": "Hard",
-        "frequency": 64,
-        "url": "https://leetcode.com/problems/first-missing-positive",
-        "topics": [
-          "Array",
-          "Hash Table"
-        ]
-      },
-      {
-        "id": 8,
-        "title": "3Sum",
-        "difficulty": "Medium",
-        "frequency": 64,
-        "url": "https://leetcode.com/problems/3sum",
-        "topics": [
-          "Array",
-          "Two Pointers",
-          "Sorting"
-        ]
-      },
-      {
-        "id": 9,
-        "title": "Wiggle Sort",
-        "difficulty": "Medium",
-        "frequency": 64,
-        "url": "https://leetcode.com/problems/wiggle-sort",
-        "topics": [
-          "Array",
-          "Greedy",
-          "Sorting"
-        ]
-      },
-      {
-        "id": 10,
-        "title": "Rotting Oranges",
-        "difficulty": "Medium",
-        "frequency": 64,
-        "url": "https://leetcode.com/problems/rotting-oranges",
-        "topics": [
-          "Array",
-          "Breadth-First Search",
-          "Matrix"
-        ]
-      },
-      {
-        "id": 11,
-        "title": "Minimum Moves to Equal Array Elements II",
-        "difficulty": "Medium",
-        "frequency": 64,
-        "url": "https://leetcode.com/problems/minimum-moves-to-equal-array-elements-ii",
-        "topics": [
-          "Array",
-          "Math",
-          "Sorting"
-        ]
-      },
-      {
-        "id": 12,
         "title": "Container With Most Water",
         "difficulty": "Medium",
-        "frequency": 64,
+        "frequency": 44,
         "url": "https://leetcode.com/problems/container-with-most-water",
         "topics": [
           "Array",
@@ -350,21 +217,10 @@
         ]
       },
       {
-        "id": 13,
-        "title": "Remove Duplicates from Sorted Array",
-        "difficulty": "Easy",
-        "frequency": 64,
-        "url": "https://leetcode.com/problems/remove-duplicates-from-sorted-array",
-        "topics": [
-          "Array",
-          "Two Pointers"
-        ]
-      },
-      {
-        "id": 14,
+        "id": 6,
         "title": "Longest Substring Without Repeating Characters",
         "difficulty": "Medium",
-        "frequency": 64,
+        "frequency": 44,
         "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters",
         "topics": [
           "Hash Table",
@@ -373,10 +229,56 @@
         ]
       },
       {
-        "id": 15,
+        "id": 7,
+        "title": "Longest Consecutive Sequence",
+        "difficulty": "Medium",
+        "frequency": 42,
+        "url": "https://leetcode.com/problems/longest-consecutive-sequence",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "Union-Find"
+        ]
+      },
+      {
+        "id": 8,
+        "title": "Minimum Moves to Equal Array Elements II",
+        "difficulty": "Medium",
+        "frequency": 41,
+        "url": "https://leetcode.com/problems/minimum-moves-to-equal-array-elements-ii",
+        "topics": [
+          "Array",
+          "Math",
+          "Sorting"
+        ]
+      },
+      {
+        "id": 9,
+        "title": "Best Time to Buy and Sell Stock",
+        "difficulty": "Easy",
+        "frequency": 41,
+        "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock",
+        "topics": [
+          "Array",
+          "Dynamic Programming"
+        ]
+      },
+      {
+        "id": 10,
+        "title": "Remove Duplicates from Sorted Array",
+        "difficulty": "Easy",
+        "frequency": 36,
+        "url": "https://leetcode.com/problems/remove-duplicates-from-sorted-array",
+        "topics": [
+          "Array",
+          "Two Pointers"
+        ]
+      },
+      {
+        "id": 11,
         "title": "Generate Parentheses",
         "difficulty": "Medium",
-        "frequency": 64,
+        "frequency": 35,
         "url": "https://leetcode.com/problems/generate-parentheses",
         "topics": [
           "String",
@@ -386,26 +288,28 @@
         ]
       },
       {
-        "id": 16,
-        "title": "Longest Consecutive Sequence",
+        "id": 12,
+        "title": "Deepest Leaves Sum",
         "difficulty": "Medium",
-        "frequency": 64,
-        "url": "https://leetcode.com/problems/longest-consecutive-sequence",
+        "frequency": 29,
+        "url": "https://leetcode.com/problems/deepest-leaves-sum",
         "topics": [
-          "Array",
-          "Hash Table",
-          "Union-Find"
+          "Tree",
+          "Depth-First Search",
+          "Breadth-First Search",
+          "Binary Tree"
         ]
       },
       {
-        "id": 17,
-        "title": "Capacity To Ship Packages Within D Days",
+        "id": 13,
+        "title": "Rotting Oranges",
         "difficulty": "Medium",
-        "frequency": 64,
-        "url": "https://leetcode.com/problems/capacity-to-ship-packages-within-d-days",
+        "frequency": 26,
+        "url": "https://leetcode.com/problems/rotting-oranges",
         "topics": [
           "Array",
-          "Binary Search"
+          "Breadth-First Search",
+          "Matrix"
         ]
       }
     ]

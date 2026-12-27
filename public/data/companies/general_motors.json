@@ -2,7 +2,7 @@
   "name": "General Motors",
   "slug": "General Motors",
   "dataKey": "general_motors",
-  "updatedAt": "2026-12-20T02:54:41.598Z",
+  "updatedAt": "2026-12-27T03:32:34.908Z",
   "problems": {
     "1. Thirty Days.csv": [
       {
@@ -21,9 +21,22 @@
     "2. Three Months.csv": [
       {
         "id": 1,
-        "title": "Merge Intervals",
+        "title": "Implement Trie (Prefix Tree)",
         "difficulty": "Medium",
         "frequency": 100,
+        "url": "https://leetcode.com/problems/implement-trie-prefix-tree",
+        "topics": [
+          "Hash Table",
+          "String",
+          "Design",
+          "Trie"
+        ]
+      },
+      {
+        "id": 2,
+        "title": "Merge Intervals",
+        "difficulty": "Medium",
+        "frequency": 82,
         "url": "https://leetcode.com/problems/merge-intervals",
         "topics": [
           "Array",
@@ -35,9 +48,22 @@
     "3. Six Months.csv": [
       {
         "id": 1,
-        "title": "Merge Intervals",
+        "title": "Implement Trie (Prefix Tree)",
         "difficulty": "Medium",
         "frequency": 100,
+        "url": "https://leetcode.com/problems/implement-trie-prefix-tree",
+        "topics": [
+          "Hash Table",
+          "String",
+          "Design",
+          "Trie"
+        ]
+      },
+      {
+        "id": 2,
+        "title": "Merge Intervals",
+        "difficulty": "Medium",
+        "frequency": 80,
         "url": "https://leetcode.com/problems/merge-intervals",
         "topics": [
           "Array",
@@ -64,7 +90,7 @@
         "id": 2,
         "title": "Number of Steps to Reduce a Number in Binary Representation to One",
         "difficulty": "Medium",
-        "frequency": 70,
+        "frequency": 78,
         "url": "https://leetcode.com/problems/number-of-steps-to-reduce-a-number-in-binary-representation-to-one",
         "topics": [
           "String",
@@ -76,7 +102,7 @@
         "id": 3,
         "title": "Implement Trie (Prefix Tree)",
         "difficulty": "Medium",
-        "frequency": 66,
+        "frequency": 71,
         "url": "https://leetcode.com/problems/implement-trie-prefix-tree",
         "topics": [
           "Hash Table",
@@ -87,35 +113,21 @@
       },
       {
         "id": 4,
-        "title": "Minimum Path Sum",
+        "title": "Merge Intervals",
         "difficulty": "Medium",
-        "frequency": 61,
-        "url": "https://leetcode.com/problems/minimum-path-sum",
+        "frequency": 68,
+        "url": "https://leetcode.com/problems/merge-intervals",
         "topics": [
           "Array",
-          "Dynamic Programming",
-          "Matrix"
+          "Sorting",
+          "Quicksort"
         ]
       },
       {
         "id": 5,
-        "title": "Dot Product of Two Sparse Vectors",
-        "difficulty": "Medium",
-        "frequency": 61,
-        "url": "https://leetcode.com/problems/dot-product-of-two-sparse-vectors",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "Two Pointers",
-          "Design",
-          "Linear Algebra"
-        ]
-      },
-      {
-        "id": 6,
         "title": "Maximum Sum of 3 Non-Overlapping Subarrays",
         "difficulty": "Hard",
-        "frequency": 61,
+        "frequency": 62,
         "url": "https://leetcode.com/problems/maximum-sum-of-3-non-overlapping-subarrays",
         "topics": [
           "Array",
@@ -125,34 +137,25 @@
         ]
       },
       {
-        "id": 7,
-        "title": "First Missing Positive",
+        "id": 6,
+        "title": "Guess the Word",
         "difficulty": "Hard",
-        "frequency": 53,
-        "url": "https://leetcode.com/problems/first-missing-positive",
+        "frequency": 61,
+        "url": "https://leetcode.com/problems/guess-the-word",
         "topics": [
           "Array",
-          "Hash Table"
+          "Math",
+          "String",
+          "Minimax",
+          "Interactive",
+          "Game Theory"
         ]
       },
       {
-        "id": 8,
-        "title": "LRU Cache",
-        "difficulty": "Medium",
-        "frequency": 53,
-        "url": "https://leetcode.com/problems/lru-cache",
-        "topics": [
-          "Hash Table",
-          "Linked List",
-          "Design",
-          "Doubly-Linked List"
-        ]
-      },
-      {
-        "id": 9,
+        "id": 7,
         "title": "Serialize and Deserialize Binary Tree",
         "difficulty": "Hard",
-        "frequency": 53,
+        "frequency": 59,
         "url": "https://leetcode.com/problems/serialize-and-deserialize-binary-tree",
         "topics": [
           "String",
@@ -164,27 +167,63 @@
         ]
       },
       {
-        "id": 10,
-        "title": "Guess the Word",
-        "difficulty": "Hard",
-        "frequency": 53,
-        "url": "https://leetcode.com/problems/guess-the-word",
+        "id": 8,
+        "title": "LRU Cache",
+        "difficulty": "Medium",
+        "frequency": 57,
+        "url": "https://leetcode.com/problems/lru-cache",
+        "topics": [
+          "Hash Table",
+          "Linked List",
+          "Design",
+          "Doubly-Linked List"
+        ]
+      },
+      {
+        "id": 9,
+        "title": "Minimum Path Sum",
+        "difficulty": "Medium",
+        "frequency": 49,
+        "url": "https://leetcode.com/problems/minimum-path-sum",
         "topics": [
           "Array",
-          "Math",
-          "String",
-          "Minimax",
-          "Interactive",
-          "Game Theory"
+          "Dynamic Programming",
+          "Matrix"
+        ]
+      },
+      {
+        "id": 10,
+        "title": "Dot Product of Two Sparse Vectors",
+        "difficulty": "Medium",
+        "frequency": 36,
+        "url": "https://leetcode.com/problems/dot-product-of-two-sparse-vectors",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "Two Pointers",
+          "Design",
+          "Linear Algebra"
         ]
       }
     ],
     "5. All.csv": [
       {
         "id": 1,
+        "title": "Minimum Possible Maximum Waiting Time",
+        "difficulty": "Hard",
+        "frequency": 100,
+        "url": "https://leetcode.com/problems/minimum-possible-maximum-waiting-time",
+        "topics": [
+          "Array",
+          "Dynamic Programming",
+          "Memoization"
+        ]
+      },
+      {
+        "id": 2,
         "title": "Number of Connected Components in an Undirected Graph",
         "difficulty": "Medium",
-        "frequency": 100,
+        "frequency": 91,
         "url": "https://leetcode.com/problems/number-of-connected-components-in-an-undirected-graph",
         "topics": [
           "Depth-First Search",
@@ -194,34 +233,10 @@
         ]
       },
       {
-        "id": 2,
-        "title": "Minimum Possible Maximum Waiting Time",
-        "difficulty": "Hard",
-        "frequency": 79,
-        "url": "https://leetcode.com/problems/minimum-possible-maximum-waiting-time",
-        "topics": [
-          "Array",
-          "Dynamic Programming",
-          "Memoization"
-        ]
-      },
-      {
         "id": 3,
-        "title": "Number of Steps to Reduce a Number in Binary Representation to One",
-        "difficulty": "Medium",
-        "frequency": 70,
-        "url": "https://leetcode.com/problems/number-of-steps-to-reduce-a-number-in-binary-representation-to-one",
-        "topics": [
-          "String",
-          "Bit Manipulation",
-          "Simulation"
-        ]
-      },
-      {
-        "id": 4,
         "title": "Implement Trie (Prefix Tree)",
         "difficulty": "Medium",
-        "frequency": 65,
+        "frequency": 81,
         "url": "https://leetcode.com/problems/implement-trie-prefix-tree",
         "topics": [
           "Hash Table",
@@ -231,10 +246,22 @@
         ]
       },
       {
+        "id": 4,
+        "title": "Number of Steps to Reduce a Number in Binary Representation to One",
+        "difficulty": "Medium",
+        "frequency": 77,
+        "url": "https://leetcode.com/problems/number-of-steps-to-reduce-a-number-in-binary-representation-to-one",
+        "topics": [
+          "String",
+          "Bit Manipulation",
+          "Simulation"
+        ]
+      },
+      {
         "id": 5,
         "title": "Merge Intervals",
         "difficulty": "Medium",
-        "frequency": 65,
+        "frequency": 71,
         "url": "https://leetcode.com/problems/merge-intervals",
         "topics": [
           "Array",
@@ -246,7 +273,7 @@
         "id": 6,
         "title": "LRU Cache",
         "difficulty": "Medium",
-        "frequency": 60,
+        "frequency": 64,
         "url": "https://leetcode.com/problems/lru-cache",
         "topics": [
           "Hash Table",
@@ -257,35 +284,22 @@
       },
       {
         "id": 7,
-        "title": "Minimum Path Sum",
+        "title": "Minimum Deletions to Make Character Frequencies Unique",
         "difficulty": "Medium",
-        "frequency": 60,
-        "url": "https://leetcode.com/problems/minimum-path-sum",
+        "frequency": 59,
+        "url": "https://leetcode.com/problems/minimum-deletions-to-make-character-frequencies-unique",
         "topics": [
-          "Array",
-          "Dynamic Programming",
-          "Matrix"
+          "Hash Table",
+          "String",
+          "Greedy",
+          "Sorting"
         ]
       },
       {
         "id": 8,
-        "title": "Dot Product of Two Sparse Vectors",
-        "difficulty": "Medium",
-        "frequency": 60,
-        "url": "https://leetcode.com/problems/dot-product-of-two-sparse-vectors",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "Two Pointers",
-          "Design",
-          "Linear Algebra"
-        ]
-      },
-      {
-        "id": 9,
         "title": "Maximum Sum of 3 Non-Overlapping Subarrays",
         "difficulty": "Hard",
-        "frequency": 60,
+        "frequency": 54,
         "url": "https://leetcode.com/problems/maximum-sum-of-3-non-overlapping-subarrays",
         "topics": [
           "Array",
@@ -295,36 +309,10 @@
         ]
       },
       {
-        "id": 10,
-        "title": "First Missing Positive",
-        "difficulty": "Hard",
-        "frequency": 52,
-        "url": "https://leetcode.com/problems/first-missing-positive",
-        "topics": [
-          "Array",
-          "Hash Table"
-        ]
-      },
-      {
-        "id": 11,
-        "title": "Serialize and Deserialize Binary Tree",
-        "difficulty": "Hard",
-        "frequency": 52,
-        "url": "https://leetcode.com/problems/serialize-and-deserialize-binary-tree",
-        "topics": [
-          "String",
-          "Tree",
-          "Depth-First Search",
-          "Breadth-First Search",
-          "Design",
-          "Binary Tree"
-        ]
-      },
-      {
-        "id": 12,
+        "id": 9,
         "title": "Guess the Word",
         "difficulty": "Hard",
-        "frequency": 52,
+        "frequency": 54,
         "url": "https://leetcode.com/problems/guess-the-word",
         "topics": [
           "Array",
@@ -336,23 +324,25 @@
         ]
       },
       {
-        "id": 13,
-        "title": "Minimum Deletions to Make Character Frequencies Unique",
-        "difficulty": "Medium",
-        "frequency": 52,
-        "url": "https://leetcode.com/problems/minimum-deletions-to-make-character-frequencies-unique",
+        "id": 10,
+        "title": "Serialize and Deserialize Binary Tree",
+        "difficulty": "Hard",
+        "frequency": 51,
+        "url": "https://leetcode.com/problems/serialize-and-deserialize-binary-tree",
         "topics": [
-          "Hash Table",
           "String",
-          "Greedy",
-          "Sorting"
+          "Tree",
+          "Depth-First Search",
+          "Breadth-First Search",
+          "Design",
+          "Binary Tree"
         ]
       },
       {
-        "id": 14,
+        "id": 11,
         "title": "Number of Islands",
         "difficulty": "Medium",
-        "frequency": 52,
+        "frequency": 49,
         "url": "https://leetcode.com/problems/number-of-islands",
         "topics": [
           "Array",
@@ -360,6 +350,32 @@
           "Breadth-First Search",
           "Union-Find",
           "Matrix"
+        ]
+      },
+      {
+        "id": 12,
+        "title": "Minimum Path Sum",
+        "difficulty": "Medium",
+        "frequency": 42,
+        "url": "https://leetcode.com/problems/minimum-path-sum",
+        "topics": [
+          "Array",
+          "Dynamic Programming",
+          "Matrix"
+        ]
+      },
+      {
+        "id": 13,
+        "title": "Dot Product of Two Sparse Vectors",
+        "difficulty": "Medium",
+        "frequency": 30,
+        "url": "https://leetcode.com/problems/dot-product-of-two-sparse-vectors",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "Two Pointers",
+          "Design",
+          "Linear Algebra"
         ]
       }
     ]

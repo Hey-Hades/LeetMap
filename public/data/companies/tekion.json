@@ -2,7 +2,7 @@
   "name": "Tekion",
   "slug": "Tekion",
   "dataKey": "tekion",
-  "updatedAt": "2026-12-20T02:54:41.709Z",
+  "updatedAt": "2026-12-27T03:32:35.097Z",
   "problems": {
     "1. Thirty Days.csv": [],
     "2. Three Months.csv": [
@@ -23,47 +23,20 @@
     "3. Six Months.csv": [
       {
         "id": 1,
-        "title": "Lexicographically Maximum MEX Array",
-        "difficulty": "Hard",
+        "title": "Bulb Switcher",
+        "difficulty": "Medium",
         "frequency": 100,
-        "url": "https://leetcode.com/problems/lexicographically-maximum-mex-array",
+        "url": "https://leetcode.com/problems/bulb-switcher",
         "topics": [
-          "Array",
-          "Hash Table",
-          "Greedy",
-          "Queue"
+          "Math",
+          "Brainteaser"
         ]
       },
       {
         "id": 2,
-        "title": "Max Consecutive Ones III",
-        "difficulty": "Medium",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/max-consecutive-ones-iii",
-        "topics": [
-          "Array",
-          "Binary Search",
-          "Sliding Window",
-          "Prefix Sum"
-        ]
-      },
-      {
-        "id": 3,
-        "title": "Longest Balanced Substring After One Swap",
-        "difficulty": "Medium",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/longest-balanced-substring-after-one-swap",
-        "topics": [
-          "Hash Table",
-          "String",
-          "Prefix Sum"
-        ]
-      },
-      {
-        "id": 4,
         "title": "Find Minimum Diameter After Merging Two Trees",
         "difficulty": "Hard",
-        "frequency": 100,
+        "frequency": 96,
         "url": "https://leetcode.com/problems/find-minimum-diameter-after-merging-two-trees",
         "topics": [
           "Tree",
@@ -76,9 +49,21 @@
     "4. More Than Six Months.csv": [
       {
         "id": 1,
+        "title": "Interval List Intersections",
+        "difficulty": "Medium",
+        "frequency": 100,
+        "url": "https://leetcode.com/problems/interval-list-intersections",
+        "topics": [
+          "Array",
+          "Two Pointers",
+          "Sweep Line"
+        ]
+      },
+      {
+        "id": 2,
         "title": "Trapping Rain Water",
         "difficulty": "Hard",
-        "frequency": 100,
+        "frequency": 99,
         "url": "https://leetcode.com/problems/trapping-rain-water",
         "topics": [
           "Array",
@@ -89,70 +74,37 @@
         ]
       },
       {
-        "id": 2,
-        "title": "Best Time to Buy and Sell Stock III",
-        "difficulty": "Hard",
-        "frequency": 94,
-        "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iii",
-        "topics": [
-          "Array",
-          "Dynamic Programming"
-        ]
-      },
-      {
         "id": 3,
-        "title": "Two Sum",
-        "difficulty": "Easy",
-        "frequency": 85,
-        "url": "https://leetcode.com/problems/two-sum",
+        "title": "Lexicographically Maximum MEX Array",
+        "difficulty": "Hard",
+        "frequency": 98,
+        "url": "https://leetcode.com/problems/lexicographically-maximum-mex-array",
         "topics": [
           "Array",
-          "Hash Table"
+          "Hash Table",
+          "Greedy",
+          "Queue"
         ]
       },
       {
         "id": 4,
-        "title": "Split Array Largest Sum",
-        "difficulty": "Hard",
-        "frequency": 85,
-        "url": "https://leetcode.com/problems/split-array-largest-sum",
+        "title": "Shortest Subarray to be Removed to Make Array Sorted",
+        "difficulty": "Medium",
+        "frequency": 97,
+        "url": "https://leetcode.com/problems/shortest-subarray-to-be-removed-to-make-array-sorted",
         "topics": [
           "Array",
+          "Two Pointers",
           "Binary Search",
-          "Dynamic Programming",
-          "Greedy",
-          "Prefix Sum"
+          "Stack",
+          "Monotonic Stack"
         ]
       },
       {
         "id": 5,
-        "title": "Maximum Subarray",
-        "difficulty": "Medium",
-        "frequency": 85,
-        "url": "https://leetcode.com/problems/maximum-subarray",
-        "topics": [
-          "Array",
-          "Divide and Conquer",
-          "Dynamic Programming"
-        ]
-      },
-      {
-        "id": 6,
-        "title": "Rotting Oranges",
-        "difficulty": "Medium",
-        "frequency": 85,
-        "url": "https://leetcode.com/problems/rotting-oranges",
-        "topics": [
-          "Array",
-          "Breadth-First Search",
-          "Matrix"
-        ]
-      },
-      {
-        "id": 7,
         "title": "Longest String Chain",
         "difficulty": "Medium",
-        "frequency": 85,
+        "frequency": 96,
         "url": "https://leetcode.com/problems/longest-string-chain",
         "topics": [
           "Array",
@@ -164,65 +116,80 @@
         ]
       },
       {
-        "id": 8,
-        "title": "Ways to Split Array Into Three Subarrays",
-        "difficulty": "Medium",
-        "frequency": 74,
-        "url": "https://leetcode.com/problems/ways-to-split-array-into-three-subarrays",
+        "id": 6,
+        "title": "Best Time to Buy and Sell Stock III",
+        "difficulty": "Hard",
+        "frequency": 95,
+        "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iii",
         "topics": [
           "Array",
+          "Dynamic Programming"
+        ]
+      },
+      {
+        "id": 7,
+        "title": "Longest Palindromic Substring",
+        "difficulty": "Medium",
+        "frequency": 88,
+        "url": "https://leetcode.com/problems/longest-palindromic-substring",
+        "topics": [
           "Two Pointers",
-          "Binary Search",
-          "Prefix Sum"
+          "String",
+          "Dynamic Programming",
+          "Manacher"
+        ]
+      },
+      {
+        "id": 8,
+        "title": "Maximum Subarray",
+        "difficulty": "Medium",
+        "frequency": 85,
+        "url": "https://leetcode.com/problems/maximum-subarray",
+        "topics": [
+          "Array",
+          "Divide and Conquer",
+          "Dynamic Programming"
         ]
       },
       {
         "id": 9,
-        "title": "Meeting Rooms II",
+        "title": "Numbers With Same Consecutive Differences",
         "difficulty": "Medium",
-        "frequency": 74,
-        "url": "https://leetcode.com/problems/meeting-rooms-ii",
+        "frequency": 84,
+        "url": "https://leetcode.com/problems/numbers-with-same-consecutive-differences",
         "topics": [
-          "Array",
-          "Two Pointers",
-          "Greedy",
-          "Sorting",
-          "Heap (Priority Queue)",
-          "Prefix Sum"
+          "Backtracking",
+          "Breadth-First Search"
         ]
       },
       {
         "id": 10,
-        "title": "Word Ladder",
-        "difficulty": "Hard",
-        "frequency": 74,
-        "url": "https://leetcode.com/problems/word-ladder",
+        "title": "Gas Station",
+        "difficulty": "Medium",
+        "frequency": 84,
+        "url": "https://leetcode.com/problems/gas-station",
         "topics": [
-          "Hash Table",
-          "String",
-          "Breadth-First Search",
-          "Bidirectional Search"
+          "Array",
+          "Greedy"
         ]
       },
       {
         "id": 11,
-        "title": "Product of the Last K Numbers",
+        "title": "Rotting Oranges",
         "difficulty": "Medium",
-        "frequency": 74,
-        "url": "https://leetcode.com/problems/product-of-the-last-k-numbers",
+        "frequency": 80,
+        "url": "https://leetcode.com/problems/rotting-oranges",
         "topics": [
           "Array",
-          "Math",
-          "Design",
-          "Data Stream",
-          "Prefix Sum"
+          "Breadth-First Search",
+          "Matrix"
         ]
       },
       {
         "id": 12,
         "title": "Daily Temperatures",
         "difficulty": "Medium",
-        "frequency": 74,
+        "frequency": 80,
         "url": "https://leetcode.com/problems/daily-temperatures",
         "topics": [
           "Array",
@@ -232,22 +199,48 @@
       },
       {
         "id": 13,
-        "title": "Subarray Product Less Than K",
+        "title": "Longest Substring Without Repeating Characters",
         "difficulty": "Medium",
-        "frequency": 74,
-        "url": "https://leetcode.com/problems/subarray-product-less-than-k",
+        "frequency": 78,
+        "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters",
         "topics": [
-          "Array",
-          "Binary Search",
-          "Sliding Window",
-          "Prefix Sum"
+          "Hash Table",
+          "String",
+          "Sliding Window"
         ]
       },
       {
         "id": 14,
+        "title": "Split Array Largest Sum",
+        "difficulty": "Hard",
+        "frequency": 74,
+        "url": "https://leetcode.com/problems/split-array-largest-sum",
+        "topics": [
+          "Array",
+          "Binary Search",
+          "Dynamic Programming",
+          "Greedy",
+          "Prefix Sum"
+        ]
+      },
+      {
+        "id": 15,
+        "title": "Word Ladder",
+        "difficulty": "Hard",
+        "frequency": 73,
+        "url": "https://leetcode.com/problems/word-ladder",
+        "topics": [
+          "Hash Table",
+          "String",
+          "Breadth-First Search",
+          "Bidirectional Search"
+        ]
+      },
+      {
+        "id": 16,
         "title": "Rank Teams by Votes",
         "difficulty": "Medium",
-        "frequency": 74,
+        "frequency": 63,
         "url": "https://leetcode.com/problems/rank-teams-by-votes",
         "topics": [
           "Array",
@@ -258,52 +251,69 @@
         ]
       },
       {
-        "id": 15,
-        "title": "Gas Station",
-        "difficulty": "Medium",
-        "frequency": 74,
-        "url": "https://leetcode.com/problems/gas-station",
-        "topics": [
-          "Array",
-          "Greedy"
-        ]
-      },
-      {
-        "id": 16,
-        "title": "Numbers With Same Consecutive Differences",
-        "difficulty": "Medium",
-        "frequency": 74,
-        "url": "https://leetcode.com/problems/numbers-with-same-consecutive-differences",
-        "topics": [
-          "Backtracking",
-          "Breadth-First Search"
-        ]
-      },
-      {
         "id": 17,
-        "title": "Shortest Subarray to be Removed to Make Array Sorted",
-        "difficulty": "Medium",
-        "frequency": 74,
-        "url": "https://leetcode.com/problems/shortest-subarray-to-be-removed-to-make-array-sorted",
+        "title": "Two Sum",
+        "difficulty": "Easy",
+        "frequency": 61,
+        "url": "https://leetcode.com/problems/two-sum",
         "topics": [
           "Array",
-          "Two Pointers",
-          "Binary Search",
-          "Stack",
-          "Monotonic Stack"
+          "Hash Table"
         ]
       },
       {
         "id": 18,
-        "title": "Longest Palindromic Substring",
+        "title": "Subarray Product Less Than K",
         "difficulty": "Medium",
-        "frequency": 74,
-        "url": "https://leetcode.com/problems/longest-palindromic-substring",
+        "frequency": 56,
+        "url": "https://leetcode.com/problems/subarray-product-less-than-k",
         "topics": [
+          "Array",
+          "Binary Search",
+          "Sliding Window",
+          "Prefix Sum"
+        ]
+      },
+      {
+        "id": 19,
+        "title": "Product of the Last K Numbers",
+        "difficulty": "Medium",
+        "frequency": 48,
+        "url": "https://leetcode.com/problems/product-of-the-last-k-numbers",
+        "topics": [
+          "Array",
+          "Math",
+          "Design",
+          "Data Stream",
+          "Prefix Sum"
+        ]
+      },
+      {
+        "id": 20,
+        "title": "Ways to Split Array Into Three Subarrays",
+        "difficulty": "Medium",
+        "frequency": 48,
+        "url": "https://leetcode.com/problems/ways-to-split-array-into-three-subarrays",
+        "topics": [
+          "Array",
           "Two Pointers",
-          "String",
-          "Dynamic Programming",
-          "Manacher"
+          "Binary Search",
+          "Prefix Sum"
+        ]
+      },
+      {
+        "id": 21,
+        "title": "Meeting Rooms II",
+        "difficulty": "Medium",
+        "frequency": 42,
+        "url": "https://leetcode.com/problems/meeting-rooms-ii",
+        "topics": [
+          "Array",
+          "Two Pointers",
+          "Greedy",
+          "Sorting",
+          "Heap (Priority Queue)",
+          "Prefix Sum"
         ]
       }
     ],
@@ -323,9 +333,106 @@
       },
       {
         "id": 2,
+        "title": "Bulb Switcher",
+        "difficulty": "Medium",
+        "frequency": 64,
+        "url": "https://leetcode.com/problems/bulb-switcher",
+        "topics": [
+          "Math",
+          "Brainteaser"
+        ]
+      },
+      {
+        "id": 3,
+        "title": "Maximum Subarray",
+        "difficulty": "Medium",
+        "frequency": 62,
+        "url": "https://leetcode.com/problems/maximum-subarray",
+        "topics": [
+          "Array",
+          "Divide and Conquer",
+          "Dynamic Programming"
+        ]
+      },
+      {
+        "id": 4,
+        "title": "Numbers With Same Consecutive Differences",
+        "difficulty": "Medium",
+        "frequency": 61,
+        "url": "https://leetcode.com/problems/numbers-with-same-consecutive-differences",
+        "topics": [
+          "Backtracking",
+          "Breadth-First Search"
+        ]
+      },
+      {
+        "id": 5,
+        "title": "Find Minimum Diameter After Merging Two Trees",
+        "difficulty": "Hard",
+        "frequency": 61,
+        "url": "https://leetcode.com/problems/find-minimum-diameter-after-merging-two-trees",
+        "topics": [
+          "Tree",
+          "Depth-First Search",
+          "Breadth-First Search",
+          "Graph Theory"
+        ]
+      },
+      {
+        "id": 6,
+        "title": "Max Consecutive Ones III",
+        "difficulty": "Medium",
+        "frequency": 58,
+        "url": "https://leetcode.com/problems/max-consecutive-ones-iii",
+        "topics": [
+          "Array",
+          "Binary Search",
+          "Sliding Window",
+          "Prefix Sum"
+        ]
+      },
+      {
+        "id": 7,
+        "title": "Longest Balanced Substring After One Swap",
+        "difficulty": "Medium",
+        "frequency": 57,
+        "url": "https://leetcode.com/problems/longest-balanced-substring-after-one-swap",
+        "topics": [
+          "Hash Table",
+          "String",
+          "Prefix Sum"
+        ]
+      },
+      {
+        "id": 8,
+        "title": "Interval List Intersections",
+        "difficulty": "Medium",
+        "frequency": 57,
+        "url": "https://leetcode.com/problems/interval-list-intersections",
+        "topics": [
+          "Array",
+          "Two Pointers",
+          "Sweep Line"
+        ]
+      },
+      {
+        "id": 9,
+        "title": "Find K-th Smallest Pair Distance",
+        "difficulty": "Hard",
+        "frequency": 56,
+        "url": "https://leetcode.com/problems/find-k-th-smallest-pair-distance",
+        "topics": [
+          "Array",
+          "Two Pointers",
+          "Binary Search",
+          "Sorting"
+        ]
+      },
+      {
+        "id": 10,
         "title": "Trapping Rain Water",
         "difficulty": "Hard",
-        "frequency": 88,
+        "frequency": 56,
         "url": "https://leetcode.com/problems/trapping-rain-water",
         "topics": [
           "Array",
@@ -336,70 +443,37 @@
         ]
       },
       {
-        "id": 3,
-        "title": "Best Time to Buy and Sell Stock III",
+        "id": 11,
+        "title": "Lexicographically Maximum MEX Array",
         "difficulty": "Hard",
-        "frequency": 82,
-        "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iii",
+        "frequency": 55,
+        "url": "https://leetcode.com/problems/lexicographically-maximum-mex-array",
         "topics": [
           "Array",
-          "Dynamic Programming"
-        ]
-      },
-      {
-        "id": 4,
-        "title": "Maximum Subarray",
-        "difficulty": "Medium",
-        "frequency": 82,
-        "url": "https://leetcode.com/problems/maximum-subarray",
-        "topics": [
-          "Array",
-          "Divide and Conquer",
-          "Dynamic Programming"
-        ]
-      },
-      {
-        "id": 5,
-        "title": "Split Array Largest Sum",
-        "difficulty": "Hard",
-        "frequency": 74,
-        "url": "https://leetcode.com/problems/split-array-largest-sum",
-        "topics": [
-          "Array",
-          "Binary Search",
-          "Dynamic Programming",
+          "Hash Table",
           "Greedy",
-          "Prefix Sum"
+          "Queue"
         ]
       },
       {
-        "id": 6,
-        "title": "Two Sum",
-        "difficulty": "Easy",
-        "frequency": 74,
-        "url": "https://leetcode.com/problems/two-sum",
-        "topics": [
-          "Array",
-          "Hash Table"
-        ]
-      },
-      {
-        "id": 7,
-        "title": "Rotting Oranges",
+        "id": 12,
+        "title": "Shortest Subarray to be Removed to Make Array Sorted",
         "difficulty": "Medium",
-        "frequency": 74,
-        "url": "https://leetcode.com/problems/rotting-oranges",
+        "frequency": 54,
+        "url": "https://leetcode.com/problems/shortest-subarray-to-be-removed-to-make-array-sorted",
         "topics": [
           "Array",
-          "Breadth-First Search",
-          "Matrix"
+          "Two Pointers",
+          "Binary Search",
+          "Stack",
+          "Monotonic Stack"
         ]
       },
       {
-        "id": 8,
+        "id": 13,
         "title": "Longest String Chain",
         "difficulty": "Medium",
-        "frequency": 74,
+        "frequency": 54,
         "url": "https://leetcode.com/problems/longest-string-chain",
         "topics": [
           "Array",
@@ -411,47 +485,21 @@
         ]
       },
       {
-        "id": 9,
-        "title": "Numbers With Same Consecutive Differences",
-        "difficulty": "Medium",
-        "frequency": 74,
-        "url": "https://leetcode.com/problems/numbers-with-same-consecutive-differences",
-        "topics": [
-          "Backtracking",
-          "Breadth-First Search"
-        ]
-      },
-      {
-        "id": 10,
-        "title": "Max Consecutive Ones III",
-        "difficulty": "Medium",
-        "frequency": 74,
-        "url": "https://leetcode.com/problems/max-consecutive-ones-iii",
+        "id": 14,
+        "title": "Best Time to Buy and Sell Stock III",
+        "difficulty": "Hard",
+        "frequency": 53,
+        "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iii",
         "topics": [
           "Array",
-          "Binary Search",
-          "Sliding Window",
-          "Prefix Sum"
+          "Dynamic Programming"
         ]
       },
       {
-        "id": 11,
-        "title": "Ways to Split Array Into Three Subarrays",
-        "difficulty": "Medium",
-        "frequency": 63,
-        "url": "https://leetcode.com/problems/ways-to-split-array-into-three-subarrays",
-        "topics": [
-          "Array",
-          "Two Pointers",
-          "Binary Search",
-          "Prefix Sum"
-        ]
-      },
-      {
-        "id": 12,
+        "id": 15,
         "title": "Meeting Rooms II",
         "difficulty": "Medium",
-        "frequency": 63,
+        "frequency": 51,
         "url": "https://leetcode.com/problems/meeting-rooms-ii",
         "topics": [
           "Array",
@@ -463,24 +511,109 @@
         ]
       },
       {
-        "id": 13,
-        "title": "Product of the Last K Numbers",
+        "id": 16,
+        "title": "Longest Palindromic Substring",
         "difficulty": "Medium",
-        "frequency": 63,
-        "url": "https://leetcode.com/problems/product-of-the-last-k-numbers",
+        "frequency": 49,
+        "url": "https://leetcode.com/problems/longest-palindromic-substring",
+        "topics": [
+          "Two Pointers",
+          "String",
+          "Dynamic Programming",
+          "Manacher"
+        ]
+      },
+      {
+        "id": 17,
+        "title": "Gas Station",
+        "difficulty": "Medium",
+        "frequency": 46,
+        "url": "https://leetcode.com/problems/gas-station",
+        "topics": [
+          "Array",
+          "Greedy"
+        ]
+      },
+      {
+        "id": 18,
+        "title": "Largest Divisible Subset",
+        "difficulty": "Medium",
+        "frequency": 45,
+        "url": "https://leetcode.com/problems/largest-divisible-subset",
         "topics": [
           "Array",
           "Math",
-          "Design",
-          "Data Stream",
+          "Dynamic Programming",
+          "Sorting"
+        ]
+      },
+      {
+        "id": 19,
+        "title": "Rotting Oranges",
+        "difficulty": "Medium",
+        "frequency": 44,
+        "url": "https://leetcode.com/problems/rotting-oranges",
+        "topics": [
+          "Array",
+          "Breadth-First Search",
+          "Matrix"
+        ]
+      },
+      {
+        "id": 20,
+        "title": "Letter Combinations of a Phone Number",
+        "difficulty": "Medium",
+        "frequency": 44,
+        "url": "https://leetcode.com/problems/letter-combinations-of-a-phone-number",
+        "topics": [
+          "Hash Table",
+          "String",
+          "Backtracking"
+        ]
+      },
+      {
+        "id": 21,
+        "title": "Daily Temperatures",
+        "difficulty": "Medium",
+        "frequency": 44,
+        "url": "https://leetcode.com/problems/daily-temperatures",
+        "topics": [
+          "Array",
+          "Stack",
+          "Monotonic Stack"
+        ]
+      },
+      {
+        "id": 22,
+        "title": "Longest Substring Without Repeating Characters",
+        "difficulty": "Medium",
+        "frequency": 42,
+        "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters",
+        "topics": [
+          "Hash Table",
+          "String",
+          "Sliding Window"
+        ]
+      },
+      {
+        "id": 23,
+        "title": "Split Array Largest Sum",
+        "difficulty": "Hard",
+        "frequency": 40,
+        "url": "https://leetcode.com/problems/split-array-largest-sum",
+        "topics": [
+          "Array",
+          "Binary Search",
+          "Dynamic Programming",
+          "Greedy",
           "Prefix Sum"
         ]
       },
       {
-        "id": 14,
+        "id": 24,
         "title": "Word Ladder",
         "difficulty": "Hard",
-        "frequency": 63,
+        "frequency": 39,
         "url": "https://leetcode.com/problems/word-ladder",
         "topics": [
           "Hash Table",
@@ -490,35 +623,10 @@
         ]
       },
       {
-        "id": 15,
-        "title": "Daily Temperatures",
-        "difficulty": "Medium",
-        "frequency": 63,
-        "url": "https://leetcode.com/problems/daily-temperatures",
-        "topics": [
-          "Array",
-          "Stack",
-          "Monotonic Stack"
-        ]
-      },
-      {
-        "id": 16,
-        "title": "Subarray Product Less Than K",
-        "difficulty": "Medium",
-        "frequency": 63,
-        "url": "https://leetcode.com/problems/subarray-product-less-than-k",
-        "topics": [
-          "Array",
-          "Binary Search",
-          "Sliding Window",
-          "Prefix Sum"
-        ]
-      },
-      {
-        "id": 17,
+        "id": 25,
         "title": "Rank Teams by Votes",
         "difficulty": "Medium",
-        "frequency": 63,
+        "frequency": 33,
         "url": "https://leetcode.com/problems/rank-teams-by-votes",
         "topics": [
           "Array",
@@ -529,143 +637,54 @@
         ]
       },
       {
-        "id": 18,
-        "title": "Shortest Subarray to be Removed to Make Array Sorted",
-        "difficulty": "Medium",
-        "frequency": 63,
-        "url": "https://leetcode.com/problems/shortest-subarray-to-be-removed-to-make-array-sorted",
-        "topics": [
-          "Array",
-          "Two Pointers",
-          "Binary Search",
-          "Stack",
-          "Monotonic Stack"
-        ]
-      },
-      {
-        "id": 19,
-        "title": "Longest Substring Without Repeating Characters",
-        "difficulty": "Medium",
-        "frequency": 63,
-        "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters",
-        "topics": [
-          "Hash Table",
-          "String",
-          "Sliding Window"
-        ]
-      },
-      {
-        "id": 20,
-        "title": "Find Median from Data Stream",
-        "difficulty": "Hard",
-        "frequency": 63,
-        "url": "https://leetcode.com/problems/find-median-from-data-stream",
-        "topics": [
-          "Two Pointers",
-          "Design",
-          "Sorting",
-          "Heap (Priority Queue)",
-          "Data Stream"
-        ]
-      },
-      {
-        "id": 21,
-        "title": "Lexicographically Maximum MEX Array",
-        "difficulty": "Hard",
-        "frequency": 63,
-        "url": "https://leetcode.com/problems/lexicographically-maximum-mex-array",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "Greedy",
-          "Queue"
-        ]
-      },
-      {
-        "id": 22,
-        "title": "Longest Palindromic Substring",
-        "difficulty": "Medium",
-        "frequency": 63,
-        "url": "https://leetcode.com/problems/longest-palindromic-substring",
-        "topics": [
-          "Two Pointers",
-          "String",
-          "Dynamic Programming",
-          "Manacher"
-        ]
-      },
-      {
-        "id": 23,
-        "title": "Longest Balanced Substring After One Swap",
-        "difficulty": "Medium",
-        "frequency": 63,
-        "url": "https://leetcode.com/problems/longest-balanced-substring-after-one-swap",
-        "topics": [
-          "Hash Table",
-          "String",
-          "Prefix Sum"
-        ]
-      },
-      {
-        "id": 24,
-        "title": "Letter Combinations of a Phone Number",
-        "difficulty": "Medium",
-        "frequency": 63,
-        "url": "https://leetcode.com/problems/letter-combinations-of-a-phone-number",
-        "topics": [
-          "Hash Table",
-          "String",
-          "Backtracking"
-        ]
-      },
-      {
-        "id": 25,
-        "title": "Find Minimum Diameter After Merging Two Trees",
-        "difficulty": "Hard",
-        "frequency": 63,
-        "url": "https://leetcode.com/problems/find-minimum-diameter-after-merging-two-trees",
-        "topics": [
-          "Tree",
-          "Depth-First Search",
-          "Breadth-First Search",
-          "Graph Theory"
-        ]
-      },
-      {
         "id": 26,
-        "title": "Gas Station",
-        "difficulty": "Medium",
-        "frequency": 63,
-        "url": "https://leetcode.com/problems/gas-station",
+        "title": "Two Sum",
+        "difficulty": "Easy",
+        "frequency": 32,
+        "url": "https://leetcode.com/problems/two-sum",
         "topics": [
           "Array",
-          "Greedy"
+          "Hash Table"
         ]
       },
       {
         "id": 27,
-        "title": "Largest Divisible Subset",
+        "title": "Subarray Product Less Than K",
         "difficulty": "Medium",
-        "frequency": 63,
-        "url": "https://leetcode.com/problems/largest-divisible-subset",
+        "frequency": 28,
+        "url": "https://leetcode.com/problems/subarray-product-less-than-k",
         "topics": [
           "Array",
-          "Math",
-          "Dynamic Programming",
-          "Sorting"
+          "Binary Search",
+          "Sliding Window",
+          "Prefix Sum"
         ]
       },
       {
         "id": 28,
-        "title": "Find K-th Smallest Pair Distance",
-        "difficulty": "Hard",
-        "frequency": 63,
-        "url": "https://leetcode.com/problems/find-k-th-smallest-pair-distance",
+        "title": "Product of the Last K Numbers",
+        "difficulty": "Medium",
+        "frequency": 24,
+        "url": "https://leetcode.com/problems/product-of-the-last-k-numbers",
+        "topics": [
+          "Array",
+          "Math",
+          "Design",
+          "Data Stream",
+          "Prefix Sum"
+        ]
+      },
+      {
+        "id": 29,
+        "title": "Ways to Split Array Into Three Subarrays",
+        "difficulty": "Medium",
+        "frequency": 24,
+        "url": "https://leetcode.com/problems/ways-to-split-array-into-three-subarrays",
         "topics": [
           "Array",
           "Two Pointers",
           "Binary Search",
-          "Sorting"
+          "Prefix Sum"
         ]
       }
     ]

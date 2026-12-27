@@ -2,29 +2,61 @@
   "name": "Barclays",
   "slug": "Barclays",
   "dataKey": "barclays",
-  "updatedAt": "2026-12-20T02:54:41.555Z",
+  "updatedAt": "2026-12-27T03:32:34.830Z",
   "problems": {
     "1. Thirty Days.csv": [],
     "2. Three Months.csv": [
       {
         "id": 1,
-        "title": "Minimum Number of Arrows to Burst Balloons",
-        "difficulty": "Medium",
+        "title": "Maximum Employees to Be Invited to a Meeting",
+        "difficulty": "Hard",
         "frequency": 100,
-        "url": "https://leetcode.com/problems/minimum-number-of-arrows-to-burst-balloons",
+        "url": "https://leetcode.com/problems/maximum-employees-to-be-invited-to-a-meeting",
         "topics": [
           "Array",
-          "Greedy",
-          "Sorting"
+          "Dynamic Programming",
+          "Depth-First Search",
+          "Graph Theory",
+          "Topological Sort",
+          "Kosaraju's Algorithm",
+          "Tarjan's SCC Algorithm"
         ]
       }
     ],
     "3. Six Months.csv": [
       {
         "id": 1,
-        "title": "Remove Boxes",
+        "title": "Maximum Employees to Be Invited to a Meeting",
         "difficulty": "Hard",
         "frequency": 100,
+        "url": "https://leetcode.com/problems/maximum-employees-to-be-invited-to-a-meeting",
+        "topics": [
+          "Array",
+          "Dynamic Programming",
+          "Depth-First Search",
+          "Graph Theory",
+          "Topological Sort",
+          "Kosaraju's Algorithm",
+          "Tarjan's SCC Algorithm"
+        ]
+      },
+      {
+        "id": 2,
+        "title": "Minimum Number of Arrows to Burst Balloons",
+        "difficulty": "Medium",
+        "frequency": 98,
+        "url": "https://leetcode.com/problems/minimum-number-of-arrows-to-burst-balloons",
+        "topics": [
+          "Array",
+          "Greedy",
+          "Sorting"
+        ]
+      },
+      {
+        "id": 3,
+        "title": "Remove Boxes",
+        "difficulty": "Hard",
+        "frequency": 93,
         "url": "https://leetcode.com/problems/remove-boxes",
         "topics": [
           "Array",
@@ -33,25 +65,13 @@
         ]
       },
       {
-        "id": 2,
+        "id": 4,
         "title": "Second Highest Salary",
         "difficulty": "Medium",
-        "frequency": 100,
+        "frequency": 85,
         "url": "https://leetcode.com/problems/second-highest-salary",
         "topics": [
           "Database"
-        ]
-      },
-      {
-        "id": 3,
-        "title": "Minimum Number of Arrows to Burst Balloons",
-        "difficulty": "Medium",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/minimum-number-of-arrows-to-burst-balloons",
-        "topics": [
-          "Array",
-          "Greedy",
-          "Sorting"
         ]
       }
     ],
@@ -70,9 +90,56 @@
       },
       {
         "id": 2,
+        "title": "Partition Labels",
+        "difficulty": "Medium",
+        "frequency": 70,
+        "url": "https://leetcode.com/problems/partition-labels",
+        "topics": [
+          "Hash Table",
+          "Two Pointers",
+          "String",
+          "Greedy"
+        ]
+      },
+      {
+        "id": 3,
+        "title": "Two Sum",
+        "difficulty": "Easy",
+        "frequency": 60,
+        "url": "https://leetcode.com/problems/two-sum",
+        "topics": [
+          "Array",
+          "Hash Table"
+        ]
+      },
+      {
+        "id": 4,
+        "title": "Merge Intervals",
+        "difficulty": "Medium",
+        "frequency": 59,
+        "url": "https://leetcode.com/problems/merge-intervals",
+        "topics": [
+          "Array",
+          "Sorting",
+          "Quicksort"
+        ]
+      },
+      {
+        "id": 5,
+        "title": "Minimum Number of Days to Make m Bouquets",
+        "difficulty": "Medium",
+        "frequency": 57,
+        "url": "https://leetcode.com/problems/minimum-number-of-days-to-make-m-bouquets",
+        "topics": [
+          "Array",
+          "Binary Search"
+        ]
+      },
+      {
+        "id": 6,
         "title": "Number of Islands",
         "difficulty": "Medium",
-        "frequency": 56,
+        "frequency": 48,
         "url": "https://leetcode.com/problems/number-of-islands",
         "topics": [
           "Array",
@@ -83,20 +150,21 @@
         ]
       },
       {
-        "id": 3,
-        "title": "Second Highest Salary",
+        "id": 7,
+        "title": "Reverse Words in a String",
         "difficulty": "Medium",
-        "frequency": 56,
-        "url": "https://leetcode.com/problems/second-highest-salary",
+        "frequency": 42,
+        "url": "https://leetcode.com/problems/reverse-words-in-a-string",
         "topics": [
-          "Database"
+          "Two Pointers",
+          "String"
         ]
       },
       {
-        "id": 4,
+        "id": 8,
         "title": "Longest Common Prefix",
         "difficulty": "Easy",
-        "frequency": 56,
+        "frequency": 41,
         "url": "https://leetcode.com/problems/longest-common-prefix",
         "topics": [
           "Array",
@@ -105,10 +173,20 @@
         ]
       },
       {
-        "id": 5,
+        "id": 9,
+        "title": "Second Highest Salary",
+        "difficulty": "Medium",
+        "frequency": 34,
+        "url": "https://leetcode.com/problems/second-highest-salary",
+        "topics": [
+          "Database"
+        ]
+      },
+      {
+        "id": 10,
         "title": "Next Greater Element I",
         "difficulty": "Easy",
-        "frequency": 56,
+        "frequency": 30,
         "url": "https://leetcode.com/problems/next-greater-element-i",
         "topics": [
           "Array",
@@ -118,94 +196,24 @@
         ]
       },
       {
-        "id": 6,
-        "title": "Reverse Words in a String",
-        "difficulty": "Medium",
-        "frequency": 56,
-        "url": "https://leetcode.com/problems/reverse-words-in-a-string",
-        "topics": [
-          "Two Pointers",
-          "String"
-        ]
-      },
-      {
-        "id": 7,
-        "title": "Minimum Number of Days to Make m Bouquets",
-        "difficulty": "Medium",
-        "frequency": 56,
-        "url": "https://leetcode.com/problems/minimum-number-of-days-to-make-m-bouquets",
-        "topics": [
-          "Array",
-          "Binary Search"
-        ]
-      },
-      {
-        "id": 8,
-        "title": "Merge Intervals",
-        "difficulty": "Medium",
-        "frequency": 56,
-        "url": "https://leetcode.com/problems/merge-intervals",
-        "topics": [
-          "Array",
-          "Sorting",
-          "Quicksort"
-        ]
-      },
-      {
-        "id": 9,
-        "title": "Partition Labels",
-        "difficulty": "Medium",
-        "frequency": 56,
-        "url": "https://leetcode.com/problems/partition-labels",
-        "topics": [
-          "Hash Table",
-          "Two Pointers",
-          "String",
-          "Greedy"
-        ]
-      },
-      {
-        "id": 10,
+        "id": 11,
         "title": "Valid Parentheses",
         "difficulty": "Easy",
-        "frequency": 56,
+        "frequency": 5,
         "url": "https://leetcode.com/problems/valid-parentheses",
         "topics": [
           "String",
           "Stack",
           "Bracket Sequences"
         ]
-      },
-      {
-        "id": 11,
-        "title": "Two Sum",
-        "difficulty": "Easy",
-        "frequency": 56,
-        "url": "https://leetcode.com/problems/two-sum",
-        "topics": [
-          "Array",
-          "Hash Table"
-        ]
       }
     ],
     "5. All.csv": [
       {
         "id": 1,
-        "title": "Lexicographically Smallest Generated String",
-        "difficulty": "Hard",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/lexicographically-smallest-generated-string",
-        "topics": [
-          "String",
-          "Greedy",
-          "String Matching"
-        ]
-      },
-      {
-        "id": 2,
         "title": "Double Modular Exponentiation",
         "difficulty": "Medium",
-        "frequency": 86,
+        "frequency": 100,
         "url": "https://leetcode.com/problems/double-modular-exponentiation",
         "topics": [
           "Array",
@@ -214,10 +222,10 @@
         ]
       },
       {
-        "id": 3,
+        "id": 2,
         "title": "Furthest Point From Origin",
         "difficulty": "Easy",
-        "frequency": 84,
+        "frequency": 98,
         "url": "https://leetcode.com/problems/furthest-point-from-origin",
         "topics": [
           "String",
@@ -225,10 +233,10 @@
         ]
       },
       {
-        "id": 4,
+        "id": 3,
         "title": "Count Submatrices with Top-Left Element and Sum Less Than k",
         "difficulty": "Medium",
-        "frequency": 82,
+        "frequency": 97,
         "url": "https://leetcode.com/problems/count-submatrices-with-top-left-element-and-sum-less-than-k",
         "topics": [
           "Array",
@@ -237,10 +245,10 @@
         ]
       },
       {
-        "id": 5,
+        "id": 4,
         "title": "Mark Elements on Array by Performing Queries",
         "difficulty": "Medium",
-        "frequency": 82,
+        "frequency": 97,
         "url": "https://leetcode.com/problems/mark-elements-on-array-by-performing-queries",
         "topics": [
           "Array",
@@ -251,20 +259,73 @@
         ]
       },
       {
-        "id": 6,
-        "title": "Second Highest Salary",
-        "difficulty": "Medium",
-        "frequency": 67,
-        "url": "https://leetcode.com/problems/second-highest-salary",
+        "id": 5,
+        "title": "Lexicographically Smallest Generated String",
+        "difficulty": "Hard",
+        "frequency": 93,
+        "url": "https://leetcode.com/problems/lexicographically-smallest-generated-string",
         "topics": [
-          "Database"
+          "String",
+          "Greedy",
+          "String Matching"
+        ]
+      },
+      {
+        "id": 6,
+        "title": "Maximum Employees to Be Invited to a Meeting",
+        "difficulty": "Hard",
+        "frequency": 66,
+        "url": "https://leetcode.com/problems/maximum-employees-to-be-invited-to-a-meeting",
+        "topics": [
+          "Array",
+          "Dynamic Programming",
+          "Depth-First Search",
+          "Graph Theory",
+          "Topological Sort",
+          "Kosaraju's Algorithm",
+          "Tarjan's SCC Algorithm"
         ]
       },
       {
         "id": 7,
-        "title": "Partition Labels",
+        "title": "Merge Intervals",
+        "difficulty": "Medium",
+        "frequency": 62,
+        "url": "https://leetcode.com/problems/merge-intervals",
+        "topics": [
+          "Array",
+          "Sorting",
+          "Quicksort"
+        ]
+      },
+      {
+        "id": 8,
+        "title": "Two Sum",
+        "difficulty": "Easy",
+        "frequency": 62,
+        "url": "https://leetcode.com/problems/two-sum",
+        "topics": [
+          "Array",
+          "Hash Table"
+        ]
+      },
+      {
+        "id": 9,
+        "title": "Minimum Number of Arrows to Burst Balloons",
         "difficulty": "Medium",
         "frequency": 61,
+        "url": "https://leetcode.com/problems/minimum-number-of-arrows-to-burst-balloons",
+        "topics": [
+          "Array",
+          "Greedy",
+          "Sorting"
+        ]
+      },
+      {
+        "id": 10,
+        "title": "Partition Labels",
+        "difficulty": "Medium",
+        "frequency": 60,
         "url": "https://leetcode.com/problems/partition-labels",
         "topics": [
           "Hash Table",
@@ -274,106 +335,10 @@
         ]
       },
       {
-        "id": 8,
-        "title": "Two Sum",
-        "difficulty": "Easy",
-        "frequency": 61,
-        "url": "https://leetcode.com/problems/two-sum",
-        "topics": [
-          "Array",
-          "Hash Table"
-        ]
-      },
-      {
-        "id": 9,
-        "title": "Merge Intervals",
-        "difficulty": "Medium",
-        "frequency": 61,
-        "url": "https://leetcode.com/problems/merge-intervals",
-        "topics": [
-          "Array",
-          "Sorting",
-          "Quicksort"
-        ]
-      },
-      {
-        "id": 10,
-        "title": "Valid Parentheses",
-        "difficulty": "Easy",
-        "frequency": 53,
-        "url": "https://leetcode.com/problems/valid-parentheses",
-        "topics": [
-          "String",
-          "Stack",
-          "Bracket Sequences"
-        ]
-      },
-      {
         "id": 11,
-        "title": "Number of Islands",
-        "difficulty": "Medium",
-        "frequency": 53,
-        "url": "https://leetcode.com/problems/number-of-islands",
-        "topics": [
-          "Array",
-          "Depth-First Search",
-          "Breadth-First Search",
-          "Union-Find",
-          "Matrix"
-        ]
-      },
-      {
-        "id": 12,
-        "title": "Longest Common Prefix",
-        "difficulty": "Easy",
-        "frequency": 53,
-        "url": "https://leetcode.com/problems/longest-common-prefix",
-        "topics": [
-          "Array",
-          "String",
-          "Trie"
-        ]
-      },
-      {
-        "id": 13,
-        "title": "Next Greater Element I",
-        "difficulty": "Easy",
-        "frequency": 53,
-        "url": "https://leetcode.com/problems/next-greater-element-i",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "Stack",
-          "Monotonic Stack"
-        ]
-      },
-      {
-        "id": 14,
-        "title": "Reverse Words in a String",
-        "difficulty": "Medium",
-        "frequency": 53,
-        "url": "https://leetcode.com/problems/reverse-words-in-a-string",
-        "topics": [
-          "Two Pointers",
-          "String"
-        ]
-      },
-      {
-        "id": 15,
-        "title": "Minimum Number of Days to Make m Bouquets",
-        "difficulty": "Medium",
-        "frequency": 53,
-        "url": "https://leetcode.com/problems/minimum-number-of-days-to-make-m-bouquets",
-        "topics": [
-          "Array",
-          "Binary Search"
-        ]
-      },
-      {
-        "id": 16,
         "title": "Remove Boxes",
         "difficulty": "Hard",
-        "frequency": 53,
+        "frequency": 57,
         "url": "https://leetcode.com/problems/remove-boxes",
         "topics": [
           "Array",
@@ -382,7 +347,17 @@
         ]
       },
       {
-        "id": 17,
+        "id": 12,
+        "title": "Second Highest Salary",
+        "difficulty": "Medium",
+        "frequency": 57,
+        "url": "https://leetcode.com/problems/second-highest-salary",
+        "topics": [
+          "Database"
+        ]
+      },
+      {
+        "id": 13,
         "title": "Design an ATM Machine",
         "difficulty": "Medium",
         "frequency": 53,
@@ -394,31 +369,76 @@
         ]
       },
       {
-        "id": 18,
-        "title": "Minimum Number of Arrows to Burst Balloons",
+        "id": 14,
+        "title": "Minimum Number of Days to Make m Bouquets",
         "difficulty": "Medium",
-        "frequency": 53,
-        "url": "https://leetcode.com/problems/minimum-number-of-arrows-to-burst-balloons",
+        "frequency": 46,
+        "url": "https://leetcode.com/problems/minimum-number-of-days-to-make-m-bouquets",
         "topics": [
           "Array",
-          "Greedy",
-          "Sorting"
+          "Binary Search"
+        ]
+      },
+      {
+        "id": 15,
+        "title": "Number of Islands",
+        "difficulty": "Medium",
+        "frequency": 37,
+        "url": "https://leetcode.com/problems/number-of-islands",
+        "topics": [
+          "Array",
+          "Depth-First Search",
+          "Breadth-First Search",
+          "Union-Find",
+          "Matrix"
+        ]
+      },
+      {
+        "id": 16,
+        "title": "Reverse Words in a String",
+        "difficulty": "Medium",
+        "frequency": 31,
+        "url": "https://leetcode.com/problems/reverse-words-in-a-string",
+        "topics": [
+          "Two Pointers",
+          "String"
+        ]
+      },
+      {
+        "id": 17,
+        "title": "Longest Common Prefix",
+        "difficulty": "Easy",
+        "frequency": 30,
+        "url": "https://leetcode.com/problems/longest-common-prefix",
+        "topics": [
+          "Array",
+          "String",
+          "Trie"
+        ]
+      },
+      {
+        "id": 18,
+        "title": "Next Greater Element I",
+        "difficulty": "Easy",
+        "frequency": 19,
+        "url": "https://leetcode.com/problems/next-greater-element-i",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "Stack",
+          "Monotonic Stack"
         ]
       },
       {
         "id": 19,
-        "title": "Maximum Employees to Be Invited to a Meeting",
-        "difficulty": "Hard",
-        "frequency": 53,
-        "url": "https://leetcode.com/problems/maximum-employees-to-be-invited-to-a-meeting",
+        "title": "Valid Parentheses",
+        "difficulty": "Easy",
+        "frequency": 5,
+        "url": "https://leetcode.com/problems/valid-parentheses",
         "topics": [
-          "Array",
-          "Dynamic Programming",
-          "Depth-First Search",
-          "Graph Theory",
-          "Topological Sort",
-          "Kosaraju's Algorithm",
-          "Tarjan's SCC Algorithm"
+          "String",
+          "Stack",
+          "Bracket Sequences"
         ]
       }
     ]

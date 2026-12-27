@@ -2,7 +2,7 @@
   "name": "Autodesk",
   "slug": "Autodesk",
   "dataKey": "autodesk",
-  "updatedAt": "2026-12-20T02:54:41.553Z",
+  "updatedAt": "2026-12-27T03:32:34.825Z",
   "problems": {
     "1. Thirty Days.csv": [],
     "2. Three Months.csv": [],
@@ -23,9 +23,20 @@
     "4. More Than Six Months.csv": [
       {
         "id": 1,
+        "title": "Search in Rotated Sorted Array",
+        "difficulty": "Medium",
+        "frequency": 100,
+        "url": "https://leetcode.com/problems/search-in-rotated-sorted-array",
+        "topics": [
+          "Array",
+          "Binary Search"
+        ]
+      },
+      {
+        "id": 2,
         "title": "Valid Parentheses",
         "difficulty": "Easy",
-        "frequency": 100,
+        "frequency": 97,
         "url": "https://leetcode.com/problems/valid-parentheses",
         "topics": [
           "String",
@@ -34,45 +45,10 @@
         ]
       },
       {
-        "id": 2,
-        "title": "Search in Rotated Sorted Array",
-        "difficulty": "Medium",
-        "frequency": 94,
-        "url": "https://leetcode.com/problems/search-in-rotated-sorted-array",
-        "topics": [
-          "Array",
-          "Binary Search"
-        ]
-      },
-      {
         "id": 3,
-        "title": "Median of Two Sorted Arrays",
-        "difficulty": "Hard",
-        "frequency": 85,
-        "url": "https://leetcode.com/problems/median-of-two-sorted-arrays",
-        "topics": [
-          "Array",
-          "Binary Search",
-          "Divide and Conquer"
-        ]
-      },
-      {
-        "id": 4,
-        "title": "3Sum",
-        "difficulty": "Medium",
-        "frequency": 85,
-        "url": "https://leetcode.com/problems/3sum",
-        "topics": [
-          "Array",
-          "Two Pointers",
-          "Sorting"
-        ]
-      },
-      {
-        "id": 5,
         "title": "LRU Cache",
         "difficulty": "Medium",
-        "frequency": 85,
+        "frequency": 96,
         "url": "https://leetcode.com/problems/lru-cache",
         "topics": [
           "Hash Table",
@@ -82,10 +58,36 @@
         ]
       },
       {
+        "id": 4,
+        "title": "Text Justification",
+        "difficulty": "Hard",
+        "frequency": 94,
+        "url": "https://leetcode.com/problems/text-justification",
+        "topics": [
+          "Array",
+          "String",
+          "Simulation"
+        ]
+      },
+      {
+        "id": 5,
+        "title": "Number of Islands",
+        "difficulty": "Medium",
+        "frequency": 90,
+        "url": "https://leetcode.com/problems/number-of-islands",
+        "topics": [
+          "Array",
+          "Depth-First Search",
+          "Breadth-First Search",
+          "Union-Find",
+          "Matrix"
+        ]
+      },
+      {
         "id": 6,
         "title": "Sort Colors",
         "difficulty": "Medium",
-        "frequency": 85,
+        "frequency": 89,
         "url": "https://leetcode.com/problems/sort-colors",
         "topics": [
           "Array",
@@ -97,22 +99,9 @@
       },
       {
         "id": 7,
-        "title": "Group Anagrams",
-        "difficulty": "Medium",
-        "frequency": 85,
-        "url": "https://leetcode.com/problems/group-anagrams",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "String",
-          "Sorting"
-        ]
-      },
-      {
-        "id": 8,
         "title": "Longest Palindromic Substring",
         "difficulty": "Medium",
-        "frequency": 85,
+        "frequency": 88,
         "url": "https://leetcode.com/problems/longest-palindromic-substring",
         "topics": [
           "Two Pointers",
@@ -122,157 +111,23 @@
         ]
       },
       {
+        "id": 8,
+        "title": "Group Anagrams",
+        "difficulty": "Medium",
+        "frequency": 87,
+        "url": "https://leetcode.com/problems/group-anagrams",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "String",
+          "Sorting"
+        ]
+      },
+      {
         "id": 9,
-        "title": "Number of Subarrays That Match a Pattern I",
-        "difficulty": "Medium",
-        "frequency": 74,
-        "url": "https://leetcode.com/problems/number-of-subarrays-that-match-a-pattern-i",
-        "topics": [
-          "Array",
-          "Rolling Hash",
-          "String Matching",
-          "Hash Function"
-        ]
-      },
-      {
-        "id": 10,
-        "title": "Reverse Nodes in k-Group",
-        "difficulty": "Hard",
-        "frequency": 74,
-        "url": "https://leetcode.com/problems/reverse-nodes-in-k-group",
-        "topics": [
-          "Linked List",
-          "Recursion"
-        ]
-      },
-      {
-        "id": 11,
-        "title": "Linked List Cycle",
-        "difficulty": "Easy",
-        "frequency": 74,
-        "url": "https://leetcode.com/problems/linked-list-cycle",
-        "topics": [
-          "Hash Table",
-          "Linked List",
-          "Two Pointers",
-          "Floyd's Cycle Finding Algorithm"
-        ]
-      },
-      {
-        "id": 12,
-        "title": "Majority Element",
-        "difficulty": "Easy",
-        "frequency": 74,
-        "url": "https://leetcode.com/problems/majority-element",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "Divide and Conquer",
-          "Sorting",
-          "Counting",
-          "Boyer–Moore Majority Vote Algorithm"
-        ]
-      },
-      {
-        "id": 13,
-        "title": "Spiral Matrix",
-        "difficulty": "Medium",
-        "frequency": 74,
-        "url": "https://leetcode.com/problems/spiral-matrix",
-        "topics": [
-          "Array",
-          "Matrix",
-          "Simulation"
-        ]
-      },
-      {
-        "id": 14,
-        "title": "Koko Eating Bananas",
-        "difficulty": "Medium",
-        "frequency": 74,
-        "url": "https://leetcode.com/problems/koko-eating-bananas",
-        "topics": [
-          "Array",
-          "Binary Search"
-        ]
-      },
-      {
-        "id": 15,
-        "title": "Maximum Subarray",
-        "difficulty": "Medium",
-        "frequency": 74,
-        "url": "https://leetcode.com/problems/maximum-subarray",
-        "topics": [
-          "Array",
-          "Divide and Conquer",
-          "Dynamic Programming"
-        ]
-      },
-      {
-        "id": 16,
-        "title": "Set Matrix Zeroes",
-        "difficulty": "Medium",
-        "frequency": 74,
-        "url": "https://leetcode.com/problems/set-matrix-zeroes",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "Matrix"
-        ]
-      },
-      {
-        "id": 17,
-        "title": "Elimination Game",
-        "difficulty": "Medium",
-        "frequency": 74,
-        "url": "https://leetcode.com/problems/elimination-game",
-        "topics": [
-          "Math",
-          "Recursion"
-        ]
-      },
-      {
-        "id": 18,
-        "title": "Two Sum",
-        "difficulty": "Easy",
-        "frequency": 74,
-        "url": "https://leetcode.com/problems/two-sum",
-        "topics": [
-          "Array",
-          "Hash Table"
-        ]
-      },
-      {
-        "id": 19,
-        "title": "Kth Largest Element in an Array",
-        "difficulty": "Medium",
-        "frequency": 74,
-        "url": "https://leetcode.com/problems/kth-largest-element-in-an-array",
-        "topics": [
-          "Array",
-          "Divide and Conquer",
-          "Sorting",
-          "Heap (Priority Queue)",
-          "Quickselect"
-        ]
-      },
-      {
-        "id": 20,
-        "title": "Merge Intervals",
-        "difficulty": "Medium",
-        "frequency": 74,
-        "url": "https://leetcode.com/problems/merge-intervals",
-        "topics": [
-          "Array",
-          "Sorting",
-          "Quicksort"
-        ]
-      },
-      {
-        "id": 21,
         "title": "Word Break",
         "difficulty": "Medium",
-        "frequency": 74,
+        "frequency": 78,
         "url": "https://leetcode.com/problems/word-break",
         "topics": [
           "Array",
@@ -285,17 +140,136 @@
         ]
       },
       {
-        "id": 22,
-        "title": "Number of Islands",
+        "id": 10,
+        "title": "Number of Subarrays That Match a Pattern I",
         "difficulty": "Medium",
-        "frequency": 74,
-        "url": "https://leetcode.com/problems/number-of-islands",
+        "frequency": 70,
+        "url": "https://leetcode.com/problems/number-of-subarrays-that-match-a-pattern-i",
         "topics": [
           "Array",
-          "Depth-First Search",
-          "Breadth-First Search",
-          "Union-Find",
+          "Rolling Hash",
+          "String Matching",
+          "Hash Function"
+        ]
+      },
+      {
+        "id": 11,
+        "title": "Median of Two Sorted Arrays",
+        "difficulty": "Hard",
+        "frequency": 67,
+        "url": "https://leetcode.com/problems/median-of-two-sorted-arrays",
+        "topics": [
+          "Array",
+          "Binary Search",
+          "Divide and Conquer"
+        ]
+      },
+      {
+        "id": 12,
+        "title": "Elimination Game",
+        "difficulty": "Medium",
+        "frequency": 66,
+        "url": "https://leetcode.com/problems/elimination-game",
+        "topics": [
+          "Math",
+          "Recursion"
+        ]
+      },
+      {
+        "id": 13,
+        "title": "Set Matrix Zeroes",
+        "difficulty": "Medium",
+        "frequency": 66,
+        "url": "https://leetcode.com/problems/set-matrix-zeroes",
+        "topics": [
+          "Array",
+          "Hash Table",
           "Matrix"
+        ]
+      },
+      {
+        "id": 14,
+        "title": "Spiral Matrix",
+        "difficulty": "Medium",
+        "frequency": 59,
+        "url": "https://leetcode.com/problems/spiral-matrix",
+        "topics": [
+          "Array",
+          "Matrix",
+          "Simulation"
+        ]
+      },
+      {
+        "id": 15,
+        "title": "3Sum",
+        "difficulty": "Medium",
+        "frequency": 57,
+        "url": "https://leetcode.com/problems/3sum",
+        "topics": [
+          "Array",
+          "Two Pointers",
+          "Sorting"
+        ]
+      },
+      {
+        "id": 16,
+        "title": "Majority Element",
+        "difficulty": "Easy",
+        "frequency": 55,
+        "url": "https://leetcode.com/problems/majority-element",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "Divide and Conquer",
+          "Sorting",
+          "Counting",
+          "Boyer–Moore Majority Vote Algorithm"
+        ]
+      },
+      {
+        "id": 17,
+        "title": "Maximum Subarray",
+        "difficulty": "Medium",
+        "frequency": 42,
+        "url": "https://leetcode.com/problems/maximum-subarray",
+        "topics": [
+          "Array",
+          "Divide and Conquer",
+          "Dynamic Programming"
+        ]
+      },
+      {
+        "id": 18,
+        "title": "Merge Intervals",
+        "difficulty": "Medium",
+        "frequency": 42,
+        "url": "https://leetcode.com/problems/merge-intervals",
+        "topics": [
+          "Array",
+          "Sorting",
+          "Quicksort"
+        ]
+      },
+      {
+        "id": 19,
+        "title": "Two Sum",
+        "difficulty": "Easy",
+        "frequency": 42,
+        "url": "https://leetcode.com/problems/two-sum",
+        "topics": [
+          "Array",
+          "Hash Table"
+        ]
+      },
+      {
+        "id": 20,
+        "title": "Koko Eating Bananas",
+        "difficulty": "Medium",
+        "frequency": 35,
+        "url": "https://leetcode.com/problems/koko-eating-bananas",
+        "topics": [
+          "Array",
+          "Binary Search"
         ]
       }
     ],
@@ -317,7 +291,7 @@
         "id": 2,
         "title": "Distribute Elements Into Two Arrays I",
         "difficulty": "Easy",
-        "frequency": 97,
+        "frequency": 100,
         "url": "https://leetcode.com/problems/distribute-elements-into-two-arrays-i",
         "topics": [
           "Array",
@@ -329,7 +303,7 @@
         "id": 3,
         "title": "Distribute Elements Into Two Arrays II",
         "difficulty": "Hard",
-        "frequency": 94,
+        "frequency": 98,
         "url": "https://leetcode.com/problems/distribute-elements-into-two-arrays-ii",
         "topics": [
           "Array",
@@ -342,7 +316,7 @@
         "id": 4,
         "title": "Number of Subarrays That Match a Pattern II",
         "difficulty": "Hard",
-        "frequency": 94,
+        "frequency": 98,
         "url": "https://leetcode.com/problems/number-of-subarrays-that-match-a-pattern-ii",
         "topics": [
           "Array",
@@ -355,7 +329,7 @@
         "id": 5,
         "title": "Count Prefix and Suffix Pairs II",
         "difficulty": "Hard",
-        "frequency": 94,
+        "frequency": 98,
         "url": "https://leetcode.com/problems/count-prefix-and-suffix-pairs-ii",
         "topics": [
           "Array",
@@ -371,7 +345,7 @@
         "id": 6,
         "title": "Count Prefix and Suffix Pairs I",
         "difficulty": "Easy",
-        "frequency": 94,
+        "frequency": 98,
         "url": "https://leetcode.com/problems/count-prefix-and-suffix-pairs-i",
         "topics": [
           "Array",
@@ -386,7 +360,7 @@
         "id": 7,
         "title": "Number of Changing Keys",
         "difficulty": "Easy",
-        "frequency": 94,
+        "frequency": 98,
         "url": "https://leetcode.com/problems/number-of-changing-keys",
         "topics": [
           "String"
@@ -394,32 +368,9 @@
       },
       {
         "id": 8,
-        "title": "Search in Rotated Sorted Array",
-        "difficulty": "Medium",
-        "frequency": 82,
-        "url": "https://leetcode.com/problems/search-in-rotated-sorted-array",
-        "topics": [
-          "Array",
-          "Binary Search"
-        ]
-      },
-      {
-        "id": 9,
-        "title": "Valid Parentheses",
-        "difficulty": "Easy",
-        "frequency": 82,
-        "url": "https://leetcode.com/problems/valid-parentheses",
-        "topics": [
-          "String",
-          "Stack",
-          "Bracket Sequences"
-        ]
-      },
-      {
-        "id": 10,
         "title": "LRU Cache",
         "difficulty": "Medium",
-        "frequency": 77,
+        "frequency": 67,
         "url": "https://leetcode.com/problems/lru-cache",
         "topics": [
           "Hash Table",
@@ -429,60 +380,59 @@
         ]
       },
       {
-        "id": 11,
-        "title": "Group Anagrams",
+        "id": 9,
+        "title": "Search in Rotated Sorted Array",
         "difficulty": "Medium",
-        "frequency": 69,
-        "url": "https://leetcode.com/problems/group-anagrams",
+        "frequency": 57,
+        "url": "https://leetcode.com/problems/search-in-rotated-sorted-array",
         "topics": [
           "Array",
-          "Hash Table",
+          "Binary Search"
+        ]
+      },
+      {
+        "id": 10,
+        "title": "Valid Parentheses",
+        "difficulty": "Easy",
+        "frequency": 55,
+        "url": "https://leetcode.com/problems/valid-parentheses",
+        "topics": [
           "String",
-          "Sorting"
+          "Stack",
+          "Bracket Sequences"
+        ]
+      },
+      {
+        "id": 11,
+        "title": "Text Justification",
+        "difficulty": "Hard",
+        "frequency": 54,
+        "url": "https://leetcode.com/problems/text-justification",
+        "topics": [
+          "Array",
+          "String",
+          "Simulation"
         ]
       },
       {
         "id": 12,
-        "title": "Median of Two Sorted Arrays",
-        "difficulty": "Hard",
-        "frequency": 69,
-        "url": "https://leetcode.com/problems/median-of-two-sorted-arrays",
+        "title": "Number of Islands",
+        "difficulty": "Medium",
+        "frequency": 50,
+        "url": "https://leetcode.com/problems/number-of-islands",
         "topics": [
           "Array",
-          "Binary Search",
-          "Divide and Conquer"
+          "Depth-First Search",
+          "Breadth-First Search",
+          "Union-Find",
+          "Matrix"
         ]
       },
       {
         "id": 13,
-        "title": "3Sum",
-        "difficulty": "Medium",
-        "frequency": 69,
-        "url": "https://leetcode.com/problems/3sum",
-        "topics": [
-          "Array",
-          "Two Pointers",
-          "Sorting"
-        ]
-      },
-      {
-        "id": 14,
-        "title": "Longest Palindromic Substring",
-        "difficulty": "Medium",
-        "frequency": 69,
-        "url": "https://leetcode.com/problems/longest-palindromic-substring",
-        "topics": [
-          "Two Pointers",
-          "String",
-          "Dynamic Programming",
-          "Manacher"
-        ]
-      },
-      {
-        "id": 15,
         "title": "Sort Colors",
         "difficulty": "Medium",
-        "frequency": 69,
+        "frequency": 50,
         "url": "https://leetcode.com/problems/sort-colors",
         "topics": [
           "Array",
@@ -493,144 +443,48 @@
         ]
       },
       {
-        "id": 16,
-        "title": "Reverse Nodes in k-Group",
-        "difficulty": "Hard",
-        "frequency": 59,
-        "url": "https://leetcode.com/problems/reverse-nodes-in-k-group",
+        "id": 14,
+        "title": "Longest Palindromic Substring",
+        "difficulty": "Medium",
+        "frequency": 49,
+        "url": "https://leetcode.com/problems/longest-palindromic-substring",
         "topics": [
-          "Linked List",
-          "Recursion"
+          "Two Pointers",
+          "String",
+          "Dynamic Programming",
+          "Manacher"
+        ]
+      },
+      {
+        "id": 15,
+        "title": "Group Anagrams",
+        "difficulty": "Medium",
+        "frequency": 49,
+        "url": "https://leetcode.com/problems/group-anagrams",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "String",
+          "Sorting"
+        ]
+      },
+      {
+        "id": 16,
+        "title": "Climbing Stairs",
+        "difficulty": "Easy",
+        "frequency": 47,
+        "url": "https://leetcode.com/problems/climbing-stairs",
+        "topics": [
+          "Math",
+          "Dynamic Programming",
+          "Memoization"
         ]
       },
       {
         "id": 17,
-        "title": "Majority Element",
-        "difficulty": "Easy",
-        "frequency": 59,
-        "url": "https://leetcode.com/problems/majority-element",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "Divide and Conquer",
-          "Sorting",
-          "Counting",
-          "Boyer–Moore Majority Vote Algorithm"
-        ]
-      },
-      {
-        "id": 18,
-        "title": "Koko Eating Bananas",
-        "difficulty": "Medium",
-        "frequency": 59,
-        "url": "https://leetcode.com/problems/koko-eating-bananas",
-        "topics": [
-          "Array",
-          "Binary Search"
-        ]
-      },
-      {
-        "id": 19,
-        "title": "Maximum Subarray",
-        "difficulty": "Medium",
-        "frequency": 59,
-        "url": "https://leetcode.com/problems/maximum-subarray",
-        "topics": [
-          "Array",
-          "Divide and Conquer",
-          "Dynamic Programming"
-        ]
-      },
-      {
-        "id": 20,
-        "title": "Set Matrix Zeroes",
-        "difficulty": "Medium",
-        "frequency": 59,
-        "url": "https://leetcode.com/problems/set-matrix-zeroes",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "Matrix"
-        ]
-      },
-      {
-        "id": 21,
-        "title": "Elimination Game",
-        "difficulty": "Medium",
-        "frequency": 59,
-        "url": "https://leetcode.com/problems/elimination-game",
-        "topics": [
-          "Math",
-          "Recursion"
-        ]
-      },
-      {
-        "id": 22,
-        "title": "Linked List Cycle",
-        "difficulty": "Easy",
-        "frequency": 59,
-        "url": "https://leetcode.com/problems/linked-list-cycle",
-        "topics": [
-          "Hash Table",
-          "Linked List",
-          "Two Pointers",
-          "Floyd's Cycle Finding Algorithm"
-        ]
-      },
-      {
-        "id": 23,
-        "title": "Spiral Matrix",
-        "difficulty": "Medium",
-        "frequency": 59,
-        "url": "https://leetcode.com/problems/spiral-matrix",
-        "topics": [
-          "Array",
-          "Matrix",
-          "Simulation"
-        ]
-      },
-      {
-        "id": 24,
-        "title": "Two Sum",
-        "difficulty": "Easy",
-        "frequency": 59,
-        "url": "https://leetcode.com/problems/two-sum",
-        "topics": [
-          "Array",
-          "Hash Table"
-        ]
-      },
-      {
-        "id": 25,
-        "title": "Kth Largest Element in an Array",
-        "difficulty": "Medium",
-        "frequency": 59,
-        "url": "https://leetcode.com/problems/kth-largest-element-in-an-array",
-        "topics": [
-          "Array",
-          "Divide and Conquer",
-          "Sorting",
-          "Heap (Priority Queue)",
-          "Quickselect"
-        ]
-      },
-      {
-        "id": 26,
-        "title": "Merge Intervals",
-        "difficulty": "Medium",
-        "frequency": 59,
-        "url": "https://leetcode.com/problems/merge-intervals",
-        "topics": [
-          "Array",
-          "Sorting",
-          "Quicksort"
-        ]
-      },
-      {
-        "id": 27,
         "title": "Word Break",
         "difficulty": "Medium",
-        "frequency": 59,
+        "frequency": 43,
         "url": "https://leetcode.com/problems/word-break",
         "topics": [
           "Array",
@@ -643,36 +497,10 @@
         ]
       },
       {
-        "id": 28,
-        "title": "Number of Islands",
-        "difficulty": "Medium",
-        "frequency": 59,
-        "url": "https://leetcode.com/problems/number-of-islands",
-        "topics": [
-          "Array",
-          "Depth-First Search",
-          "Breadth-First Search",
-          "Union-Find",
-          "Matrix"
-        ]
-      },
-      {
-        "id": 29,
-        "title": "Text Justification",
-        "difficulty": "Hard",
-        "frequency": 59,
-        "url": "https://leetcode.com/problems/text-justification",
-        "topics": [
-          "Array",
-          "String",
-          "Simulation"
-        ]
-      },
-      {
-        "id": 30,
+        "id": 18,
         "title": "Logger Rate Limiter",
         "difficulty": "Easy",
-        "frequency": 59,
+        "frequency": 38,
         "url": "https://leetcode.com/problems/logger-rate-limiter",
         "topics": [
           "Hash Table",
@@ -681,28 +509,123 @@
         ]
       },
       {
-        "id": 31,
-        "title": "Happy Number",
-        "difficulty": "Easy",
-        "frequency": 59,
-        "url": "https://leetcode.com/problems/happy-number",
+        "id": 19,
+        "title": "Median of Two Sorted Arrays",
+        "difficulty": "Hard",
+        "frequency": 35,
+        "url": "https://leetcode.com/problems/median-of-two-sorted-arrays",
         "topics": [
-          "Hash Table",
-          "Math",
-          "Two Pointers",
-          "Floyd's Cycle Finding Algorithm"
+          "Array",
+          "Binary Search",
+          "Divide and Conquer"
         ]
       },
       {
-        "id": 32,
-        "title": "Climbing Stairs",
-        "difficulty": "Easy",
-        "frequency": 59,
-        "url": "https://leetcode.com/problems/climbing-stairs",
+        "id": 20,
+        "title": "Elimination Game",
+        "difficulty": "Medium",
+        "frequency": 34,
+        "url": "https://leetcode.com/problems/elimination-game",
         "topics": [
           "Math",
-          "Dynamic Programming",
-          "Memoization"
+          "Recursion"
+        ]
+      },
+      {
+        "id": 21,
+        "title": "Set Matrix Zeroes",
+        "difficulty": "Medium",
+        "frequency": 34,
+        "url": "https://leetcode.com/problems/set-matrix-zeroes",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "Matrix"
+        ]
+      },
+      {
+        "id": 22,
+        "title": "Spiral Matrix",
+        "difficulty": "Medium",
+        "frequency": 30,
+        "url": "https://leetcode.com/problems/spiral-matrix",
+        "topics": [
+          "Array",
+          "Matrix",
+          "Simulation"
+        ]
+      },
+      {
+        "id": 23,
+        "title": "3Sum",
+        "difficulty": "Medium",
+        "frequency": 29,
+        "url": "https://leetcode.com/problems/3sum",
+        "topics": [
+          "Array",
+          "Two Pointers",
+          "Sorting"
+        ]
+      },
+      {
+        "id": 24,
+        "title": "Majority Element",
+        "difficulty": "Easy",
+        "frequency": 27,
+        "url": "https://leetcode.com/problems/majority-element",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "Divide and Conquer",
+          "Sorting",
+          "Counting",
+          "Boyer–Moore Majority Vote Algorithm"
+        ]
+      },
+      {
+        "id": 25,
+        "title": "Maximum Subarray",
+        "difficulty": "Medium",
+        "frequency": 19,
+        "url": "https://leetcode.com/problems/maximum-subarray",
+        "topics": [
+          "Array",
+          "Divide and Conquer",
+          "Dynamic Programming"
+        ]
+      },
+      {
+        "id": 26,
+        "title": "Merge Intervals",
+        "difficulty": "Medium",
+        "frequency": 19,
+        "url": "https://leetcode.com/problems/merge-intervals",
+        "topics": [
+          "Array",
+          "Sorting",
+          "Quicksort"
+        ]
+      },
+      {
+        "id": 27,
+        "title": "Two Sum",
+        "difficulty": "Easy",
+        "frequency": 19,
+        "url": "https://leetcode.com/problems/two-sum",
+        "topics": [
+          "Array",
+          "Hash Table"
+        ]
+      },
+      {
+        "id": 28,
+        "title": "Koko Eating Bananas",
+        "difficulty": "Medium",
+        "frequency": 15,
+        "url": "https://leetcode.com/problems/koko-eating-bananas",
+        "topics": [
+          "Array",
+          "Binary Search"
         ]
       }
     ]

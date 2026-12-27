@@ -2,7 +2,7 @@
   "name": "Wix",
   "slug": "Wix",
   "dataKey": "wix",
-  "updatedAt": "2026-12-20T02:54:41.726Z",
+  "updatedAt": "2026-12-27T03:32:35.135Z",
   "problems": {
     "1. Thirty Days.csv": [],
     "2. Three Months.csv": [],
@@ -24,7 +24,7 @@
         "id": 2,
         "title": "Strong Password Checker",
         "difficulty": "Hard",
-        "frequency": 100,
+        "frequency": 98,
         "url": "https://leetcode.com/problems/strong-password-checker",
         "topics": [
           "String",
@@ -34,32 +34,19 @@
       },
       {
         "id": 3,
-        "title": "Number of Islands",
+        "title": "As Far from Land as Possible",
         "difficulty": "Medium",
-        "frequency": 89,
-        "url": "https://leetcode.com/problems/number-of-islands",
+        "frequency": 88,
+        "url": "https://leetcode.com/problems/as-far-from-land-as-possible",
         "topics": [
           "Array",
-          "Depth-First Search",
+          "Dynamic Programming",
           "Breadth-First Search",
-          "Union-Find",
           "Matrix"
         ]
       },
       {
         "id": 4,
-        "title": "Subsets",
-        "difficulty": "Medium",
-        "frequency": 83,
-        "url": "https://leetcode.com/problems/subsets",
-        "topics": [
-          "Array",
-          "Backtracking",
-          "Bit Manipulation"
-        ]
-      },
-      {
-        "id": 5,
         "title": "Escape The Ghosts",
         "difficulty": "Medium",
         "frequency": 83,
@@ -70,100 +57,24 @@
         ]
       },
       {
-        "id": 6,
-        "title": "As Far from Land as Possible",
+        "id": 5,
+        "title": "Number of Islands",
         "difficulty": "Medium",
-        "frequency": 83,
-        "url": "https://leetcode.com/problems/as-far-from-land-as-possible",
+        "frequency": 77,
+        "url": "https://leetcode.com/problems/number-of-islands",
         "topics": [
           "Array",
-          "Dynamic Programming",
+          "Depth-First Search",
           "Breadth-First Search",
+          "Union-Find",
           "Matrix"
         ]
       },
       {
-        "id": 7,
-        "title": "Integer to Roman",
-        "difficulty": "Medium",
-        "frequency": 77,
-        "url": "https://leetcode.com/problems/integer-to-roman",
-        "topics": [
-          "Hash Table",
-          "Math",
-          "String"
-        ]
-      },
-      {
-        "id": 8,
-        "title": "Decode String",
-        "difficulty": "Medium",
-        "frequency": 77,
-        "url": "https://leetcode.com/problems/decode-string",
-        "topics": [
-          "String",
-          "Stack",
-          "Recursion"
-        ]
-      },
-      {
-        "id": 9,
-        "title": "Roman to Integer",
-        "difficulty": "Easy",
-        "frequency": 67,
-        "url": "https://leetcode.com/problems/roman-to-integer",
-        "topics": [
-          "Hash Table",
-          "Math",
-          "String"
-        ]
-      },
-      {
-        "id": 10,
-        "title": "Word Search II",
-        "difficulty": "Hard",
-        "frequency": 67,
-        "url": "https://leetcode.com/problems/word-search-ii",
-        "topics": [
-          "Array",
-          "String",
-          "Backtracking",
-          "Trie",
-          "Matrix"
-        ]
-      },
-      {
-        "id": 11,
-        "title": "Lowest Common Ancestor of a Binary Tree III",
-        "difficulty": "Medium",
-        "frequency": 67,
-        "url": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree-iii",
-        "topics": [
-          "Hash Table",
-          "Two Pointers",
-          "Tree",
-          "Binary Tree",
-          "Binary Lifting",
-          "Lowest Common Ancestor"
-        ]
-      },
-      {
-        "id": 12,
-        "title": "Valid Parentheses",
-        "difficulty": "Easy",
-        "frequency": 67,
-        "url": "https://leetcode.com/problems/valid-parentheses",
-        "topics": [
-          "String",
-          "Stack",
-          "Bracket Sequences"
-        ]
-      },
-      {
-        "id": 13,
+        "id": 6,
         "title": "Shortest Distance from All Buildings",
         "difficulty": "Hard",
-        "frequency": 67,
+        "frequency": 68,
         "url": "https://leetcode.com/problems/shortest-distance-from-all-buildings",
         "topics": [
           "Array",
@@ -172,27 +83,77 @@
         ]
       },
       {
-        "id": 14,
-        "title": "Fibonacci Number",
-        "difficulty": "Easy",
-        "frequency": 67,
-        "url": "https://leetcode.com/problems/fibonacci-number",
-        "topics": [
-          "Math",
-          "Dynamic Programming",
-          "Recursion",
-          "Memoization"
-        ]
-      },
-      {
-        "id": 15,
+        "id": 7,
         "title": "Two Sum",
         "difficulty": "Easy",
-        "frequency": 67,
+        "frequency": 66,
         "url": "https://leetcode.com/problems/two-sum",
         "topics": [
           "Array",
           "Hash Table"
+        ]
+      },
+      {
+        "id": 8,
+        "title": "Valid Parentheses",
+        "difficulty": "Easy",
+        "frequency": 62,
+        "url": "https://leetcode.com/problems/valid-parentheses",
+        "topics": [
+          "String",
+          "Stack",
+          "Bracket Sequences"
+        ]
+      },
+      {
+        "id": 9,
+        "title": "Subsets",
+        "difficulty": "Medium",
+        "frequency": 61,
+        "url": "https://leetcode.com/problems/subsets",
+        "topics": [
+          "Array",
+          "Backtracking",
+          "Bit Manipulation"
+        ]
+      },
+      {
+        "id": 10,
+        "title": "Decode String",
+        "difficulty": "Medium",
+        "frequency": 57,
+        "url": "https://leetcode.com/problems/decode-string",
+        "topics": [
+          "String",
+          "Stack",
+          "Recursion"
+        ]
+      },
+      {
+        "id": 11,
+        "title": "Integer to Roman",
+        "difficulty": "Medium",
+        "frequency": 52,
+        "url": "https://leetcode.com/problems/integer-to-roman",
+        "topics": [
+          "Hash Table",
+          "Math",
+          "String"
+        ]
+      },
+      {
+        "id": 12,
+        "title": "Lowest Common Ancestor of a Binary Tree III",
+        "difficulty": "Medium",
+        "frequency": 45,
+        "url": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree-iii",
+        "topics": [
+          "Hash Table",
+          "Two Pointers",
+          "Tree",
+          "Binary Tree",
+          "Binary Lifting",
+          "Lowest Common Ancestor"
         ]
       }
     ],
@@ -213,21 +174,9 @@
       },
       {
         "id": 2,
-        "title": "Container With Most Water",
-        "difficulty": "Medium",
-        "frequency": 91,
-        "url": "https://leetcode.com/problems/container-with-most-water",
-        "topics": [
-          "Array",
-          "Two Pointers",
-          "Greedy"
-        ]
-      },
-      {
-        "id": 3,
         "title": "Add Two Numbers",
         "difficulty": "Medium",
-        "frequency": 87,
+        "frequency": 97,
         "url": "https://leetcode.com/problems/add-two-numbers",
         "topics": [
           "Linked List",
@@ -236,10 +185,10 @@
         ]
       },
       {
-        "id": 4,
+        "id": 3,
         "title": "Longest Palindromic Substring",
         "difficulty": "Medium",
-        "frequency": 87,
+        "frequency": 97,
         "url": "https://leetcode.com/problems/longest-palindromic-substring",
         "topics": [
           "Two Pointers",
@@ -249,10 +198,22 @@
         ]
       },
       {
+        "id": 4,
+        "title": "Container With Most Water",
+        "difficulty": "Medium",
+        "frequency": 97,
+        "url": "https://leetcode.com/problems/container-with-most-water",
+        "topics": [
+          "Array",
+          "Two Pointers",
+          "Greedy"
+        ]
+      },
+      {
         "id": 5,
         "title": "Alien Dictionary",
         "difficulty": "Hard",
-        "frequency": 87,
+        "frequency": 97,
         "url": "https://leetcode.com/problems/alien-dictionary",
         "topics": [
           "Array",
@@ -268,7 +229,7 @@
         "id": 6,
         "title": "3Sum",
         "difficulty": "Medium",
-        "frequency": 87,
+        "frequency": 97,
         "url": "https://leetcode.com/problems/3sum",
         "topics": [
           "Array",
@@ -280,7 +241,7 @@
         "id": 7,
         "title": "Merge Two Sorted Lists",
         "difficulty": "Easy",
-        "frequency": 87,
+        "frequency": 97,
         "url": "https://leetcode.com/problems/merge-two-sorted-lists",
         "topics": [
           "Linked List",
@@ -291,7 +252,7 @@
         "id": 8,
         "title": "Move Zeroes",
         "difficulty": "Easy",
-        "frequency": 87,
+        "frequency": 97,
         "url": "https://leetcode.com/problems/move-zeroes",
         "topics": [
           "Array",
@@ -302,7 +263,7 @@
         "id": 9,
         "title": "Diameter of Binary Tree",
         "difficulty": "Easy",
-        "frequency": 87,
+        "frequency": 97,
         "url": "https://leetcode.com/problems/diameter-of-binary-tree",
         "topics": [
           "Tree",
@@ -315,7 +276,7 @@
         "id": 10,
         "title": "Minimum Distance Between BST Nodes",
         "difficulty": "Easy",
-        "frequency": 87,
+        "frequency": 97,
         "url": "https://leetcode.com/problems/minimum-distance-between-bst-nodes",
         "topics": [
           "Tree",
@@ -329,7 +290,7 @@
         "id": 11,
         "title": "Trapping Rain Water",
         "difficulty": "Hard",
-        "frequency": 87,
+        "frequency": 97,
         "url": "https://leetcode.com/problems/trapping-rain-water",
         "topics": [
           "Array",
@@ -343,7 +304,7 @@
         "id": 12,
         "title": "Design HashSet",
         "difficulty": "Easy",
-        "frequency": 87,
+        "frequency": 97,
         "url": "https://leetcode.com/problems/design-hashset",
         "topics": [
           "Array",
@@ -357,7 +318,7 @@
         "id": 13,
         "title": "Pow(x, n)",
         "difficulty": "Medium",
-        "frequency": 87,
+        "frequency": 97,
         "url": "https://leetcode.com/problems/powx-n",
         "topics": [
           "Math",
@@ -368,7 +329,7 @@
         "id": 14,
         "title": "Maximum Subarray",
         "difficulty": "Medium",
-        "frequency": 87,
+        "frequency": 97,
         "url": "https://leetcode.com/problems/maximum-subarray",
         "topics": [
           "Array",
@@ -380,7 +341,7 @@
         "id": 15,
         "title": "Unique Morse Code Words",
         "difficulty": "Easy",
-        "frequency": 87,
+        "frequency": 97,
         "url": "https://leetcode.com/problems/unique-morse-code-words",
         "topics": [
           "Array",
@@ -392,7 +353,7 @@
         "id": 16,
         "title": "Merge Intervals",
         "difficulty": "Medium",
-        "frequency": 87,
+        "frequency": 97,
         "url": "https://leetcode.com/problems/merge-intervals",
         "topics": [
           "Array",
@@ -404,7 +365,7 @@
         "id": 17,
         "title": "Subdomain Visit Count",
         "difficulty": "Medium",
-        "frequency": 87,
+        "frequency": 97,
         "url": "https://leetcode.com/problems/subdomain-visit-count",
         "topics": [
           "Array",
@@ -417,7 +378,7 @@
         "id": 18,
         "title": "Palindrome Pairs",
         "difficulty": "Hard",
-        "frequency": 87,
+        "frequency": 97,
         "url": "https://leetcode.com/problems/palindrome-pairs",
         "topics": [
           "Array",
@@ -431,7 +392,7 @@
         "id": 19,
         "title": "Power of Four",
         "difficulty": "Easy",
-        "frequency": 87,
+        "frequency": 97,
         "url": "https://leetcode.com/problems/power-of-four",
         "topics": [
           "Math",
@@ -443,7 +404,7 @@
         "id": 20,
         "title": "Intersection of Two Arrays",
         "difficulty": "Easy",
-        "frequency": 87,
+        "frequency": 97,
         "url": "https://leetcode.com/problems/intersection-of-two-arrays",
         "topics": [
           "Array",
@@ -457,7 +418,7 @@
         "id": 21,
         "title": "Validate Binary Search Tree",
         "difficulty": "Medium",
-        "frequency": 87,
+        "frequency": 97,
         "url": "https://leetcode.com/problems/validate-binary-search-tree",
         "topics": [
           "Tree",
@@ -470,7 +431,7 @@
         "id": 22,
         "title": "Longest String Chain",
         "difficulty": "Medium",
-        "frequency": 87,
+        "frequency": 97,
         "url": "https://leetcode.com/problems/longest-string-chain",
         "topics": [
           "Array",
@@ -485,7 +446,7 @@
         "id": 23,
         "title": "Search Suggestions System",
         "difficulty": "Medium",
-        "frequency": 87,
+        "frequency": 97,
         "url": "https://leetcode.com/problems/search-suggestions-system",
         "topics": [
           "Array",
@@ -500,7 +461,7 @@
         "id": 24,
         "title": "Binary Tree Maximum Path Sum",
         "difficulty": "Hard",
-        "frequency": 87,
+        "frequency": 97,
         "url": "https://leetcode.com/problems/binary-tree-maximum-path-sum",
         "topics": [
           "Dynamic Programming",
@@ -514,7 +475,7 @@
         "id": 25,
         "title": "All Nodes Distance K in Binary Tree",
         "difficulty": "Medium",
-        "frequency": 87,
+        "frequency": 97,
         "url": "https://leetcode.com/problems/all-nodes-distance-k-in-binary-tree",
         "topics": [
           "Hash Table",
@@ -528,7 +489,7 @@
         "id": 26,
         "title": "Clone Graph",
         "difficulty": "Medium",
-        "frequency": 87,
+        "frequency": 97,
         "url": "https://leetcode.com/problems/clone-graph",
         "topics": [
           "Hash Table",
@@ -541,7 +502,7 @@
         "id": 27,
         "title": "Is Subsequence",
         "difficulty": "Easy",
-        "frequency": 87,
+        "frequency": 97,
         "url": "https://leetcode.com/problems/is-subsequence",
         "topics": [
           "Two Pointers",
@@ -553,7 +514,7 @@
         "id": 28,
         "title": "Copy List with Random Pointer",
         "difficulty": "Medium",
-        "frequency": 87,
+        "frequency": 97,
         "url": "https://leetcode.com/problems/copy-list-with-random-pointer",
         "topics": [
           "Hash Table",
@@ -564,7 +525,7 @@
         "id": 29,
         "title": "Employees Earning More Than Their Managers",
         "difficulty": "Easy",
-        "frequency": 87,
+        "frequency": 97,
         "url": "https://leetcode.com/problems/employees-earning-more-than-their-managers",
         "topics": [
           "Database"
@@ -574,7 +535,7 @@
         "id": 30,
         "title": "Unique Email Addresses",
         "difficulty": "Easy",
-        "frequency": 87,
+        "frequency": 97,
         "url": "https://leetcode.com/problems/unique-email-addresses",
         "topics": [
           "Array",
@@ -586,7 +547,7 @@
         "id": 31,
         "title": "Binary Tree Right Side View",
         "difficulty": "Medium",
-        "frequency": 87,
+        "frequency": 97,
         "url": "https://leetcode.com/problems/binary-tree-right-side-view",
         "topics": [
           "Tree",
@@ -599,7 +560,7 @@
         "id": 32,
         "title": "Verifying an Alien Dictionary",
         "difficulty": "Easy",
-        "frequency": 87,
+        "frequency": 97,
         "url": "https://leetcode.com/problems/verifying-an-alien-dictionary",
         "topics": [
           "Array",
@@ -611,7 +572,7 @@
         "id": 33,
         "title": "Lowest Common Ancestor of a Binary Tree",
         "difficulty": "Medium",
-        "frequency": 87,
+        "frequency": 97,
         "url": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree",
         "topics": [
           "Tree",
@@ -625,7 +586,7 @@
         "id": 34,
         "title": "Shortest Word Distance",
         "difficulty": "Easy",
-        "frequency": 87,
+        "frequency": 97,
         "url": "https://leetcode.com/problems/shortest-word-distance",
         "topics": [
           "Array",
@@ -636,7 +597,7 @@
         "id": 35,
         "title": "K Closest Points to Origin",
         "difficulty": "Medium",
-        "frequency": 87,
+        "frequency": 97,
         "url": "https://leetcode.com/problems/k-closest-points-to-origin",
         "topics": [
           "Array",
@@ -653,7 +614,7 @@
         "id": 36,
         "title": "Invalid Transactions",
         "difficulty": "Medium",
-        "frequency": 87,
+        "frequency": 97,
         "url": "https://leetcode.com/problems/invalid-transactions",
         "topics": [
           "Array",
@@ -666,7 +627,7 @@
         "id": 37,
         "title": "Group Shifted Strings",
         "difficulty": "Medium",
-        "frequency": 87,
+        "frequency": 97,
         "url": "https://leetcode.com/problems/group-shifted-strings",
         "topics": [
           "Array",
@@ -678,7 +639,7 @@
         "id": 38,
         "title": "Rotting Oranges",
         "difficulty": "Medium",
-        "frequency": 87,
+        "frequency": 60,
         "url": "https://leetcode.com/problems/rotting-oranges",
         "topics": [
           "Array",
@@ -690,7 +651,7 @@
         "id": 39,
         "title": "Strong Password Checker",
         "difficulty": "Hard",
-        "frequency": 87,
+        "frequency": 58,
         "url": "https://leetcode.com/problems/strong-password-checker",
         "topics": [
           "String",
@@ -700,32 +661,9 @@
       },
       {
         "id": 40,
-        "title": "Subsets",
-        "difficulty": "Medium",
-        "frequency": 70,
-        "url": "https://leetcode.com/problems/subsets",
-        "topics": [
-          "Array",
-          "Backtracking",
-          "Bit Manipulation"
-        ]
-      },
-      {
-        "id": 41,
-        "title": "Escape The Ghosts",
-        "difficulty": "Medium",
-        "frequency": 70,
-        "url": "https://leetcode.com/problems/escape-the-ghosts",
-        "topics": [
-          "Array",
-          "Math"
-        ]
-      },
-      {
-        "id": 42,
         "title": "As Far from Land as Possible",
         "difficulty": "Medium",
-        "frequency": 70,
+        "frequency": 48,
         "url": "https://leetcode.com/problems/as-far-from-land-as-possible",
         "topics": [
           "Array",
@@ -735,87 +673,21 @@
         ]
       },
       {
-        "id": 43,
-        "title": "Integer to Roman",
+        "id": 41,
+        "title": "Escape The Ghosts",
         "difficulty": "Medium",
-        "frequency": 62,
-        "url": "https://leetcode.com/problems/integer-to-roman",
-        "topics": [
-          "Hash Table",
-          "Math",
-          "String"
-        ]
-      },
-      {
-        "id": 44,
-        "title": "Decode String",
-        "difficulty": "Medium",
-        "frequency": 62,
-        "url": "https://leetcode.com/problems/decode-string",
-        "topics": [
-          "String",
-          "Stack",
-          "Recursion"
-        ]
-      },
-      {
-        "id": 45,
-        "title": "Word Search II",
-        "difficulty": "Hard",
-        "frequency": 52,
-        "url": "https://leetcode.com/problems/word-search-ii",
+        "frequency": 43,
+        "url": "https://leetcode.com/problems/escape-the-ghosts",
         "topics": [
           "Array",
-          "String",
-          "Backtracking",
-          "Trie",
-          "Matrix"
+          "Math"
         ]
       },
       {
-        "id": 46,
-        "title": "Roman to Integer",
-        "difficulty": "Easy",
-        "frequency": 52,
-        "url": "https://leetcode.com/problems/roman-to-integer",
-        "topics": [
-          "Hash Table",
-          "Math",
-          "String"
-        ]
-      },
-      {
-        "id": 47,
-        "title": "Valid Parentheses",
-        "difficulty": "Easy",
-        "frequency": 52,
-        "url": "https://leetcode.com/problems/valid-parentheses",
-        "topics": [
-          "String",
-          "Stack",
-          "Bracket Sequences"
-        ]
-      },
-      {
-        "id": 48,
-        "title": "Lowest Common Ancestor of a Binary Tree III",
-        "difficulty": "Medium",
-        "frequency": 52,
-        "url": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree-iii",
-        "topics": [
-          "Hash Table",
-          "Two Pointers",
-          "Tree",
-          "Binary Tree",
-          "Binary Lifting",
-          "Lowest Common Ancestor"
-        ]
-      },
-      {
-        "id": 49,
+        "id": 42,
         "title": "Shortest Distance from All Buildings",
         "difficulty": "Hard",
-        "frequency": 52,
+        "frequency": 29,
         "url": "https://leetcode.com/problems/shortest-distance-from-all-buildings",
         "topics": [
           "Array",
@@ -824,27 +696,77 @@
         ]
       },
       {
-        "id": 50,
-        "title": "Fibonacci Number",
-        "difficulty": "Easy",
-        "frequency": 52,
-        "url": "https://leetcode.com/problems/fibonacci-number",
-        "topics": [
-          "Math",
-          "Dynamic Programming",
-          "Recursion",
-          "Memoization"
-        ]
-      },
-      {
-        "id": 51,
+        "id": 43,
         "title": "Two Sum",
         "difficulty": "Easy",
-        "frequency": 52,
+        "frequency": 27,
         "url": "https://leetcode.com/problems/two-sum",
         "topics": [
           "Array",
           "Hash Table"
+        ]
+      },
+      {
+        "id": 44,
+        "title": "Valid Parentheses",
+        "difficulty": "Easy",
+        "frequency": 24,
+        "url": "https://leetcode.com/problems/valid-parentheses",
+        "topics": [
+          "String",
+          "Stack",
+          "Bracket Sequences"
+        ]
+      },
+      {
+        "id": 45,
+        "title": "Subsets",
+        "difficulty": "Medium",
+        "frequency": 23,
+        "url": "https://leetcode.com/problems/subsets",
+        "topics": [
+          "Array",
+          "Backtracking",
+          "Bit Manipulation"
+        ]
+      },
+      {
+        "id": 46,
+        "title": "Decode String",
+        "difficulty": "Medium",
+        "frequency": 20,
+        "url": "https://leetcode.com/problems/decode-string",
+        "topics": [
+          "String",
+          "Stack",
+          "Recursion"
+        ]
+      },
+      {
+        "id": 47,
+        "title": "Integer to Roman",
+        "difficulty": "Medium",
+        "frequency": 16,
+        "url": "https://leetcode.com/problems/integer-to-roman",
+        "topics": [
+          "Hash Table",
+          "Math",
+          "String"
+        ]
+      },
+      {
+        "id": 48,
+        "title": "Lowest Common Ancestor of a Binary Tree III",
+        "difficulty": "Medium",
+        "frequency": 12,
+        "url": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree-iii",
+        "topics": [
+          "Hash Table",
+          "Two Pointers",
+          "Tree",
+          "Binary Tree",
+          "Binary Lifting",
+          "Lowest Common Ancestor"
         ]
       }
     ]

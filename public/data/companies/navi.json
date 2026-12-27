@@ -2,28 +2,54 @@
   "name": "Navi",
   "slug": "Navi",
   "dataKey": "navi",
-  "updatedAt": "2026-12-20T02:54:41.682Z",
+  "updatedAt": "2026-12-27T03:32:35.033Z",
   "problems": {
     "1. Thirty Days.csv": [],
-    "2. Three Months.csv": [],
-    "3. Six Months.csv": [],
-    "4. More Than Six Months.csv": [
+    "2. Three Months.csv": [
       {
         "id": 1,
-        "title": "Trapping Rain Water",
-        "difficulty": "Hard",
+        "title": "Jump Game II",
+        "difficulty": "Medium",
         "frequency": 100,
-        "url": "https://leetcode.com/problems/trapping-rain-water",
+        "url": "https://leetcode.com/problems/jump-game-ii",
         "topics": [
           "Array",
-          "Two Pointers",
           "Dynamic Programming",
-          "Stack",
-          "Monotonic Stack"
+          "Greedy"
+        ]
+      }
+    ],
+    "3. Six Months.csv": [
+      {
+        "id": 1,
+        "title": "Jump Game II",
+        "difficulty": "Medium",
+        "frequency": 100,
+        "url": "https://leetcode.com/problems/jump-game-ii",
+        "topics": [
+          "Array",
+          "Dynamic Programming",
+          "Greedy"
         ]
       },
       {
         "id": 2,
+        "title": "Ones and Zeroes",
+        "difficulty": "Medium",
+        "frequency": 81,
+        "url": "https://leetcode.com/problems/ones-and-zeroes",
+        "topics": [
+          "Array",
+          "String",
+          "Dynamic Programming",
+          "Knapsack Problem",
+          "0-1 Knapsack"
+        ]
+      }
+    ],
+    "4. More Than Six Months.csv": [
+      {
+        "id": 1,
         "title": "Jump Game",
         "difficulty": "Medium",
         "frequency": 100,
@@ -32,6 +58,20 @@
           "Array",
           "Dynamic Programming",
           "Greedy"
+        ]
+      },
+      {
+        "id": 2,
+        "title": "Trapping Rain Water",
+        "difficulty": "Hard",
+        "frequency": 69,
+        "url": "https://leetcode.com/problems/trapping-rain-water",
+        "topics": [
+          "Array",
+          "Two Pointers",
+          "Dynamic Programming",
+          "Stack",
+          "Monotonic Stack"
         ]
       }
     ],
@@ -52,10 +92,10 @@
       },
       {
         "id": 2,
-        "title": "Jump Game",
+        "title": "Jump Game II",
         "difficulty": "Medium",
-        "frequency": 79,
-        "url": "https://leetcode.com/problems/jump-game",
+        "frequency": 82,
+        "url": "https://leetcode.com/problems/jump-game-ii",
         "topics": [
           "Array",
           "Dynamic Programming",
@@ -64,9 +104,62 @@
       },
       {
         "id": 3,
+        "title": "Ones and Zeroes",
+        "difficulty": "Medium",
+        "frequency": 65,
+        "url": "https://leetcode.com/problems/ones-and-zeroes",
+        "topics": [
+          "Array",
+          "String",
+          "Dynamic Programming",
+          "Knapsack Problem",
+          "0-1 Knapsack"
+        ]
+      },
+      {
+        "id": 4,
+        "title": "Diagonal Traverse",
+        "difficulty": "Medium",
+        "frequency": 62,
+        "url": "https://leetcode.com/problems/diagonal-traverse",
+        "topics": [
+          "Array",
+          "Matrix",
+          "Simulation"
+        ]
+      },
+      {
+        "id": 5,
+        "title": "Find K Closest Elements",
+        "difficulty": "Medium",
+        "frequency": 59,
+        "url": "https://leetcode.com/problems/find-k-closest-elements",
+        "topics": [
+          "Array",
+          "Two Pointers",
+          "Binary Search",
+          "Sliding Window",
+          "Sorting",
+          "Heap (Priority Queue)"
+        ]
+      },
+      {
+        "id": 6,
+        "title": "Jump Game",
+        "difficulty": "Medium",
+        "frequency": 58,
+        "url": "https://leetcode.com/problems/jump-game",
+        "topics": [
+          "Array",
+          "Dynamic Programming",
+          "Greedy"
+        ]
+      },
+      {
+        "id": 7,
         "title": "Trapping Rain Water",
         "difficulty": "Hard",
-        "frequency": 70,
+        "frequency": 36,
         "url": "https://leetcode.com/problems/trapping-rain-water",
         "topics": [
           "Array",

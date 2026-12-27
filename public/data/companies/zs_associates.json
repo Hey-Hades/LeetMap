@@ -2,7 +2,7 @@
   "name": "ZS Associates",
   "slug": "ZS Associates",
   "dataKey": "zs_associates",
-  "updatedAt": "2026-12-20T02:54:41.729Z",
+  "updatedAt": "2026-12-27T03:32:35.141Z",
   "problems": {
     "1. Thirty Days.csv": [],
     "2. Three Months.csv": [],
@@ -10,16 +10,32 @@
     "4. More Than Six Months.csv": [
       {
         "id": 1,
-        "title": "Second Highest Salary",
+        "title": "Sum of Subarray Minimums",
         "difficulty": "Medium",
         "frequency": 100,
-        "url": "https://leetcode.com/problems/second-highest-salary",
+        "url": "https://leetcode.com/problems/sum-of-subarray-minimums",
         "topics": [
-          "Database"
+          "Array",
+          "Dynamic Programming",
+          "Stack",
+          "Monotonic Stack"
         ]
       },
       {
         "id": 2,
+        "title": "Longest Palindromic Substring",
+        "difficulty": "Medium",
+        "frequency": 93,
+        "url": "https://leetcode.com/problems/longest-palindromic-substring",
+        "topics": [
+          "Two Pointers",
+          "String",
+          "Dynamic Programming",
+          "Manacher"
+        ]
+      },
+      {
+        "id": 3,
         "title": "Product of Array Except Self",
         "difficulty": "Medium",
         "frequency": 89,
@@ -30,38 +46,32 @@
         ]
       },
       {
-        "id": 3,
-        "title": "Longest Palindromic Substring",
-        "difficulty": "Medium",
-        "frequency": 89,
-        "url": "https://leetcode.com/problems/longest-palindromic-substring",
-        "topics": [
-          "Two Pointers",
-          "String",
-          "Dynamic Programming",
-          "Manacher"
-        ]
-      },
-      {
         "id": 4,
-        "title": "Sum of Subarray Minimums",
+        "title": "Second Highest Salary",
         "difficulty": "Medium",
-        "frequency": 89,
-        "url": "https://leetcode.com/problems/sum-of-subarray-minimums",
+        "frequency": 79,
+        "url": "https://leetcode.com/problems/second-highest-salary",
         "topics": [
-          "Array",
-          "Dynamic Programming",
-          "Stack",
-          "Monotonic Stack"
+          "Database"
         ]
       }
     ],
     "5. All.csv": [
       {
         "id": 1,
+        "title": "Department Top Three Salaries",
+        "difficulty": "Hard",
+        "frequency": 100,
+        "url": "https://leetcode.com/problems/department-top-three-salaries",
+        "topics": [
+          "Database"
+        ]
+      },
+      {
+        "id": 2,
         "title": "Product of Array Except Self",
         "difficulty": "Medium",
-        "frequency": 100,
+        "frequency": 98,
         "url": "https://leetcode.com/problems/product-of-array-except-self",
         "topics": [
           "Array",
@@ -69,33 +79,10 @@
         ]
       },
       {
-        "id": 2,
-        "title": "Second Highest Salary",
-        "difficulty": "Medium",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/second-highest-salary",
-        "topics": [
-          "Database"
-        ]
-      },
-      {
         "id": 3,
-        "title": "Longest Palindromic Substring",
-        "difficulty": "Medium",
-        "frequency": 88,
-        "url": "https://leetcode.com/problems/longest-palindromic-substring",
-        "topics": [
-          "Two Pointers",
-          "String",
-          "Dynamic Programming",
-          "Manacher"
-        ]
-      },
-      {
-        "id": 4,
         "title": "Sum of Subarray Minimums",
         "difficulty": "Medium",
-        "frequency": 88,
+        "frequency": 85,
         "url": "https://leetcode.com/problems/sum-of-subarray-minimums",
         "topics": [
           "Array",
@@ -105,11 +92,34 @@
         ]
       },
       {
+        "id": 4,
+        "title": "Delete Duplicate Emails",
+        "difficulty": "Easy",
+        "frequency": 79,
+        "url": "https://leetcode.com/problems/delete-duplicate-emails",
+        "topics": [
+          "Database"
+        ]
+      },
+      {
         "id": 5,
-        "title": "Department Top Three Salaries",
-        "difficulty": "Hard",
-        "frequency": 88,
-        "url": "https://leetcode.com/problems/department-top-three-salaries",
+        "title": "Longest Palindromic Substring",
+        "difficulty": "Medium",
+        "frequency": 78,
+        "url": "https://leetcode.com/problems/longest-palindromic-substring",
+        "topics": [
+          "Two Pointers",
+          "String",
+          "Dynamic Programming",
+          "Manacher"
+        ]
+      },
+      {
+        "id": 6,
+        "title": "Second Highest Salary",
+        "difficulty": "Medium",
+        "frequency": 65,
+        "url": "https://leetcode.com/problems/second-highest-salary",
         "topics": [
           "Database"
         ]

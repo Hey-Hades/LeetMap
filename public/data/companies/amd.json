@@ -2,11 +2,39 @@
   "name": "AMD",
   "slug": "AMD",
   "dataKey": "amd",
-  "updatedAt": "2026-12-20T02:54:41.502Z",
+  "updatedAt": "2026-12-27T03:32:34.752Z",
   "problems": {
     "1. Thirty Days.csv": [],
-    "2. Three Months.csv": [],
-    "3. Six Months.csv": [],
+    "2. Three Months.csv": [
+      {
+        "id": 1,
+        "title": "LRU Cache",
+        "difficulty": "Medium",
+        "frequency": 100,
+        "url": "https://leetcode.com/problems/lru-cache",
+        "topics": [
+          "Hash Table",
+          "Linked List",
+          "Design",
+          "Doubly-Linked List"
+        ]
+      }
+    ],
+    "3. Six Months.csv": [
+      {
+        "id": 1,
+        "title": "LRU Cache",
+        "difficulty": "Medium",
+        "frequency": 100,
+        "url": "https://leetcode.com/problems/lru-cache",
+        "topics": [
+          "Hash Table",
+          "Linked List",
+          "Design",
+          "Doubly-Linked List"
+        ]
+      }
+    ],
     "4. More Than Six Months.csv": [
       {
         "id": 1,
@@ -22,32 +50,34 @@
       },
       {
         "id": 2,
-        "title": "Spiral Matrix",
-        "difficulty": "Medium",
-        "frequency": 82,
-        "url": "https://leetcode.com/problems/spiral-matrix",
+        "title": "Palindrome Linked List",
+        "difficulty": "Easy",
+        "frequency": 94,
+        "url": "https://leetcode.com/problems/palindrome-linked-list",
         "topics": [
-          "Array",
-          "Matrix",
-          "Simulation"
+          "Linked List",
+          "Two Pointers",
+          "Stack",
+          "Recursion"
         ]
       },
       {
         "id": 3,
-        "title": "Two Sum",
-        "difficulty": "Easy",
-        "frequency": 82,
-        "url": "https://leetcode.com/problems/two-sum",
+        "title": "Subarray Sum Equals K",
+        "difficulty": "Medium",
+        "frequency": 89,
+        "url": "https://leetcode.com/problems/subarray-sum-equals-k",
         "topics": [
           "Array",
-          "Hash Table"
+          "Hash Table",
+          "Prefix Sum"
         ]
       },
       {
         "id": 4,
         "title": "Number of Islands",
         "difficulty": "Medium",
-        "frequency": 82,
+        "frequency": 89,
         "url": "https://leetcode.com/problems/number-of-islands",
         "topics": [
           "Array",
@@ -59,101 +89,9 @@
       },
       {
         "id": 5,
-        "title": "Subarray Sum Equals K",
-        "difficulty": "Medium",
-        "frequency": 72,
-        "url": "https://leetcode.com/problems/subarray-sum-equals-k",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "Prefix Sum"
-        ]
-      },
-      {
-        "id": 6,
-        "title": "Merge Intervals",
-        "difficulty": "Medium",
-        "frequency": 72,
-        "url": "https://leetcode.com/problems/merge-intervals",
-        "topics": [
-          "Array",
-          "Sorting",
-          "Quicksort"
-        ]
-      },
-      {
-        "id": 7,
-        "title": "Palindrome Number",
-        "difficulty": "Easy",
-        "frequency": 72,
-        "url": "https://leetcode.com/problems/palindrome-number",
-        "topics": [
-          "Math"
-        ]
-      },
-      {
-        "id": 8,
-        "title": "Merge Sorted Array",
-        "difficulty": "Easy",
-        "frequency": 72,
-        "url": "https://leetcode.com/problems/merge-sorted-array",
-        "topics": [
-          "Array",
-          "Two Pointers",
-          "Sorting"
-        ]
-      },
-      {
-        "id": 9,
-        "title": "3Sum",
-        "difficulty": "Medium",
-        "frequency": 72,
-        "url": "https://leetcode.com/problems/3sum",
-        "topics": [
-          "Array",
-          "Two Pointers",
-          "Sorting"
-        ]
-      },
-      {
-        "id": 10,
-        "title": "Middle of the Linked List",
-        "difficulty": "Easy",
-        "frequency": 72,
-        "url": "https://leetcode.com/problems/middle-of-the-linked-list",
-        "topics": [
-          "Linked List",
-          "Two Pointers"
-        ]
-      },
-      {
-        "id": 11,
-        "title": "Move Zeroes",
-        "difficulty": "Easy",
-        "frequency": 72,
-        "url": "https://leetcode.com/problems/move-zeroes",
-        "topics": [
-          "Array",
-          "Two Pointers"
-        ]
-      },
-      {
-        "id": 12,
-        "title": "Integer to Roman",
-        "difficulty": "Medium",
-        "frequency": 72,
-        "url": "https://leetcode.com/problems/integer-to-roman",
-        "topics": [
-          "Hash Table",
-          "Math",
-          "String"
-        ]
-      },
-      {
-        "id": 13,
         "title": "Top K Frequent Elements",
         "difficulty": "Medium",
-        "frequency": 72,
+        "frequency": 88,
         "url": "https://leetcode.com/problems/top-k-frequent-elements",
         "topics": [
           "Array",
@@ -167,10 +105,46 @@
         ]
       },
       {
-        "id": 14,
+        "id": 6,
+        "title": "Merge Sorted Array",
+        "difficulty": "Easy",
+        "frequency": 86,
+        "url": "https://leetcode.com/problems/merge-sorted-array",
+        "topics": [
+          "Array",
+          "Two Pointers",
+          "Sorting"
+        ]
+      },
+      {
+        "id": 7,
+        "title": "Merge Intervals",
+        "difficulty": "Medium",
+        "frequency": 83,
+        "url": "https://leetcode.com/problems/merge-intervals",
+        "topics": [
+          "Array",
+          "Sorting",
+          "Quicksort"
+        ]
+      },
+      {
+        "id": 8,
+        "title": "Integer to Roman",
+        "difficulty": "Medium",
+        "frequency": 82,
+        "url": "https://leetcode.com/problems/integer-to-roman",
+        "topics": [
+          "Hash Table",
+          "Math",
+          "String"
+        ]
+      },
+      {
+        "id": 9,
         "title": "Climbing Stairs",
         "difficulty": "Easy",
-        "frequency": 72,
+        "frequency": 73,
         "url": "https://leetcode.com/problems/climbing-stairs",
         "topics": [
           "Math",
@@ -179,16 +153,47 @@
         ]
       },
       {
-        "id": 15,
-        "title": "Palindrome Linked List",
-        "difficulty": "Easy",
-        "frequency": 72,
-        "url": "https://leetcode.com/problems/palindrome-linked-list",
+        "id": 10,
+        "title": "Spiral Matrix",
+        "difficulty": "Medium",
+        "frequency": 64,
+        "url": "https://leetcode.com/problems/spiral-matrix",
         "topics": [
-          "Linked List",
-          "Two Pointers",
-          "Stack",
-          "Recursion"
+          "Array",
+          "Matrix",
+          "Simulation"
+        ]
+      },
+      {
+        "id": 11,
+        "title": "Palindrome Number",
+        "difficulty": "Easy",
+        "frequency": 55,
+        "url": "https://leetcode.com/problems/palindrome-number",
+        "topics": [
+          "Math"
+        ]
+      },
+      {
+        "id": 12,
+        "title": "Move Zeroes",
+        "difficulty": "Easy",
+        "frequency": 49,
+        "url": "https://leetcode.com/problems/move-zeroes",
+        "topics": [
+          "Array",
+          "Two Pointers"
+        ]
+      },
+      {
+        "id": 13,
+        "title": "Two Sum",
+        "difficulty": "Easy",
+        "frequency": 34,
+        "url": "https://leetcode.com/problems/two-sum",
+        "topics": [
+          "Array",
+          "Hash Table"
         ]
       }
     ],
@@ -207,32 +212,68 @@
       },
       {
         "id": 2,
-        "title": "Spiral Matrix",
+        "title": "LRU Cache",
         "difficulty": "Medium",
-        "frequency": 79,
-        "url": "https://leetcode.com/problems/spiral-matrix",
+        "frequency": 95,
+        "url": "https://leetcode.com/problems/lru-cache",
         "topics": [
-          "Array",
-          "Matrix",
-          "Simulation"
+          "Hash Table",
+          "Linked List",
+          "Design",
+          "Doubly-Linked List"
         ]
       },
       {
         "id": 3,
-        "title": "Two Sum",
-        "difficulty": "Easy",
-        "frequency": 79,
-        "url": "https://leetcode.com/problems/two-sum",
+        "title": "Min Stack",
+        "difficulty": "Medium",
+        "frequency": 86,
+        "url": "https://leetcode.com/problems/min-stack",
         "topics": [
-          "Array",
-          "Hash Table"
+          "Stack",
+          "Design"
         ]
       },
       {
         "id": 4,
+        "title": "Valid Parentheses",
+        "difficulty": "Easy",
+        "frequency": 84,
+        "url": "https://leetcode.com/problems/valid-parentheses",
+        "topics": [
+          "String",
+          "Stack",
+          "Bracket Sequences"
+        ]
+      },
+      {
+        "id": 5,
+        "title": "Binary Gap",
+        "difficulty": "Easy",
+        "frequency": 81,
+        "url": "https://leetcode.com/problems/binary-gap",
+        "topics": [
+          "Bit Manipulation"
+        ]
+      },
+      {
+        "id": 6,
+        "title": "Palindrome Linked List",
+        "difficulty": "Easy",
+        "frequency": 79,
+        "url": "https://leetcode.com/problems/palindrome-linked-list",
+        "topics": [
+          "Linked List",
+          "Two Pointers",
+          "Stack",
+          "Recursion"
+        ]
+      },
+      {
+        "id": 7,
         "title": "Subarray Sum Equals K",
         "difficulty": "Medium",
-        "frequency": 79,
+        "frequency": 74,
         "url": "https://leetcode.com/problems/subarray-sum-equals-k",
         "topics": [
           "Array",
@@ -241,10 +282,10 @@
         ]
       },
       {
-        "id": 5,
+        "id": 8,
         "title": "Number of Islands",
         "difficulty": "Medium",
-        "frequency": 79,
+        "frequency": 74,
         "url": "https://leetcode.com/problems/number-of-islands",
         "topics": [
           "Array",
@@ -255,55 +296,10 @@
         ]
       },
       {
-        "id": 6,
-        "title": "Merge Intervals",
-        "difficulty": "Medium",
-        "frequency": 69,
-        "url": "https://leetcode.com/problems/merge-intervals",
-        "topics": [
-          "Array",
-          "Sorting",
-          "Quicksort"
-        ]
-      },
-      {
-        "id": 7,
-        "title": "Palindrome Number",
-        "difficulty": "Easy",
-        "frequency": 69,
-        "url": "https://leetcode.com/problems/palindrome-number",
-        "topics": [
-          "Math"
-        ]
-      },
-      {
-        "id": 8,
-        "title": "Merge Sorted Array",
-        "difficulty": "Easy",
-        "frequency": 69,
-        "url": "https://leetcode.com/problems/merge-sorted-array",
-        "topics": [
-          "Array",
-          "Two Pointers",
-          "Sorting"
-        ]
-      },
-      {
         "id": 9,
-        "title": "Move Zeroes",
-        "difficulty": "Easy",
-        "frequency": 69,
-        "url": "https://leetcode.com/problems/move-zeroes",
-        "topics": [
-          "Array",
-          "Two Pointers"
-        ]
-      },
-      {
-        "id": 10,
         "title": "Top K Frequent Elements",
         "difficulty": "Medium",
-        "frequency": 69,
+        "frequency": 74,
         "url": "https://leetcode.com/problems/top-k-frequent-elements",
         "topics": [
           "Array",
@@ -317,10 +313,45 @@
         ]
       },
       {
+        "id": 10,
+        "title": "Move Zeroes",
+        "difficulty": "Easy",
+        "frequency": 72,
+        "url": "https://leetcode.com/problems/move-zeroes",
+        "topics": [
+          "Array",
+          "Two Pointers"
+        ]
+      },
+      {
         "id": 11,
-        "title": "Integer to Roman",
+        "title": "Merge Sorted Array",
+        "difficulty": "Easy",
+        "frequency": 72,
+        "url": "https://leetcode.com/problems/merge-sorted-array",
+        "topics": [
+          "Array",
+          "Two Pointers",
+          "Sorting"
+        ]
+      },
+      {
+        "id": 12,
+        "title": "Merge Intervals",
         "difficulty": "Medium",
         "frequency": 69,
+        "url": "https://leetcode.com/problems/merge-intervals",
+        "topics": [
+          "Array",
+          "Sorting",
+          "Quicksort"
+        ]
+      },
+      {
+        "id": 13,
+        "title": "Integer to Roman",
+        "difficulty": "Medium",
+        "frequency": 68,
         "url": "https://leetcode.com/problems/integer-to-roman",
         "topics": [
           "Hash Table",
@@ -329,23 +360,10 @@
         ]
       },
       {
-        "id": 12,
-        "title": "Palindrome Linked List",
-        "difficulty": "Easy",
-        "frequency": 69,
-        "url": "https://leetcode.com/problems/palindrome-linked-list",
-        "topics": [
-          "Linked List",
-          "Two Pointers",
-          "Stack",
-          "Recursion"
-        ]
-      },
-      {
-        "id": 13,
+        "id": 14,
         "title": "Climbing Stairs",
         "difficulty": "Easy",
-        "frequency": 69,
+        "frequency": 60,
         "url": "https://leetcode.com/problems/climbing-stairs",
         "topics": [
           "Math",
@@ -354,49 +372,36 @@
         ]
       },
       {
-        "id": 14,
-        "title": "3Sum",
+        "id": 15,
+        "title": "Spiral Matrix",
         "difficulty": "Medium",
-        "frequency": 69,
-        "url": "https://leetcode.com/problems/3sum",
+        "frequency": 53,
+        "url": "https://leetcode.com/problems/spiral-matrix",
         "topics": [
           "Array",
-          "Two Pointers",
-          "Sorting"
-        ]
-      },
-      {
-        "id": 15,
-        "title": "Middle of the Linked List",
-        "difficulty": "Easy",
-        "frequency": 69,
-        "url": "https://leetcode.com/problems/middle-of-the-linked-list",
-        "topics": [
-          "Linked List",
-          "Two Pointers"
+          "Matrix",
+          "Simulation"
         ]
       },
       {
         "id": 16,
-        "title": "Min Stack",
-        "difficulty": "Medium",
-        "frequency": 69,
-        "url": "https://leetcode.com/problems/min-stack",
+        "title": "Palindrome Number",
+        "difficulty": "Easy",
+        "frequency": 45,
+        "url": "https://leetcode.com/problems/palindrome-number",
         "topics": [
-          "Stack",
-          "Design"
+          "Math"
         ]
       },
       {
         "id": 17,
-        "title": "Valid Parentheses",
+        "title": "Two Sum",
         "difficulty": "Easy",
-        "frequency": 69,
-        "url": "https://leetcode.com/problems/valid-parentheses",
+        "frequency": 27,
+        "url": "https://leetcode.com/problems/two-sum",
         "topics": [
-          "String",
-          "Stack",
-          "Bracket Sequences"
+          "Array",
+          "Hash Table"
         ]
       }
     ]

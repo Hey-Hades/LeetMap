@@ -2,7 +2,7 @@
   "name": "Nykaa",
   "slug": "Nykaa",
   "dataKey": "nykaa",
-  "updatedAt": "2026-12-20T02:54:41.685Z",
+  "updatedAt": "2026-12-27T03:32:35.041Z",
   "problems": {
     "1. Thirty Days.csv": [],
     "2. Three Months.csv": [],
@@ -10,22 +10,21 @@
     "4. More Than Six Months.csv": [
       {
         "id": 1,
-        "title": "Largest Number",
+        "title": "Set Matrix Zeroes",
         "difficulty": "Medium",
         "frequency": 100,
-        "url": "https://leetcode.com/problems/largest-number",
+        "url": "https://leetcode.com/problems/set-matrix-zeroes",
         "topics": [
           "Array",
-          "String",
-          "Greedy",
-          "Sorting"
+          "Hash Table",
+          "Matrix"
         ]
       },
       {
         "id": 2,
         "title": "Longest Valid Parentheses",
         "difficulty": "Hard",
-        "frequency": 100,
+        "frequency": 97,
         "url": "https://leetcode.com/problems/longest-valid-parentheses",
         "topics": [
           "String",
@@ -38,7 +37,7 @@
         "id": 3,
         "title": "Reverse Words in a String",
         "difficulty": "Medium",
-        "frequency": 89,
+        "frequency": 86,
         "url": "https://leetcode.com/problems/reverse-words-in-a-string",
         "topics": [
           "Two Pointers",
@@ -47,36 +46,49 @@
       },
       {
         "id": 4,
-        "title": "Set Matrix Zeroes",
+        "title": "Largest Number",
         "difficulty": "Medium",
-        "frequency": 89,
-        "url": "https://leetcode.com/problems/set-matrix-zeroes",
+        "frequency": 81,
+        "url": "https://leetcode.com/problems/largest-number",
         "topics": [
           "Array",
-          "Hash Table",
-          "Matrix"
+          "String",
+          "Greedy",
+          "Sorting"
         ]
       }
     ],
     "5. All.csv": [
       {
         "id": 1,
-        "title": "Largest Number",
+        "title": "Max Consecutive Ones III",
         "difficulty": "Medium",
         "frequency": 100,
-        "url": "https://leetcode.com/problems/largest-number",
+        "url": "https://leetcode.com/problems/max-consecutive-ones-iii",
         "topics": [
           "Array",
-          "String",
-          "Greedy",
-          "Sorting"
+          "Binary Search",
+          "Sliding Window",
+          "Prefix Sum"
         ]
       },
       {
         "id": 2,
+        "title": "Set Matrix Zeroes",
+        "difficulty": "Medium",
+        "frequency": 91,
+        "url": "https://leetcode.com/problems/set-matrix-zeroes",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "Matrix"
+        ]
+      },
+      {
+        "id": 3,
         "title": "Longest Valid Parentheses",
         "difficulty": "Hard",
-        "frequency": 100,
+        "frequency": 89,
         "url": "https://leetcode.com/problems/longest-valid-parentheses",
         "topics": [
           "String",
@@ -86,26 +98,27 @@
         ]
       },
       {
-        "id": 3,
-        "title": "Set Matrix Zeroes",
-        "difficulty": "Medium",
-        "frequency": 89,
-        "url": "https://leetcode.com/problems/set-matrix-zeroes",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "Matrix"
-        ]
-      },
-      {
         "id": 4,
         "title": "Reverse Words in a String",
         "difficulty": "Medium",
-        "frequency": 89,
+        "frequency": 78,
         "url": "https://leetcode.com/problems/reverse-words-in-a-string",
         "topics": [
           "Two Pointers",
           "String"
+        ]
+      },
+      {
+        "id": 5,
+        "title": "Largest Number",
+        "difficulty": "Medium",
+        "frequency": 73,
+        "url": "https://leetcode.com/problems/largest-number",
+        "topics": [
+          "Array",
+          "String",
+          "Greedy",
+          "Sorting"
         ]
       }
     ]

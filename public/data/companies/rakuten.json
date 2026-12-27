@@ -2,23 +2,22 @@
   "name": "Rakuten",
   "slug": "Rakuten",
   "dataKey": "rakuten",
-  "updatedAt": "2026-12-20T02:54:41.698Z",
+  "updatedAt": "2026-12-27T03:32:35.071Z",
   "problems": {
     "1. Thirty Days.csv": [],
     "2. Three Months.csv": [],
     "3. Six Months.csv": [
       {
         "id": 1,
-        "title": "Trapping Rain Water",
-        "difficulty": "Hard",
+        "title": "LRU Cache",
+        "difficulty": "Medium",
         "frequency": 100,
-        "url": "https://leetcode.com/problems/trapping-rain-water",
+        "url": "https://leetcode.com/problems/lru-cache",
         "topics": [
-          "Array",
-          "Two Pointers",
-          "Dynamic Programming",
-          "Stack",
-          "Monotonic Stack"
+          "Hash Table",
+          "Linked List",
+          "Design",
+          "Doubly-Linked List"
         ]
       }
     ],
@@ -36,41 +35,6 @@
       },
       {
         "id": 2,
-        "title": "Rotate Image",
-        "difficulty": "Medium",
-        "frequency": 88,
-        "url": "https://leetcode.com/problems/rotate-image",
-        "topics": [
-          "Array",
-          "Math",
-          "Matrix"
-        ]
-      },
-      {
-        "id": 3,
-        "title": "String Compression",
-        "difficulty": "Medium",
-        "frequency": 88,
-        "url": "https://leetcode.com/problems/string-compression",
-        "topics": [
-          "Two Pointers",
-          "String"
-        ]
-      },
-      {
-        "id": 4,
-        "title": "Rotting Oranges",
-        "difficulty": "Medium",
-        "frequency": 88,
-        "url": "https://leetcode.com/problems/rotting-oranges",
-        "topics": [
-          "Array",
-          "Breadth-First Search",
-          "Matrix"
-        ]
-      },
-      {
-        "id": 5,
         "title": "Climbing Stairs",
         "difficulty": "Easy",
         "frequency": 88,
@@ -80,25 +44,76 @@
           "Dynamic Programming",
           "Memoization"
         ]
+      },
+      {
+        "id": 3,
+        "title": "Trapping Rain Water",
+        "difficulty": "Hard",
+        "frequency": 85,
+        "url": "https://leetcode.com/problems/trapping-rain-water",
+        "topics": [
+          "Array",
+          "Two Pointers",
+          "Dynamic Programming",
+          "Stack",
+          "Monotonic Stack"
+        ]
+      },
+      {
+        "id": 4,
+        "title": "Rotting Oranges",
+        "difficulty": "Medium",
+        "frequency": 81,
+        "url": "https://leetcode.com/problems/rotting-oranges",
+        "topics": [
+          "Array",
+          "Breadth-First Search",
+          "Matrix"
+        ]
+      },
+      {
+        "id": 5,
+        "title": "String Compression",
+        "difficulty": "Medium",
+        "frequency": 81,
+        "url": "https://leetcode.com/problems/string-compression",
+        "topics": [
+          "Two Pointers",
+          "String"
+        ]
+      },
+      {
+        "id": 6,
+        "title": "Rotate Image",
+        "difficulty": "Medium",
+        "frequency": 67,
+        "url": "https://leetcode.com/problems/rotate-image",
+        "topics": [
+          "Array",
+          "Math",
+          "Matrix"
+        ]
       }
     ],
     "5. All.csv": [
       {
         "id": 1,
-        "title": "Combination Sum II",
+        "title": "LRU Cache",
         "difficulty": "Medium",
         "frequency": 100,
-        "url": "https://leetcode.com/problems/combination-sum-ii",
+        "url": "https://leetcode.com/problems/lru-cache",
         "topics": [
-          "Array",
-          "Backtracking"
+          "Hash Table",
+          "Linked List",
+          "Design",
+          "Doubly-Linked List"
         ]
       },
       {
         "id": 2,
         "title": "Trapping Rain Water",
         "difficulty": "Hard",
-        "frequency": 100,
+        "frequency": 90,
         "url": "https://leetcode.com/problems/trapping-rain-water",
         "topics": [
           "Array",
@@ -110,45 +125,44 @@
       },
       {
         "id": 3,
-        "title": "LRU Cache",
+        "title": "Combination Sum II",
         "difficulty": "Medium",
         "frequency": 88,
-        "url": "https://leetcode.com/problems/lru-cache",
+        "url": "https://leetcode.com/problems/combination-sum-ii",
         "topics": [
-          "Hash Table",
-          "Linked List",
-          "Design",
-          "Doubly-Linked List"
+          "Array",
+          "Backtracking"
         ]
       },
       {
         "id": 4,
-        "title": "Rotate Image",
+        "title": "Longest Substring Without Repeating Characters",
         "difficulty": "Medium",
-        "frequency": 88,
-        "url": "https://leetcode.com/problems/rotate-image",
+        "frequency": 83,
+        "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters",
         "topics": [
-          "Array",
-          "Math",
-          "Matrix"
+          "Hash Table",
+          "String",
+          "Sliding Window"
         ]
       },
       {
         "id": 5,
-        "title": "String Compression",
-        "difficulty": "Medium",
-        "frequency": 88,
-        "url": "https://leetcode.com/problems/string-compression",
+        "title": "Climbing Stairs",
+        "difficulty": "Easy",
+        "frequency": 76,
+        "url": "https://leetcode.com/problems/climbing-stairs",
         "topics": [
-          "Two Pointers",
-          "String"
+          "Math",
+          "Dynamic Programming",
+          "Memoization"
         ]
       },
       {
         "id": 6,
         "title": "Rotting Oranges",
         "difficulty": "Medium",
-        "frequency": 88,
+        "frequency": 70,
         "url": "https://leetcode.com/problems/rotting-oranges",
         "topics": [
           "Array",
@@ -158,26 +172,25 @@
       },
       {
         "id": 7,
-        "title": "Climbing Stairs",
-        "difficulty": "Easy",
-        "frequency": 88,
-        "url": "https://leetcode.com/problems/climbing-stairs",
+        "title": "String Compression",
+        "difficulty": "Medium",
+        "frequency": 70,
+        "url": "https://leetcode.com/problems/string-compression",
         "topics": [
-          "Math",
-          "Dynamic Programming",
-          "Memoization"
+          "Two Pointers",
+          "String"
         ]
       },
       {
         "id": 8,
-        "title": "Longest Substring Without Repeating Characters",
+        "title": "Rotate Image",
         "difficulty": "Medium",
-        "frequency": 88,
-        "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters",
+        "frequency": 57,
+        "url": "https://leetcode.com/problems/rotate-image",
         "topics": [
-          "Hash Table",
-          "String",
-          "Sliding Window"
+          "Array",
+          "Math",
+          "Matrix"
         ]
       }
     ]

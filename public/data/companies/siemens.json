@@ -2,7 +2,7 @@
   "name": "Siemens",
   "slug": "Siemens",
   "dataKey": "siemens",
-  "updatedAt": "2026-12-20T02:54:41.703Z",
+  "updatedAt": "2026-12-27T03:32:35.083Z",
   "problems": {
     "1. Thirty Days.csv": [],
     "2. Three Months.csv": [
@@ -22,17 +22,6 @@
     "3. Six Months.csv": [
       {
         "id": 1,
-        "title": "Best Time to Buy and Sell Stock",
-        "difficulty": "Easy",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock",
-        "topics": [
-          "Array",
-          "Dynamic Programming"
-        ]
-      },
-      {
-        "id": 2,
         "title": "Valid Parentheses",
         "difficulty": "Easy",
         "frequency": 100,
@@ -63,7 +52,7 @@
         "id": 2,
         "title": "Merge Intervals",
         "difficulty": "Medium",
-        "frequency": 90,
+        "frequency": 89,
         "url": "https://leetcode.com/problems/merge-intervals",
         "topics": [
           "Array",
@@ -73,9 +62,21 @@
       },
       {
         "id": 3,
+        "title": "Strong Password Checker",
+        "difficulty": "Hard",
+        "frequency": 76,
+        "url": "https://leetcode.com/problems/strong-password-checker",
+        "topics": [
+          "String",
+          "Greedy",
+          "Heap (Priority Queue)"
+        ]
+      },
+      {
+        "id": 4,
         "title": "Valid Parentheses",
         "difficulty": "Easy",
-        "frequency": 82,
+        "frequency": 72,
         "url": "https://leetcode.com/problems/valid-parentheses",
         "topics": [
           "String",
@@ -84,35 +85,7 @@
         ]
       },
       {
-        "id": 4,
-        "title": "The Skyline Problem",
-        "difficulty": "Hard",
-        "frequency": 82,
-        "url": "https://leetcode.com/problems/the-skyline-problem",
-        "topics": [
-          "Array",
-          "Divide and Conquer",
-          "Binary Indexed Tree",
-          "Segment Tree",
-          "Sweep Line",
-          "Sorting",
-          "Heap (Priority Queue)",
-          "Ordered Set"
-        ]
-      },
-      {
         "id": 5,
-        "title": "Remove Duplicates from Sorted Array",
-        "difficulty": "Easy",
-        "frequency": 72,
-        "url": "https://leetcode.com/problems/remove-duplicates-from-sorted-array",
-        "topics": [
-          "Array",
-          "Two Pointers"
-        ]
-      },
-      {
-        "id": 6,
         "title": "LRU Cache",
         "difficulty": "Medium",
         "frequency": 72,
@@ -125,68 +98,10 @@
         ]
       },
       {
-        "id": 7,
-        "title": "Group Anagrams",
-        "difficulty": "Medium",
-        "frequency": 72,
-        "url": "https://leetcode.com/problems/group-anagrams",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "String",
-          "Sorting"
-        ]
-      },
-      {
-        "id": 8,
-        "title": "Minimum Add to Make Parentheses Valid",
-        "difficulty": "Medium",
-        "frequency": 72,
-        "url": "https://leetcode.com/problems/minimum-add-to-make-parentheses-valid",
-        "topics": [
-          "String",
-          "Stack",
-          "Greedy",
-          "Bracket Sequences"
-        ]
-      },
-      {
-        "id": 9,
-        "title": "Maximum Product Subarray",
-        "difficulty": "Medium",
-        "frequency": 72,
-        "url": "https://leetcode.com/problems/maximum-product-subarray",
-        "topics": [
-          "Array",
-          "Dynamic Programming"
-        ]
-      },
-      {
-        "id": 10,
-        "title": "Angle Between Hands of a Clock",
-        "difficulty": "Medium",
-        "frequency": 72,
-        "url": "https://leetcode.com/problems/angle-between-hands-of-a-clock",
-        "topics": [
-          "Math"
-        ]
-      },
-      {
-        "id": 11,
-        "title": "Single Number III",
-        "difficulty": "Medium",
-        "frequency": 72,
-        "url": "https://leetcode.com/problems/single-number-iii",
-        "topics": [
-          "Array",
-          "Bit Manipulation"
-        ]
-      },
-      {
-        "id": 12,
+        "id": 6,
         "title": "Top K Frequent Elements",
         "difficulty": "Medium",
-        "frequency": 72,
+        "frequency": 70,
         "url": "https://leetcode.com/problems/top-k-frequent-elements",
         "topics": [
           "Array",
@@ -200,33 +115,72 @@
         ]
       },
       {
-        "id": 13,
-        "title": "Rotate Array",
+        "id": 7,
+        "title": "Zigzag Conversion",
         "difficulty": "Medium",
-        "frequency": 72,
-        "url": "https://leetcode.com/problems/rotate-array",
+        "frequency": 69,
+        "url": "https://leetcode.com/problems/zigzag-conversion",
+        "topics": [
+          "String"
+        ]
+      },
+      {
+        "id": 8,
+        "title": "Best Time to Buy and Sell Stock",
+        "difficulty": "Easy",
+        "frequency": 69,
+        "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock",
         "topics": [
           "Array",
-          "Math",
-          "Two Pointers"
+          "Dynamic Programming"
         ]
       },
       {
-        "id": 14,
-        "title": "Merge Two Sorted Lists",
-        "difficulty": "Easy",
-        "frequency": 72,
-        "url": "https://leetcode.com/problems/merge-two-sorted-lists",
+        "id": 9,
+        "title": "Group Anagrams",
+        "difficulty": "Medium",
+        "frequency": 64,
+        "url": "https://leetcode.com/problems/group-anagrams",
         "topics": [
-          "Linked List",
-          "Recursion"
+          "Array",
+          "Hash Table",
+          "String",
+          "Sorting"
         ]
       },
       {
-        "id": 15,
+        "id": 10,
+        "title": "The Skyline Problem",
+        "difficulty": "Hard",
+        "frequency": 63,
+        "url": "https://leetcode.com/problems/the-skyline-problem",
+        "topics": [
+          "Array",
+          "Divide and Conquer",
+          "Binary Indexed Tree",
+          "Segment Tree",
+          "Sweep Line",
+          "Sorting",
+          "Heap (Priority Queue)",
+          "Ordered Set"
+        ]
+      },
+      {
+        "id": 11,
+        "title": "Single Number III",
+        "difficulty": "Medium",
+        "frequency": 52,
+        "url": "https://leetcode.com/problems/single-number-iii",
+        "topics": [
+          "Array",
+          "Bit Manipulation"
+        ]
+      },
+      {
+        "id": 12,
         "title": "Clone Graph",
         "difficulty": "Medium",
-        "frequency": 72,
+        "frequency": 46,
         "url": "https://leetcode.com/problems/clone-graph",
         "topics": [
           "Hash Table",
@@ -236,15 +190,37 @@
         ]
       },
       {
-        "id": 16,
-        "title": "Strong Password Checker",
-        "difficulty": "Hard",
-        "frequency": 72,
-        "url": "https://leetcode.com/problems/strong-password-checker",
+        "id": 13,
+        "title": "Minimum Add to Make Parentheses Valid",
+        "difficulty": "Medium",
+        "frequency": 44,
+        "url": "https://leetcode.com/problems/minimum-add-to-make-parentheses-valid",
         "topics": [
           "String",
+          "Stack",
           "Greedy",
-          "Heap (Priority Queue)"
+          "Bracket Sequences"
+        ]
+      },
+      {
+        "id": 14,
+        "title": "Angle Between Hands of a Clock",
+        "difficulty": "Medium",
+        "frequency": 39,
+        "url": "https://leetcode.com/problems/angle-between-hands-of-a-clock",
+        "topics": [
+          "Math"
+        ]
+      },
+      {
+        "id": 15,
+        "title": "Merge Two Sorted Lists",
+        "difficulty": "Easy",
+        "frequency": 30,
+        "url": "https://leetcode.com/problems/merge-two-sorted-lists",
+        "topics": [
+          "Linked List",
+          "Recursion"
         ]
       }
     ],
@@ -277,7 +253,7 @@
         "id": 3,
         "title": "Number of Islands",
         "difficulty": "Medium",
-        "frequency": 97,
+        "frequency": 76,
         "url": "https://leetcode.com/problems/number-of-islands",
         "topics": [
           "Array",
@@ -291,7 +267,7 @@
         "id": 4,
         "title": "Valid Parentheses",
         "difficulty": "Easy",
-        "frequency": 88,
+        "frequency": 71,
         "url": "https://leetcode.com/problems/valid-parentheses",
         "topics": [
           "String",
@@ -303,7 +279,7 @@
         "id": 5,
         "title": "Merge Intervals",
         "difficulty": "Medium",
-        "frequency": 83,
+        "frequency": 60,
         "url": "https://leetcode.com/problems/merge-intervals",
         "topics": [
           "Array",
@@ -313,26 +289,20 @@
       },
       {
         "id": 6,
-        "title": "The Skyline Problem",
-        "difficulty": "Hard",
-        "frequency": 75,
-        "url": "https://leetcode.com/problems/the-skyline-problem",
+        "title": "Find Peak Element",
+        "difficulty": "Medium",
+        "frequency": 59,
+        "url": "https://leetcode.com/problems/find-peak-element",
         "topics": [
           "Array",
-          "Divide and Conquer",
-          "Binary Indexed Tree",
-          "Segment Tree",
-          "Sweep Line",
-          "Sorting",
-          "Heap (Priority Queue)",
-          "Ordered Set"
+          "Binary Search"
         ]
       },
       {
         "id": 7,
         "title": "Best Time to Buy and Sell Stock",
         "difficulty": "Easy",
-        "frequency": 75,
+        "frequency": 56,
         "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock",
         "topics": [
           "Array",
@@ -341,67 +311,45 @@
       },
       {
         "id": 8,
-        "title": "Merge Two Sorted Lists",
-        "difficulty": "Easy",
-        "frequency": 65,
-        "url": "https://leetcode.com/problems/merge-two-sorted-lists",
+        "title": "Remove Nth Node From End of List",
+        "difficulty": "Medium",
+        "frequency": 56,
+        "url": "https://leetcode.com/problems/remove-nth-node-from-end-of-list",
         "topics": [
           "Linked List",
-          "Recursion"
-        ]
-      },
-      {
-        "id": 9,
-        "title": "Angle Between Hands of a Clock",
-        "difficulty": "Medium",
-        "frequency": 65,
-        "url": "https://leetcode.com/problems/angle-between-hands-of-a-clock",
-        "topics": [
-          "Math"
-        ]
-      },
-      {
-        "id": 10,
-        "title": "Remove Duplicates from Sorted Array",
-        "difficulty": "Easy",
-        "frequency": 65,
-        "url": "https://leetcode.com/problems/remove-duplicates-from-sorted-array",
-        "topics": [
-          "Array",
           "Two Pointers"
         ]
       },
       {
-        "id": 11,
-        "title": "Group Anagrams",
+        "id": 9,
+        "title": "Longest Palindromic Substring",
         "difficulty": "Medium",
-        "frequency": 65,
-        "url": "https://leetcode.com/problems/group-anagrams",
+        "frequency": 54,
+        "url": "https://leetcode.com/problems/longest-palindromic-substring",
         "topics": [
-          "Array",
-          "Hash Table",
+          "Two Pointers",
           "String",
-          "Sorting"
+          "Dynamic Programming",
+          "Manacher"
         ]
       },
       {
-        "id": 12,
-        "title": "Minimum Add to Make Parentheses Valid",
-        "difficulty": "Medium",
-        "frequency": 65,
-        "url": "https://leetcode.com/problems/minimum-add-to-make-parentheses-valid",
+        "id": 10,
+        "title": "Strong Password Checker",
+        "difficulty": "Hard",
+        "frequency": 50,
+        "url": "https://leetcode.com/problems/strong-password-checker",
         "topics": [
           "String",
-          "Stack",
           "Greedy",
-          "Bracket Sequences"
+          "Heap (Priority Queue)"
         ]
       },
       {
-        "id": 13,
+        "id": 11,
         "title": "LRU Cache",
         "difficulty": "Medium",
-        "frequency": 65,
+        "frequency": 47,
         "url": "https://leetcode.com/problems/lru-cache",
         "topics": [
           "Hash Table",
@@ -411,32 +359,10 @@
         ]
       },
       {
-        "id": 14,
-        "title": "Maximum Product Subarray",
-        "difficulty": "Medium",
-        "frequency": 65,
-        "url": "https://leetcode.com/problems/maximum-product-subarray",
-        "topics": [
-          "Array",
-          "Dynamic Programming"
-        ]
-      },
-      {
-        "id": 15,
-        "title": "Single Number III",
-        "difficulty": "Medium",
-        "frequency": 65,
-        "url": "https://leetcode.com/problems/single-number-iii",
-        "topics": [
-          "Array",
-          "Bit Manipulation"
-        ]
-      },
-      {
-        "id": 16,
+        "id": 12,
         "title": "Top K Frequent Elements",
         "difficulty": "Medium",
-        "frequency": 65,
+        "frequency": 45,
         "url": "https://leetcode.com/problems/top-k-frequent-elements",
         "topics": [
           "Array",
@@ -450,22 +376,72 @@
         ]
       },
       {
-        "id": 17,
-        "title": "Rotate Array",
+        "id": 13,
+        "title": "Zigzag Conversion",
         "difficulty": "Medium",
-        "frequency": 65,
-        "url": "https://leetcode.com/problems/rotate-array",
+        "frequency": 45,
+        "url": "https://leetcode.com/problems/zigzag-conversion",
+        "topics": [
+          "String"
+        ]
+      },
+      {
+        "id": 14,
+        "title": "Group Anagrams",
+        "difficulty": "Medium",
+        "frequency": 41,
+        "url": "https://leetcode.com/problems/group-anagrams",
         "topics": [
           "Array",
-          "Math",
-          "Two Pointers"
+          "Hash Table",
+          "String",
+          "Sorting"
+        ]
+      },
+      {
+        "id": 15,
+        "title": "The Skyline Problem",
+        "difficulty": "Hard",
+        "frequency": 40,
+        "url": "https://leetcode.com/problems/the-skyline-problem",
+        "topics": [
+          "Array",
+          "Divide and Conquer",
+          "Binary Indexed Tree",
+          "Segment Tree",
+          "Sweep Line",
+          "Sorting",
+          "Heap (Priority Queue)",
+          "Ordered Set"
+        ]
+      },
+      {
+        "id": 16,
+        "title": "Single Number III",
+        "difficulty": "Medium",
+        "frequency": 32,
+        "url": "https://leetcode.com/problems/single-number-iii",
+        "topics": [
+          "Array",
+          "Bit Manipulation"
+        ]
+      },
+      {
+        "id": 17,
+        "title": "Reverse String",
+        "difficulty": "Easy",
+        "frequency": 30,
+        "url": "https://leetcode.com/problems/reverse-string",
+        "topics": [
+          "Two Pointers",
+          "String"
         ]
       },
       {
         "id": 18,
         "title": "Clone Graph",
         "difficulty": "Medium",
-        "frequency": 65,
+        "frequency": 27,
         "url": "https://leetcode.com/problems/clone-graph",
         "topics": [
           "Hash Table",
@@ -476,46 +452,36 @@
       },
       {
         "id": 19,
-        "title": "Strong Password Checker",
-        "difficulty": "Hard",
-        "frequency": 65,
-        "url": "https://leetcode.com/problems/strong-password-checker",
+        "title": "Minimum Add to Make Parentheses Valid",
+        "difficulty": "Medium",
+        "frequency": 26,
+        "url": "https://leetcode.com/problems/minimum-add-to-make-parentheses-valid",
         "topics": [
           "String",
+          "Stack",
           "Greedy",
-          "Heap (Priority Queue)"
+          "Bracket Sequences"
         ]
       },
       {
         "id": 20,
-        "title": "Reverse String",
-        "difficulty": "Easy",
-        "frequency": 65,
-        "url": "https://leetcode.com/problems/reverse-string",
+        "title": "Angle Between Hands of a Clock",
+        "difficulty": "Medium",
+        "frequency": 22,
+        "url": "https://leetcode.com/problems/angle-between-hands-of-a-clock",
         "topics": [
-          "Two Pointers",
-          "String"
+          "Math"
         ]
       },
       {
         "id": 21,
-        "title": "Zigzag Conversion",
-        "difficulty": "Medium",
-        "frequency": 65,
-        "url": "https://leetcode.com/problems/zigzag-conversion",
+        "title": "Merge Two Sorted Lists",
+        "difficulty": "Easy",
+        "frequency": 15,
+        "url": "https://leetcode.com/problems/merge-two-sorted-lists",
         "topics": [
-          "String"
-        ]
-      },
-      {
-        "id": 22,
-        "title": "Find Peak Element",
-        "difficulty": "Medium",
-        "frequency": 65,
-        "url": "https://leetcode.com/problems/find-peak-element",
-        "topics": [
-          "Array",
-          "Binary Search"
+          "Linked List",
+          "Recursion"
         ]
       }
     ]

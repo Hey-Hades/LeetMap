@@ -2,7 +2,7 @@
   "name": "Wayfair",
   "slug": "Wayfair",
   "dataKey": "wayfair",
-  "updatedAt": "2026-12-20T02:54:41.724Z",
+  "updatedAt": "2026-12-27T03:32:35.129Z",
   "problems": {
     "1. Thirty Days.csv": [],
     "2. Three Months.csv": [],
@@ -10,70 +10,23 @@
     "4. More Than Six Months.csv": [
       {
         "id": 1,
-        "title": "Number of Divisible Substrings",
+        "title": "Least Number of Unique Integers after K Removals",
         "difficulty": "Medium",
         "frequency": 100,
-        "url": "https://leetcode.com/problems/number-of-divisible-substrings",
+        "url": "https://leetcode.com/problems/least-number-of-unique-integers-after-k-removals",
         "topics": [
+          "Array",
           "Hash Table",
-          "String",
-          "Counting",
-          "Prefix Sum"
+          "Greedy",
+          "Sorting",
+          "Counting"
         ]
       },
       {
         "id": 2,
-        "title": "Add Strings",
-        "difficulty": "Easy",
-        "frequency": 87,
-        "url": "https://leetcode.com/problems/add-strings",
-        "topics": [
-          "Math",
-          "String",
-          "Simulation"
-        ]
-      },
-      {
-        "id": 3,
-        "title": "Valid Palindrome",
-        "difficulty": "Easy",
-        "frequency": 77,
-        "url": "https://leetcode.com/problems/valid-palindrome",
-        "topics": [
-          "Two Pointers",
-          "String"
-        ]
-      },
-      {
-        "id": 4,
-        "title": "Last Person to Fit in the Bus",
-        "difficulty": "Medium",
-        "frequency": 77,
-        "url": "https://leetcode.com/problems/last-person-to-fit-in-the-bus",
-        "topics": [
-          "Database"
-        ]
-      },
-      {
-        "id": 5,
-        "title": "Sliding Window Maximum",
-        "difficulty": "Hard",
-        "frequency": 77,
-        "url": "https://leetcode.com/problems/sliding-window-maximum",
-        "topics": [
-          "Array",
-          "Queue",
-          "Sliding Window",
-          "Heap (Priority Queue)",
-          "Monotonic Queue",
-          "Range Minimum/Maximum Query"
-        ]
-      },
-      {
-        "id": 6,
         "title": "Time Needed to Rearrange a Binary String",
         "difficulty": "Medium",
-        "frequency": 77,
+        "frequency": 98,
         "url": "https://leetcode.com/problems/time-needed-to-rearrange-a-binary-string",
         "topics": [
           "String",
@@ -82,17 +35,28 @@
         ]
       },
       {
-        "id": 7,
-        "title": "Least Number of Unique Integers after K Removals",
-        "difficulty": "Medium",
-        "frequency": 77,
-        "url": "https://leetcode.com/problems/least-number-of-unique-integers-after-k-removals",
+        "id": 3,
+        "title": "Add Strings",
+        "difficulty": "Easy",
+        "frequency": 85,
+        "url": "https://leetcode.com/problems/add-strings",
         "topics": [
-          "Array",
+          "Math",
+          "String",
+          "Simulation"
+        ]
+      },
+      {
+        "id": 4,
+        "title": "Number of Divisible Substrings",
+        "difficulty": "Medium",
+        "frequency": 60,
+        "url": "https://leetcode.com/problems/number-of-divisible-substrings",
+        "topics": [
           "Hash Table",
-          "Greedy",
-          "Sorting",
-          "Counting"
+          "String",
+          "Counting",
+          "Prefix Sum"
         ]
       }
     ],
@@ -112,7 +76,7 @@
         "id": 2,
         "title": "Design A Leaderboard",
         "difficulty": "Medium",
-        "frequency": 97,
+        "frequency": 98,
         "url": "https://leetcode.com/problems/design-a-leaderboard",
         "topics": [
           "Hash Table",
@@ -124,7 +88,7 @@
         "id": 3,
         "title": "Alert Using Same Key-Card Three or More Times in a One Hour Period",
         "difficulty": "Medium",
-        "frequency": 97,
+        "frequency": 98,
         "url": "https://leetcode.com/problems/alert-using-same-key-card-three-or-more-times-in-a-one-hour-period",
         "topics": [
           "Array",
@@ -137,7 +101,7 @@
         "id": 4,
         "title": "Maximum Number of Balloons",
         "difficulty": "Easy",
-        "frequency": 97,
+        "frequency": 98,
         "url": "https://leetcode.com/problems/maximum-number-of-balloons",
         "topics": [
           "Hash Table",
@@ -149,7 +113,7 @@
         "id": 5,
         "title": "Delete Characters to Make Fancy String",
         "difficulty": "Easy",
-        "frequency": 97,
+        "frequency": 98,
         "url": "https://leetcode.com/problems/delete-characters-to-make-fancy-string",
         "topics": [
           "String"
@@ -159,7 +123,7 @@
         "id": 6,
         "title": "Minimum Moves to Reach Target Score",
         "difficulty": "Medium",
-        "frequency": 97,
+        "frequency": 98,
         "url": "https://leetcode.com/problems/minimum-moves-to-reach-target-score",
         "topics": [
           "Math",
@@ -170,7 +134,7 @@
         "id": 7,
         "title": "Longest Happy String",
         "difficulty": "Medium",
-        "frequency": 97,
+        "frequency": 98,
         "url": "https://leetcode.com/problems/longest-happy-string",
         "topics": [
           "String",
@@ -182,7 +146,7 @@
         "id": 8,
         "title": "Largest Magic Square",
         "difficulty": "Medium",
-        "frequency": 97,
+        "frequency": 98,
         "url": "https://leetcode.com/problems/largest-magic-square",
         "topics": [
           "Array",
@@ -194,7 +158,7 @@
         "id": 9,
         "title": "Tournament Winners",
         "difficulty": "Hard",
-        "frequency": 97,
+        "frequency": 98,
         "url": "https://leetcode.com/problems/tournament-winners",
         "topics": [
           "Database"
@@ -204,7 +168,7 @@
         "id": 10,
         "title": "Team Scores in Football Tournament",
         "difficulty": "Medium",
-        "frequency": 97,
+        "frequency": 98,
         "url": "https://leetcode.com/problems/team-scores-in-football-tournament",
         "topics": [
           "Database"
@@ -212,9 +176,20 @@
       },
       {
         "id": 11,
+        "title": "String Compression",
+        "difficulty": "Medium",
+        "frequency": 54,
+        "url": "https://leetcode.com/problems/string-compression",
+        "topics": [
+          "Two Pointers",
+          "String"
+        ]
+      },
+      {
+        "id": 12,
         "title": "Number of Divisible Substrings",
         "difficulty": "Medium",
-        "frequency": 90,
+        "frequency": 48,
         "url": "https://leetcode.com/problems/number-of-divisible-substrings",
         "topics": [
           "Hash Table",
@@ -224,58 +199,24 @@
         ]
       },
       {
-        "id": 12,
-        "title": "Add Strings",
-        "difficulty": "Easy",
-        "frequency": 73,
-        "url": "https://leetcode.com/problems/add-strings",
-        "topics": [
-          "Math",
-          "String",
-          "Simulation"
-        ]
-      },
-      {
         "id": 13,
-        "title": "Valid Palindrome",
-        "difficulty": "Easy",
-        "frequency": 62,
-        "url": "https://leetcode.com/problems/valid-palindrome",
+        "title": "Least Number of Unique Integers after K Removals",
+        "difficulty": "Medium",
+        "frequency": 47,
+        "url": "https://leetcode.com/problems/least-number-of-unique-integers-after-k-removals",
         "topics": [
-          "Two Pointers",
-          "String"
+          "Array",
+          "Hash Table",
+          "Greedy",
+          "Sorting",
+          "Counting"
         ]
       },
       {
         "id": 14,
-        "title": "Last Person to Fit in the Bus",
-        "difficulty": "Medium",
-        "frequency": 62,
-        "url": "https://leetcode.com/problems/last-person-to-fit-in-the-bus",
-        "topics": [
-          "Database"
-        ]
-      },
-      {
-        "id": 15,
-        "title": "Sliding Window Maximum",
-        "difficulty": "Hard",
-        "frequency": 62,
-        "url": "https://leetcode.com/problems/sliding-window-maximum",
-        "topics": [
-          "Array",
-          "Queue",
-          "Sliding Window",
-          "Heap (Priority Queue)",
-          "Monotonic Queue",
-          "Range Minimum/Maximum Query"
-        ]
-      },
-      {
-        "id": 16,
         "title": "Time Needed to Rearrange a Binary String",
         "difficulty": "Medium",
-        "frequency": 62,
+        "frequency": 45,
         "url": "https://leetcode.com/problems/time-needed-to-rearrange-a-binary-string",
         "topics": [
           "String",
@@ -284,17 +225,15 @@
         ]
       },
       {
-        "id": 17,
-        "title": "Least Number of Unique Integers after K Removals",
-        "difficulty": "Medium",
-        "frequency": 62,
-        "url": "https://leetcode.com/problems/least-number-of-unique-integers-after-k-removals",
+        "id": 15,
+        "title": "Add Strings",
+        "difficulty": "Easy",
+        "frequency": 36,
+        "url": "https://leetcode.com/problems/add-strings",
         "topics": [
-          "Array",
-          "Hash Table",
-          "Greedy",
-          "Sorting",
-          "Counting"
+          "Math",
+          "String",
+          "Simulation"
         ]
       }
     ]

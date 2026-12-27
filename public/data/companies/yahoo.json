@@ -2,7 +2,7 @@
   "name": "Yahoo",
   "slug": "Yahoo",
   "dataKey": "yahoo",
-  "updatedAt": "2026-12-20T02:54:41.727Z",
+  "updatedAt": "2026-12-27T03:32:35.138Z",
   "problems": {
     "1. Thirty Days.csv": [],
     "2. Three Months.csv": [],
@@ -29,7 +29,7 @@
         "id": 2,
         "title": "Combination Sum",
         "difficulty": "Medium",
-        "frequency": 92,
+        "frequency": 73,
         "url": "https://leetcode.com/problems/combination-sum",
         "topics": [
           "Array",
@@ -38,21 +38,20 @@
       },
       {
         "id": 3,
-        "title": "Longest Common Prefix",
-        "difficulty": "Easy",
-        "frequency": 81,
-        "url": "https://leetcode.com/problems/longest-common-prefix",
+        "title": "Find Peak Element",
+        "difficulty": "Medium",
+        "frequency": 72,
+        "url": "https://leetcode.com/problems/find-peak-element",
         "topics": [
           "Array",
-          "String",
-          "Trie"
+          "Binary Search"
         ]
       },
       {
         "id": 4,
         "title": "Valid Parentheses",
         "difficulty": "Easy",
-        "frequency": 81,
+        "frequency": 68,
         "url": "https://leetcode.com/problems/valid-parentheses",
         "topics": [
           "String",
@@ -62,21 +61,9 @@
       },
       {
         "id": 5,
-        "title": "Spiral Matrix",
-        "difficulty": "Medium",
-        "frequency": 81,
-        "url": "https://leetcode.com/problems/spiral-matrix",
-        "topics": [
-          "Array",
-          "Matrix",
-          "Simulation"
-        ]
-      },
-      {
-        "id": 6,
         "title": "Validate Binary Search Tree",
         "difficulty": "Medium",
-        "frequency": 81,
+        "frequency": 68,
         "url": "https://leetcode.com/problems/validate-binary-search-tree",
         "topics": [
           "Tree",
@@ -86,10 +73,10 @@
         ]
       },
       {
-        "id": 7,
+        "id": 6,
         "title": "Subarray Sum Equals K",
         "difficulty": "Medium",
-        "frequency": 81,
+        "frequency": 68,
         "url": "https://leetcode.com/problems/subarray-sum-equals-k",
         "topics": [
           "Array",
@@ -98,39 +85,37 @@
         ]
       },
       {
-        "id": 8,
-        "title": "Restore IP Addresses",
+        "id": 7,
+        "title": "Spiral Matrix",
         "difficulty": "Medium",
-        "frequency": 81,
-        "url": "https://leetcode.com/problems/restore-ip-addresses",
+        "frequency": 67,
+        "url": "https://leetcode.com/problems/spiral-matrix",
         "topics": [
-          "String",
-          "Backtracking"
+          "Array",
+          "Matrix",
+          "Simulation"
+        ]
+      },
+      {
+        "id": 8,
+        "title": "Meeting Rooms II",
+        "difficulty": "Medium",
+        "frequency": 66,
+        "url": "https://leetcode.com/problems/meeting-rooms-ii",
+        "topics": [
+          "Array",
+          "Two Pointers",
+          "Greedy",
+          "Sorting",
+          "Heap (Priority Queue)",
+          "Prefix Sum"
         ]
       },
       {
         "id": 9,
-        "title": "Evaluate Division",
-        "difficulty": "Medium",
-        "frequency": 81,
-        "url": "https://leetcode.com/problems/evaluate-division",
-        "topics": [
-          "Array",
-          "String",
-          "Depth-First Search",
-          "Breadth-First Search",
-          "Union-Find",
-          "Graph Theory",
-          "Shortest Path",
-          "Bellman–Ford Algorithm",
-          "Floyd–Warshall Algorithm"
-        ]
-      },
-      {
-        "id": 10,
         "title": "Flatten Nested List Iterator",
         "difficulty": "Medium",
-        "frequency": 81,
+        "frequency": 66,
         "url": "https://leetcode.com/problems/flatten-nested-list-iterator",
         "topics": [
           "Stack",
@@ -142,11 +127,23 @@
         ]
       },
       {
+        "id": 10,
+        "title": "Longest Common Prefix",
+        "difficulty": "Easy",
+        "frequency": 61,
+        "url": "https://leetcode.com/problems/longest-common-prefix",
+        "topics": [
+          "Array",
+          "String",
+          "Trie"
+        ]
+      },
+      {
         "id": 11,
-        "title": "Find Peak Element",
-        "difficulty": "Medium",
-        "frequency": 81,
-        "url": "https://leetcode.com/problems/find-peak-element",
+        "title": "Search Insert Position",
+        "difficulty": "Easy",
+        "frequency": 54,
+        "url": "https://leetcode.com/problems/search-insert-position",
         "topics": [
           "Array",
           "Binary Search"
@@ -154,16 +151,14 @@
       },
       {
         "id": 12,
-        "title": "Word Search",
+        "title": "Decode String",
         "difficulty": "Medium",
-        "frequency": 81,
-        "url": "https://leetcode.com/problems/word-search",
+        "frequency": 48,
+        "url": "https://leetcode.com/problems/decode-string",
         "topics": [
-          "Array",
           "String",
-          "Backtracking",
-          "Depth-First Search",
-          "Matrix"
+          "Stack",
+          "Recursion"
         ]
       }
     ],
@@ -181,46 +176,20 @@
       },
       {
         "id": 2,
-        "title": "Maximum Depth of Binary Tree",
-        "difficulty": "Easy",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/maximum-depth-of-binary-tree",
+        "title": "Largest Palindrome Product",
+        "difficulty": "Hard",
+        "frequency": 99,
+        "url": "https://leetcode.com/problems/largest-palindrome-product",
         "topics": [
-          "Tree",
-          "Depth-First Search",
-          "Breadth-First Search",
-          "Binary Tree"
+          "Math",
+          "Enumeration"
         ]
       },
       {
         "id": 3,
-        "title": "LRU Cache",
-        "difficulty": "Medium",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/lru-cache",
-        "topics": [
-          "Hash Table",
-          "Linked List",
-          "Design",
-          "Doubly-Linked List"
-        ]
-      },
-      {
-        "id": 4,
-        "title": "Reverse Linked List",
-        "difficulty": "Easy",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/reverse-linked-list",
-        "topics": [
-          "Linked List",
-          "Recursion"
-        ]
-      },
-      {
-        "id": 5,
         "title": "Serialize and Deserialize Binary Tree",
         "difficulty": "Hard",
-        "frequency": 100,
+        "frequency": 99,
         "url": "https://leetcode.com/problems/serialize-and-deserialize-binary-tree",
         "topics": [
           "String",
@@ -232,21 +201,21 @@
         ]
       },
       {
-        "id": 6,
-        "title": "Largest Palindrome Product",
-        "difficulty": "Hard",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/largest-palindrome-product",
+        "id": 4,
+        "title": "Reverse Linked List",
+        "difficulty": "Easy",
+        "frequency": 98,
+        "url": "https://leetcode.com/problems/reverse-linked-list",
         "topics": [
-          "Math",
-          "Enumeration"
+          "Linked List",
+          "Recursion"
         ]
       },
       {
-        "id": 7,
+        "id": 5,
         "title": "Median of Two Sorted Arrays",
         "difficulty": "Hard",
-        "frequency": 97,
+        "frequency": 98,
         "url": "https://leetcode.com/problems/median-of-two-sorted-arrays",
         "topics": [
           "Array",
@@ -255,10 +224,10 @@
         ]
       },
       {
-        "id": 8,
+        "id": 6,
         "title": "Roman to Integer",
         "difficulty": "Easy",
-        "frequency": 97,
+        "frequency": 98,
         "url": "https://leetcode.com/problems/roman-to-integer",
         "topics": [
           "Hash Table",
@@ -267,10 +236,23 @@
         ]
       },
       {
-        "id": 9,
+        "id": 7,
+        "title": "Maximum Depth of Binary Tree",
+        "difficulty": "Easy",
+        "frequency": 98,
+        "url": "https://leetcode.com/problems/maximum-depth-of-binary-tree",
+        "topics": [
+          "Tree",
+          "Depth-First Search",
+          "Breadth-First Search",
+          "Binary Tree"
+        ]
+      },
+      {
+        "id": 8,
         "title": "Word Break",
         "difficulty": "Medium",
-        "frequency": 97,
+        "frequency": 98,
         "url": "https://leetcode.com/problems/word-break",
         "topics": [
           "Array",
@@ -283,10 +265,10 @@
         ]
       },
       {
-        "id": 10,
+        "id": 9,
         "title": "Linked List Cycle",
         "difficulty": "Easy",
-        "frequency": 97,
+        "frequency": 98,
         "url": "https://leetcode.com/problems/linked-list-cycle",
         "topics": [
           "Hash Table",
@@ -296,10 +278,23 @@
         ]
       },
       {
+        "id": 10,
+        "title": "LRU Cache",
+        "difficulty": "Medium",
+        "frequency": 98,
+        "url": "https://leetcode.com/problems/lru-cache",
+        "topics": [
+          "Hash Table",
+          "Linked List",
+          "Design",
+          "Doubly-Linked List"
+        ]
+      },
+      {
         "id": 11,
         "title": "Contains Duplicate",
         "difficulty": "Easy",
-        "frequency": 97,
+        "frequency": 98,
         "url": "https://leetcode.com/problems/contains-duplicate",
         "topics": [
           "Array",
@@ -311,7 +306,7 @@
         "id": 12,
         "title": "Peeking Iterator",
         "difficulty": "Medium",
-        "frequency": 97,
+        "frequency": 98,
         "url": "https://leetcode.com/problems/peeking-iterator",
         "topics": [
           "Array",
@@ -323,7 +318,7 @@
         "id": 13,
         "title": "Non-decreasing Subsequences",
         "difficulty": "Medium",
-        "frequency": 97,
+        "frequency": 98,
         "url": "https://leetcode.com/problems/non-decreasing-subsequences",
         "topics": [
           "Array",
@@ -336,7 +331,7 @@
         "id": 14,
         "title": "Maximum Distance in Arrays",
         "difficulty": "Medium",
-        "frequency": 97,
+        "frequency": 98,
         "url": "https://leetcode.com/problems/maximum-distance-in-arrays",
         "topics": [
           "Array",
@@ -347,7 +342,7 @@
         "id": 15,
         "title": "Binary Number with Alternating Bits",
         "difficulty": "Easy",
-        "frequency": 97,
+        "frequency": 98,
         "url": "https://leetcode.com/problems/binary-number-with-alternating-bits",
         "topics": [
           "Bit Manipulation"
@@ -357,7 +352,7 @@
         "id": 16,
         "title": "Matrix Cells in Distance Order",
         "difficulty": "Easy",
-        "frequency": 97,
+        "frequency": 98,
         "url": "https://leetcode.com/problems/matrix-cells-in-distance-order",
         "topics": [
           "Array",
@@ -371,7 +366,7 @@
         "id": 17,
         "title": "Top K Frequent Elements",
         "difficulty": "Medium",
-        "frequency": 85,
+        "frequency": 64,
         "url": "https://leetcode.com/problems/top-k-frequent-elements",
         "topics": [
           "Array",
@@ -388,7 +383,7 @@
         "id": 18,
         "title": "Combination Sum",
         "difficulty": "Medium",
-        "frequency": 71,
+        "frequency": 40,
         "url": "https://leetcode.com/problems/combination-sum",
         "topics": [
           "Array",
@@ -397,21 +392,20 @@
       },
       {
         "id": 19,
-        "title": "Longest Common Prefix",
-        "difficulty": "Easy",
-        "frequency": 61,
-        "url": "https://leetcode.com/problems/longest-common-prefix",
+        "title": "Find Peak Element",
+        "difficulty": "Medium",
+        "frequency": 39,
+        "url": "https://leetcode.com/problems/find-peak-element",
         "topics": [
           "Array",
-          "String",
-          "Trie"
+          "Binary Search"
         ]
       },
       {
         "id": 20,
         "title": "Valid Parentheses",
         "difficulty": "Easy",
-        "frequency": 61,
+        "frequency": 36,
         "url": "https://leetcode.com/problems/valid-parentheses",
         "topics": [
           "String",
@@ -421,21 +415,9 @@
       },
       {
         "id": 21,
-        "title": "Spiral Matrix",
-        "difficulty": "Medium",
-        "frequency": 61,
-        "url": "https://leetcode.com/problems/spiral-matrix",
-        "topics": [
-          "Array",
-          "Matrix",
-          "Simulation"
-        ]
-      },
-      {
-        "id": 22,
         "title": "Validate Binary Search Tree",
         "difficulty": "Medium",
-        "frequency": 61,
+        "frequency": 36,
         "url": "https://leetcode.com/problems/validate-binary-search-tree",
         "topics": [
           "Tree",
@@ -445,22 +427,10 @@
         ]
       },
       {
-        "id": 23,
-        "title": "Decode String",
-        "difficulty": "Medium",
-        "frequency": 61,
-        "url": "https://leetcode.com/problems/decode-string",
-        "topics": [
-          "String",
-          "Stack",
-          "Recursion"
-        ]
-      },
-      {
-        "id": 24,
+        "id": 22,
         "title": "Subarray Sum Equals K",
         "difficulty": "Medium",
-        "frequency": 61,
+        "frequency": 35,
         "url": "https://leetcode.com/problems/subarray-sum-equals-k",
         "topics": [
           "Array",
@@ -469,39 +439,37 @@
         ]
       },
       {
-        "id": 25,
-        "title": "Restore IP Addresses",
+        "id": 23,
+        "title": "Spiral Matrix",
         "difficulty": "Medium",
-        "frequency": 61,
-        "url": "https://leetcode.com/problems/restore-ip-addresses",
-        "topics": [
-          "String",
-          "Backtracking"
-        ]
-      },
-      {
-        "id": 26,
-        "title": "Evaluate Division",
-        "difficulty": "Medium",
-        "frequency": 61,
-        "url": "https://leetcode.com/problems/evaluate-division",
+        "frequency": 35,
+        "url": "https://leetcode.com/problems/spiral-matrix",
         "topics": [
           "Array",
-          "String",
-          "Depth-First Search",
-          "Breadth-First Search",
-          "Union-Find",
-          "Graph Theory",
-          "Shortest Path",
-          "Bellman–Ford Algorithm",
-          "Floyd–Warshall Algorithm"
+          "Matrix",
+          "Simulation"
         ]
       },
       {
-        "id": 27,
+        "id": 24,
+        "title": "Meeting Rooms II",
+        "difficulty": "Medium",
+        "frequency": 34,
+        "url": "https://leetcode.com/problems/meeting-rooms-ii",
+        "topics": [
+          "Array",
+          "Two Pointers",
+          "Greedy",
+          "Sorting",
+          "Heap (Priority Queue)",
+          "Prefix Sum"
+        ]
+      },
+      {
+        "id": 25,
         "title": "Flatten Nested List Iterator",
         "difficulty": "Medium",
-        "frequency": 61,
+        "frequency": 34,
         "url": "https://leetcode.com/problems/flatten-nested-list-iterator",
         "topics": [
           "Stack",
@@ -513,43 +481,38 @@
         ]
       },
       {
-        "id": 28,
-        "title": "Find Peak Element",
-        "difficulty": "Medium",
-        "frequency": 61,
-        "url": "https://leetcode.com/problems/find-peak-element",
+        "id": 26,
+        "title": "Longest Common Prefix",
+        "difficulty": "Easy",
+        "frequency": 30,
+        "url": "https://leetcode.com/problems/longest-common-prefix",
+        "topics": [
+          "Array",
+          "String",
+          "Trie"
+        ]
+      },
+      {
+        "id": 27,
+        "title": "Search Insert Position",
+        "difficulty": "Easy",
+        "frequency": 24,
+        "url": "https://leetcode.com/problems/search-insert-position",
         "topics": [
           "Array",
           "Binary Search"
         ]
       },
       {
-        "id": 29,
-        "title": "Word Search",
+        "id": 28,
+        "title": "Decode String",
         "difficulty": "Medium",
-        "frequency": 61,
-        "url": "https://leetcode.com/problems/word-search",
+        "frequency": 19,
+        "url": "https://leetcode.com/problems/decode-string",
         "topics": [
-          "Array",
           "String",
-          "Backtracking",
-          "Depth-First Search",
-          "Matrix"
-        ]
-      },
-      {
-        "id": 30,
-        "title": "Meeting Rooms II",
-        "difficulty": "Medium",
-        "frequency": 61,
-        "url": "https://leetcode.com/problems/meeting-rooms-ii",
-        "topics": [
-          "Array",
-          "Two Pointers",
-          "Greedy",
-          "Sorting",
-          "Heap (Priority Queue)",
-          "Prefix Sum"
+          "Stack",
+          "Recursion"
         ]
       }
     ]

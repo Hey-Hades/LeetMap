@@ -2,16 +2,30 @@
   "name": "Criteo",
   "slug": "Criteo",
   "dataKey": "criteo",
-  "updatedAt": "2026-12-20T02:54:41.582Z",
+  "updatedAt": "2026-12-27T03:32:34.876Z",
   "problems": {
     "1. Thirty Days.csv": [],
     "2. Three Months.csv": [],
     "3. Six Months.csv": [
       {
         "id": 1,
-        "title": "Intersection of Two Arrays",
+        "title": "Intersection of Two Arrays II",
         "difficulty": "Easy",
         "frequency": 100,
+        "url": "https://leetcode.com/problems/intersection-of-two-arrays-ii",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "Two Pointers",
+          "Binary Search",
+          "Sorting"
+        ]
+      },
+      {
+        "id": 2,
+        "title": "Intersection of Two Arrays",
+        "difficulty": "Easy",
+        "frequency": 94,
         "url": "https://leetcode.com/problems/intersection-of-two-arrays",
         "topics": [
           "Array",
@@ -41,7 +55,7 @@
         "id": 2,
         "title": "Flood Fill",
         "difficulty": "Easy",
-        "frequency": 84,
+        "frequency": 92,
         "url": "https://leetcode.com/problems/flood-fill",
         "topics": [
           "Array",
@@ -52,32 +66,21 @@
       },
       {
         "id": 3,
-        "title": "Ransom Note",
+        "title": "Valid Parentheses",
         "difficulty": "Easy",
-        "frequency": 84,
-        "url": "https://leetcode.com/problems/ransom-note",
+        "frequency": 90,
+        "url": "https://leetcode.com/problems/valid-parentheses",
         "topics": [
-          "Hash Table",
           "String",
-          "Counting"
+          "Stack",
+          "Bracket Sequences"
         ]
       },
       {
         "id": 4,
-        "title": "Two Sum",
-        "difficulty": "Easy",
-        "frequency": 84,
-        "url": "https://leetcode.com/problems/two-sum",
-        "topics": [
-          "Array",
-          "Hash Table"
-        ]
-      },
-      {
-        "id": 5,
         "title": "Search in Rotated Sorted Array",
         "difficulty": "Medium",
-        "frequency": 84,
+        "frequency": 87,
         "url": "https://leetcode.com/problems/search-in-rotated-sorted-array",
         "topics": [
           "Array",
@@ -85,24 +88,10 @@
         ]
       },
       {
-        "id": 6,
-        "title": "Random Pick with Weight",
-        "difficulty": "Medium",
-        "frequency": 84,
-        "url": "https://leetcode.com/problems/random-pick-with-weight",
-        "topics": [
-          "Array",
-          "Math",
-          "Binary Search",
-          "Prefix Sum",
-          "Randomized"
-        ]
-      },
-      {
-        "id": 7,
+        "id": 5,
         "title": "Intersection of Two Arrays II",
         "difficulty": "Easy",
-        "frequency": 84,
+        "frequency": 81,
         "url": "https://leetcode.com/problems/intersection-of-two-arrays-ii",
         "topics": [
           "Array",
@@ -113,22 +102,22 @@
         ]
       },
       {
-        "id": 8,
-        "title": "Maximum Subarray",
-        "difficulty": "Medium",
-        "frequency": 74,
-        "url": "https://leetcode.com/problems/maximum-subarray",
+        "id": 6,
+        "title": "Ransom Note",
+        "difficulty": "Easy",
+        "frequency": 80,
+        "url": "https://leetcode.com/problems/ransom-note",
         "topics": [
-          "Array",
-          "Divide and Conquer",
-          "Dynamic Programming"
+          "Hash Table",
+          "String",
+          "Counting"
         ]
       },
       {
-        "id": 9,
+        "id": 7,
         "title": "Set Mismatch",
         "difficulty": "Easy",
-        "frequency": 74,
+        "frequency": 79,
         "url": "https://leetcode.com/problems/set-mismatch",
         "topics": [
           "Array",
@@ -138,15 +127,40 @@
         ]
       },
       {
-        "id": 10,
-        "title": "Valid Parentheses",
-        "difficulty": "Easy",
-        "frequency": 74,
-        "url": "https://leetcode.com/problems/valid-parentheses",
+        "id": 8,
+        "title": "Maximum Subarray",
+        "difficulty": "Medium",
+        "frequency": 76,
+        "url": "https://leetcode.com/problems/maximum-subarray",
         "topics": [
-          "String",
-          "Stack",
-          "Bracket Sequences"
+          "Array",
+          "Divide and Conquer",
+          "Dynamic Programming"
+        ]
+      },
+      {
+        "id": 9,
+        "title": "Random Pick with Weight",
+        "difficulty": "Medium",
+        "frequency": 73,
+        "url": "https://leetcode.com/problems/random-pick-with-weight",
+        "topics": [
+          "Array",
+          "Math",
+          "Binary Search",
+          "Prefix Sum",
+          "Randomized"
+        ]
+      },
+      {
+        "id": 10,
+        "title": "Two Sum",
+        "difficulty": "Easy",
+        "frequency": 67,
+        "url": "https://leetcode.com/problems/two-sum",
+        "topics": [
+          "Array",
+          "Hash Table"
         ]
       }
     ],
@@ -169,7 +183,7 @@
         "id": 2,
         "title": "Intersection of Two Arrays II",
         "difficulty": "Easy",
-        "frequency": 85,
+        "frequency": 96,
         "url": "https://leetcode.com/problems/intersection-of-two-arrays-ii",
         "topics": [
           "Array",
@@ -183,7 +197,7 @@
         "id": 3,
         "title": "Flood Fill",
         "difficulty": "Easy",
-        "frequency": 78,
+        "frequency": 79,
         "url": "https://leetcode.com/problems/flood-fill",
         "topics": [
           "Array",
@@ -194,9 +208,32 @@
       },
       {
         "id": 4,
+        "title": "Valid Parentheses",
+        "difficulty": "Easy",
+        "frequency": 77,
+        "url": "https://leetcode.com/problems/valid-parentheses",
+        "topics": [
+          "String",
+          "Stack",
+          "Bracket Sequences"
+        ]
+      },
+      {
+        "id": 5,
+        "title": "Search in Rotated Sorted Array",
+        "difficulty": "Medium",
+        "frequency": 74,
+        "url": "https://leetcode.com/problems/search-in-rotated-sorted-array",
+        "topics": [
+          "Array",
+          "Binary Search"
+        ]
+      },
+      {
+        "id": 6,
         "title": "Ransom Note",
         "difficulty": "Easy",
-        "frequency": 78,
+        "frequency": 68,
         "url": "https://leetcode.com/problems/ransom-note",
         "topics": [
           "Hash Table",
@@ -205,32 +242,35 @@
         ]
       },
       {
-        "id": 5,
-        "title": "Two Sum",
-        "difficulty": "Easy",
-        "frequency": 78,
-        "url": "https://leetcode.com/problems/two-sum",
-        "topics": [
-          "Array",
-          "Hash Table"
-        ]
-      },
-      {
-        "id": 6,
-        "title": "Search in Rotated Sorted Array",
-        "difficulty": "Medium",
-        "frequency": 78,
-        "url": "https://leetcode.com/problems/search-in-rotated-sorted-array",
-        "topics": [
-          "Array",
-          "Binary Search"
-        ]
-      },
-      {
         "id": 7,
+        "title": "Set Mismatch",
+        "difficulty": "Easy",
+        "frequency": 67,
+        "url": "https://leetcode.com/problems/set-mismatch",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "Bit Manipulation",
+          "Sorting"
+        ]
+      },
+      {
+        "id": 8,
+        "title": "Maximum Subarray",
+        "difficulty": "Medium",
+        "frequency": 65,
+        "url": "https://leetcode.com/problems/maximum-subarray",
+        "topics": [
+          "Array",
+          "Divide and Conquer",
+          "Dynamic Programming"
+        ]
+      },
+      {
+        "id": 9,
         "title": "Random Pick with Weight",
         "difficulty": "Medium",
-        "frequency": 78,
+        "frequency": 62,
         "url": "https://leetcode.com/problems/random-pick-with-weight",
         "topics": [
           "Array",
@@ -241,40 +281,14 @@
         ]
       },
       {
-        "id": 8,
-        "title": "Maximum Subarray",
-        "difficulty": "Medium",
-        "frequency": 69,
-        "url": "https://leetcode.com/problems/maximum-subarray",
-        "topics": [
-          "Array",
-          "Divide and Conquer",
-          "Dynamic Programming"
-        ]
-      },
-      {
-        "id": 9,
-        "title": "Valid Parentheses",
-        "difficulty": "Easy",
-        "frequency": 69,
-        "url": "https://leetcode.com/problems/valid-parentheses",
-        "topics": [
-          "String",
-          "Stack",
-          "Bracket Sequences"
-        ]
-      },
-      {
         "id": 10,
-        "title": "Set Mismatch",
+        "title": "Two Sum",
         "difficulty": "Easy",
-        "frequency": 69,
-        "url": "https://leetcode.com/problems/set-mismatch",
+        "frequency": 57,
+        "url": "https://leetcode.com/problems/two-sum",
         "topics": [
           "Array",
-          "Hash Table",
-          "Bit Manipulation",
-          "Sorting"
+          "Hash Table"
         ]
       }
     ]

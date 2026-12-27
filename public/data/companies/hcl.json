@@ -2,7 +2,7 @@
   "name": "HCL",
   "slug": "HCL",
   "dataKey": "hcl",
-  "updatedAt": "2026-12-20T02:54:41.633Z",
+  "updatedAt": "2026-12-27T03:32:34.947Z",
   "problems": {
     "1. Thirty Days.csv": [
       {
@@ -44,7 +44,7 @@
         "id": 2,
         "title": "Two Sum",
         "difficulty": "Easy",
-        "frequency": 79,
+        "frequency": 92,
         "url": "https://leetcode.com/problems/two-sum",
         "topics": [
           "Array",
@@ -66,9 +66,20 @@
       },
       {
         "id": 2,
+        "title": "Single Number",
+        "difficulty": "Easy",
+        "frequency": 77,
+        "url": "https://leetcode.com/problems/single-number",
+        "topics": [
+          "Array",
+          "Bit Manipulation"
+        ]
+      },
+      {
+        "id": 3,
         "title": "Two Sum",
         "difficulty": "Easy",
-        "frequency": 88,
+        "frequency": 68,
         "url": "https://leetcode.com/problems/two-sum",
         "topics": [
           "Array",
@@ -92,7 +103,7 @@
         "id": 2,
         "title": "Valid Parentheses",
         "difficulty": "Easy",
-        "frequency": 83,
+        "frequency": 98,
         "url": "https://leetcode.com/problems/valid-parentheses",
         "topics": [
           "String",
@@ -102,21 +113,23 @@
       },
       {
         "id": 3,
-        "title": "Longest Substring Without Repeating Characters",
-        "difficulty": "Medium",
-        "frequency": 83,
-        "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters",
+        "title": "Trapping Rain Water",
+        "difficulty": "Hard",
+        "frequency": 86,
+        "url": "https://leetcode.com/problems/trapping-rain-water",
         "topics": [
-          "Hash Table",
-          "String",
-          "Sliding Window"
+          "Array",
+          "Two Pointers",
+          "Dynamic Programming",
+          "Stack",
+          "Monotonic Stack"
         ]
       },
       {
         "id": 4,
         "title": "Merge Sorted Array",
         "difficulty": "Easy",
-        "frequency": 83,
+        "frequency": 82,
         "url": "https://leetcode.com/problems/merge-sorted-array",
         "topics": [
           "Array",
@@ -128,7 +141,7 @@
         "id": 5,
         "title": "Valid Palindrome",
         "difficulty": "Easy",
-        "frequency": 83,
+        "frequency": 79,
         "url": "https://leetcode.com/problems/valid-palindrome",
         "topics": [
           "Two Pointers",
@@ -137,41 +150,31 @@
       },
       {
         "id": 6,
-        "title": "Trapping Rain Water",
-        "difficulty": "Hard",
-        "frequency": 76,
-        "url": "https://leetcode.com/problems/trapping-rain-water",
+        "title": "Minimum Size Subarray Sum",
+        "difficulty": "Medium",
+        "frequency": 73,
+        "url": "https://leetcode.com/problems/minimum-size-subarray-sum",
         "topics": [
           "Array",
-          "Two Pointers",
-          "Dynamic Programming",
-          "Stack",
-          "Monotonic Stack"
+          "Binary Search",
+          "Sliding Window",
+          "Prefix Sum"
         ]
       },
       {
         "id": 7,
-        "title": "Reverse String",
-        "difficulty": "Easy",
-        "frequency": 66,
-        "url": "https://leetcode.com/problems/reverse-string",
+        "title": "Maximum Subarray",
+        "difficulty": "Medium",
+        "frequency": 68,
+        "url": "https://leetcode.com/problems/maximum-subarray",
         "topics": [
-          "Two Pointers",
-          "String"
+          "Array",
+          "Divide and Conquer",
+          "Dynamic Programming"
         ]
       },
       {
         "id": 8,
-        "title": "Department Top Three Salaries",
-        "difficulty": "Hard",
-        "frequency": 66,
-        "url": "https://leetcode.com/problems/department-top-three-salaries",
-        "topics": [
-          "Database"
-        ]
-      },
-      {
-        "id": 9,
         "title": "Best Time to Buy and Sell Stock",
         "difficulty": "Easy",
         "frequency": 66,
@@ -182,20 +185,10 @@
         ]
       },
       {
-        "id": 10,
-        "title": "Second Highest Salary",
-        "difficulty": "Medium",
-        "frequency": 66,
-        "url": "https://leetcode.com/problems/second-highest-salary",
-        "topics": [
-          "Database"
-        ]
-      },
-      {
-        "id": 11,
+        "id": 9,
         "title": "Missing Number",
         "difficulty": "Easy",
-        "frequency": 66,
+        "frequency": 65,
         "url": "https://leetcode.com/problems/missing-number",
         "topics": [
           "Array",
@@ -207,22 +200,22 @@
         ]
       },
       {
-        "id": 12,
-        "title": "Maximum Subarray",
+        "id": 10,
+        "title": "Longest Substring Without Repeating Characters",
         "difficulty": "Medium",
-        "frequency": 66,
-        "url": "https://leetcode.com/problems/maximum-subarray",
+        "frequency": 64,
+        "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters",
         "topics": [
-          "Array",
-          "Divide and Conquer",
-          "Dynamic Programming"
+          "Hash Table",
+          "String",
+          "Sliding Window"
         ]
       },
       {
-        "id": 13,
+        "id": 11,
         "title": "Palindromic Substrings",
         "difficulty": "Medium",
-        "frequency": 66,
+        "frequency": 55,
         "url": "https://leetcode.com/problems/palindromic-substrings",
         "topics": [
           "Two Pointers",
@@ -231,50 +224,37 @@
         ]
       },
       {
-        "id": 14,
+        "id": 12,
         "title": "Palindrome Number",
         "difficulty": "Easy",
-        "frequency": 66,
+        "frequency": 39,
         "url": "https://leetcode.com/problems/palindrome-number",
         "topics": [
           "Math"
-        ]
-      },
-      {
-        "id": 15,
-        "title": "Minimum Size Subarray Sum",
-        "difficulty": "Medium",
-        "frequency": 66,
-        "url": "https://leetcode.com/problems/minimum-size-subarray-sum",
-        "topics": [
-          "Array",
-          "Binary Search",
-          "Sliding Window",
-          "Prefix Sum"
         ]
       }
     ],
     "5. All.csv": [
       {
         "id": 1,
-        "title": "Two Sum",
-        "difficulty": "Easy",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/two-sum",
-        "topics": [
-          "Array",
-          "Hash Table"
-        ]
-      },
-      {
-        "id": 2,
         "title": "Best Time to Buy and Sell Stock",
         "difficulty": "Easy",
-        "frequency": 89,
+        "frequency": 100,
         "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock",
         "topics": [
           "Array",
           "Dynamic Programming"
+        ]
+      },
+      {
+        "id": 2,
+        "title": "Two Sum",
+        "difficulty": "Easy",
+        "frequency": 94,
+        "url": "https://leetcode.com/problems/two-sum",
+        "topics": [
+          "Array",
+          "Hash Table"
         ]
       },
       {
@@ -291,54 +271,9 @@
       },
       {
         "id": 4,
-        "title": "Longest Substring Without Repeating Characters",
-        "difficulty": "Medium",
-        "frequency": 76,
-        "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters",
-        "topics": [
-          "Hash Table",
-          "String",
-          "Sliding Window"
-        ]
-      },
-      {
-        "id": 5,
-        "title": "Merge Sorted Array",
-        "difficulty": "Easy",
-        "frequency": 76,
-        "url": "https://leetcode.com/problems/merge-sorted-array",
-        "topics": [
-          "Array",
-          "Two Pointers",
-          "Sorting"
-        ]
-      },
-      {
-        "id": 6,
-        "title": "Valid Palindrome",
-        "difficulty": "Easy",
-        "frequency": 76,
-        "url": "https://leetcode.com/problems/valid-palindrome",
-        "topics": [
-          "Two Pointers",
-          "String"
-        ]
-      },
-      {
-        "id": 7,
-        "title": "Second Highest Salary",
-        "difficulty": "Medium",
-        "frequency": 69,
-        "url": "https://leetcode.com/problems/second-highest-salary",
-        "topics": [
-          "Database"
-        ]
-      },
-      {
-        "id": 8,
         "title": "Maximum Subarray",
         "difficulty": "Medium",
-        "frequency": 69,
+        "frequency": 73,
         "url": "https://leetcode.com/problems/maximum-subarray",
         "topics": [
           "Array",
@@ -347,10 +282,10 @@
         ]
       },
       {
-        "id": 9,
+        "id": 5,
         "title": "Trapping Rain Water",
         "difficulty": "Hard",
-        "frequency": 69,
+        "frequency": 71,
         "url": "https://leetcode.com/problems/trapping-rain-water",
         "topics": [
           "Array",
@@ -361,43 +296,94 @@
         ]
       },
       {
-        "id": 10,
-        "title": "Reverse String",
+        "id": 6,
+        "title": "Group Anagrams",
+        "difficulty": "Medium",
+        "frequency": 70,
+        "url": "https://leetcode.com/problems/group-anagrams",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "String",
+          "Sorting"
+        ]
+      },
+      {
+        "id": 7,
+        "title": "Single Number",
         "difficulty": "Easy",
-        "frequency": 60,
-        "url": "https://leetcode.com/problems/reverse-string",
+        "frequency": 69,
+        "url": "https://leetcode.com/problems/single-number",
+        "topics": [
+          "Array",
+          "Bit Manipulation"
+        ]
+      },
+      {
+        "id": 8,
+        "title": "Merge Sorted Array",
+        "difficulty": "Easy",
+        "frequency": 67,
+        "url": "https://leetcode.com/problems/merge-sorted-array",
+        "topics": [
+          "Array",
+          "Two Pointers",
+          "Sorting"
+        ]
+      },
+      {
+        "id": 9,
+        "title": "Valid Palindrome",
+        "difficulty": "Easy",
+        "frequency": 64,
+        "url": "https://leetcode.com/problems/valid-palindrome",
         "topics": [
           "Two Pointers",
           "String"
         ]
       },
       {
-        "id": 11,
-        "title": "Department Top Three Salaries",
-        "difficulty": "Hard",
-        "frequency": 60,
-        "url": "https://leetcode.com/problems/department-top-three-salaries",
+        "id": 10,
+        "title": "Longest Palindromic Substring",
+        "difficulty": "Medium",
+        "frequency": 64,
+        "url": "https://leetcode.com/problems/longest-palindromic-substring",
         "topics": [
-          "Database"
+          "Two Pointers",
+          "String",
+          "Dynamic Programming",
+          "Manacher"
+        ]
+      },
+      {
+        "id": 11,
+        "title": "Minimum Size Subarray Sum",
+        "difficulty": "Medium",
+        "frequency": 59,
+        "url": "https://leetcode.com/problems/minimum-size-subarray-sum",
+        "topics": [
+          "Array",
+          "Binary Search",
+          "Sliding Window",
+          "Prefix Sum"
         ]
       },
       {
         "id": 12,
-        "title": "Palindromic Substrings",
-        "difficulty": "Medium",
-        "frequency": 60,
-        "url": "https://leetcode.com/problems/palindromic-substrings",
+        "title": "Valid Perfect Square",
+        "difficulty": "Easy",
+        "frequency": 55,
+        "url": "https://leetcode.com/problems/valid-perfect-square",
         "topics": [
-          "Two Pointers",
-          "String",
-          "Dynamic Programming"
+          "Math",
+          "Binary Search"
         ]
       },
       {
         "id": 13,
         "title": "Missing Number",
         "difficulty": "Easy",
-        "frequency": 60,
+        "frequency": 52,
         "url": "https://leetcode.com/problems/missing-number",
         "topics": [
           "Array",
@@ -410,49 +396,46 @@
       },
       {
         "id": 14,
-        "title": "Minimum Size Subarray Sum",
+        "title": "Longest Substring Without Repeating Characters",
         "difficulty": "Medium",
-        "frequency": 60,
-        "url": "https://leetcode.com/problems/minimum-size-subarray-sum",
+        "frequency": 51,
+        "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters",
         "topics": [
-          "Array",
-          "Binary Search",
-          "Sliding Window",
-          "Prefix Sum"
+          "Hash Table",
+          "String",
+          "Sliding Window"
         ]
       },
       {
         "id": 15,
-        "title": "Valid Perfect Square",
-        "difficulty": "Easy",
-        "frequency": 60,
-        "url": "https://leetcode.com/problems/valid-perfect-square",
+        "title": "Palindromic Substrings",
+        "difficulty": "Medium",
+        "frequency": 43,
+        "url": "https://leetcode.com/problems/palindromic-substrings",
         "topics": [
-          "Math",
-          "Binary Search"
+          "Two Pointers",
+          "String",
+          "Dynamic Programming"
         ]
       },
       {
         "id": 16,
-        "title": "Palindrome Number",
-        "difficulty": "Easy",
-        "frequency": 60,
-        "url": "https://leetcode.com/problems/palindrome-number",
+        "title": "Second Highest Salary",
+        "difficulty": "Medium",
+        "frequency": 42,
+        "url": "https://leetcode.com/problems/second-highest-salary",
         "topics": [
-          "Math"
+          "Database"
         ]
       },
       {
         "id": 17,
-        "title": "Group Anagrams",
-        "difficulty": "Medium",
-        "frequency": 60,
-        "url": "https://leetcode.com/problems/group-anagrams",
+        "title": "Palindrome Number",
+        "difficulty": "Easy",
+        "frequency": 29,
+        "url": "https://leetcode.com/problems/palindrome-number",
         "topics": [
-          "Array",
-          "Hash Table",
-          "String",
-          "Sorting"
+          "Math"
         ]
       }
     ]

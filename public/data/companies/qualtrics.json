@@ -2,7 +2,7 @@
   "name": "Qualtrics",
   "slug": "Qualtrics",
   "dataKey": "qualtrics",
-  "updatedAt": "2026-12-20T02:54:41.697Z",
+  "updatedAt": "2026-12-27T03:32:35.069Z",
   "problems": {
     "1. Thirty Days.csv": [],
     "2. Three Months.csv": [],
@@ -22,30 +22,6 @@
       },
       {
         "id": 2,
-        "title": "Minimum Window Substring",
-        "difficulty": "Hard",
-        "frequency": 69,
-        "url": "https://leetcode.com/problems/minimum-window-substring",
-        "topics": [
-          "Hash Table",
-          "String",
-          "Sliding Window"
-        ]
-      },
-      {
-        "id": 3,
-        "title": "Maximal Square",
-        "difficulty": "Medium",
-        "frequency": 69,
-        "url": "https://leetcode.com/problems/maximal-square",
-        "topics": [
-          "Array",
-          "Dynamic Programming",
-          "Matrix"
-        ]
-      },
-      {
-        "id": 4,
         "title": "Flood Fill",
         "difficulty": "Easy",
         "frequency": 69,
@@ -56,23 +32,35 @@
           "Breadth-First Search",
           "Matrix"
         ]
+      },
+      {
+        "id": 3,
+        "title": "Maximal Square",
+        "difficulty": "Medium",
+        "frequency": 52,
+        "url": "https://leetcode.com/problems/maximal-square",
+        "topics": [
+          "Array",
+          "Dynamic Programming",
+          "Matrix"
+        ]
+      },
+      {
+        "id": 4,
+        "title": "Minimum Window Substring",
+        "difficulty": "Hard",
+        "frequency": 50,
+        "url": "https://leetcode.com/problems/minimum-window-substring",
+        "topics": [
+          "Hash Table",
+          "String",
+          "Sliding Window"
+        ]
       }
     ],
     "5. All.csv": [
       {
         "id": 1,
-        "title": "Asteroid Collision",
-        "difficulty": "Medium",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/asteroid-collision",
-        "topics": [
-          "Array",
-          "Stack",
-          "Simulation"
-        ]
-      },
-      {
-        "id": 2,
         "title": "Count Square Sum Triples",
         "difficulty": "Easy",
         "frequency": 100,
@@ -83,22 +71,35 @@
         ]
       },
       {
-        "id": 3,
-        "title": "Minimum Window Substring",
-        "difficulty": "Hard",
-        "frequency": 69,
-        "url": "https://leetcode.com/problems/minimum-window-substring",
+        "id": 2,
+        "title": "Asteroid Collision",
+        "difficulty": "Medium",
+        "frequency": 84,
+        "url": "https://leetcode.com/problems/asteroid-collision",
         "topics": [
-          "Hash Table",
-          "String",
-          "Sliding Window"
+          "Array",
+          "Stack",
+          "Simulation"
+        ]
+      },
+      {
+        "id": 3,
+        "title": "Flood Fill",
+        "difficulty": "Easy",
+        "frequency": 52,
+        "url": "https://leetcode.com/problems/flood-fill",
+        "topics": [
+          "Array",
+          "Depth-First Search",
+          "Breadth-First Search",
+          "Matrix"
         ]
       },
       {
         "id": 4,
         "title": "Maximal Square",
         "difficulty": "Medium",
-        "frequency": 69,
+        "frequency": 38,
         "url": "https://leetcode.com/problems/maximal-square",
         "topics": [
           "Array",
@@ -108,15 +109,14 @@
       },
       {
         "id": 5,
-        "title": "Flood Fill",
-        "difficulty": "Easy",
-        "frequency": 69,
-        "url": "https://leetcode.com/problems/flood-fill",
+        "title": "Minimum Window Substring",
+        "difficulty": "Hard",
+        "frequency": 36,
+        "url": "https://leetcode.com/problems/minimum-window-substring",
         "topics": [
-          "Array",
-          "Depth-First Search",
-          "Breadth-First Search",
-          "Matrix"
+          "Hash Table",
+          "String",
+          "Sliding Window"
         ]
       }
     ]

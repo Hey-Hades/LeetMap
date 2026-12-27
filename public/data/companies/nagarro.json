@@ -2,7 +2,7 @@
   "name": "Nagarro",
   "slug": "Nagarro",
   "dataKey": "nagarro",
-  "updatedAt": "2026-12-20T02:54:41.681Z",
+  "updatedAt": "2026-12-27T03:32:35.031Z",
   "problems": {
     "1. Thirty Days.csv": [],
     "2. Three Months.csv": [],
@@ -10,56 +10,6 @@
     "4. More Than Six Months.csv": [
       {
         "id": 1,
-        "title": "Longest Substring Without Repeating Characters",
-        "difficulty": "Medium",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters",
-        "topics": [
-          "Hash Table",
-          "String",
-          "Sliding Window"
-        ]
-      },
-      {
-        "id": 2,
-        "title": "Valid Anagram",
-        "difficulty": "Easy",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/valid-anagram",
-        "topics": [
-          "Hash Table",
-          "String",
-          "Sorting"
-        ]
-      },
-      {
-        "id": 3,
-        "title": "Implement Stack using Queues",
-        "difficulty": "Easy",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/implement-stack-using-queues",
-        "topics": [
-          "Stack",
-          "Design",
-          "Queue"
-        ]
-      },
-      {
-        "id": 4,
-        "title": "Sort Colors",
-        "difficulty": "Medium",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/sort-colors",
-        "topics": [
-          "Array",
-          "Two Pointers",
-          "Sorting",
-          "Quicksort",
-          "Bubble Sort"
-        ]
-      },
-      {
-        "id": 5,
         "title": "Linked List Cycle",
         "difficulty": "Easy",
         "frequency": 100,
@@ -69,6 +19,31 @@
           "Linked List",
           "Two Pointers",
           "Floyd's Cycle Finding Algorithm"
+        ]
+      },
+      {
+        "id": 2,
+        "title": "Implement Stack using Queues",
+        "difficulty": "Easy",
+        "frequency": 87,
+        "url": "https://leetcode.com/problems/implement-stack-using-queues",
+        "topics": [
+          "Stack",
+          "Design",
+          "Queue"
+        ]
+      },
+      {
+        "id": 3,
+        "title": "Using a Robot to Print the Lexicographically Smallest String",
+        "difficulty": "Medium",
+        "frequency": 71,
+        "url": "https://leetcode.com/problems/using-a-robot-to-print-the-lexicographically-smallest-string",
+        "topics": [
+          "Hash Table",
+          "String",
+          "Stack",
+          "Greedy"
         ]
       }
     ],
@@ -97,59 +72,9 @@
       },
       {
         "id": 3,
-        "title": "Longest Substring Without Repeating Characters",
-        "difficulty": "Medium",
-        "frequency": 67,
-        "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters",
-        "topics": [
-          "Hash Table",
-          "String",
-          "Sliding Window"
-        ]
-      },
-      {
-        "id": 4,
-        "title": "Valid Anagram",
-        "difficulty": "Easy",
-        "frequency": 67,
-        "url": "https://leetcode.com/problems/valid-anagram",
-        "topics": [
-          "Hash Table",
-          "String",
-          "Sorting"
-        ]
-      },
-      {
-        "id": 5,
-        "title": "Implement Stack using Queues",
-        "difficulty": "Easy",
-        "frequency": 67,
-        "url": "https://leetcode.com/problems/implement-stack-using-queues",
-        "topics": [
-          "Stack",
-          "Design",
-          "Queue"
-        ]
-      },
-      {
-        "id": 6,
-        "title": "Sort Colors",
-        "difficulty": "Medium",
-        "frequency": 67,
-        "url": "https://leetcode.com/problems/sort-colors",
-        "topics": [
-          "Array",
-          "Two Pointers",
-          "Sorting",
-          "Quicksort",
-          "Bubble Sort"
-        ]
-      },
-      {
-        "id": 7,
         "title": "Linked List Cycle",
         "difficulty": "Easy",
-        "frequency": 67,
+        "frequency": 54,
         "url": "https://leetcode.com/problems/linked-list-cycle",
         "topics": [
           "Hash Table",
@@ -159,10 +84,35 @@
         ]
       },
       {
-        "id": 8,
+        "id": 4,
+        "title": "Remove K Digits",
+        "difficulty": "Medium",
+        "frequency": 52,
+        "url": "https://leetcode.com/problems/remove-k-digits",
+        "topics": [
+          "String",
+          "Stack",
+          "Greedy",
+          "Monotonic Stack"
+        ]
+      },
+      {
+        "id": 5,
+        "title": "Implement Stack using Queues",
+        "difficulty": "Easy",
+        "frequency": 45,
+        "url": "https://leetcode.com/problems/implement-stack-using-queues",
+        "topics": [
+          "Stack",
+          "Design",
+          "Queue"
+        ]
+      },
+      {
+        "id": 6,
         "title": "Using a Robot to Print the Lexicographically Smallest String",
         "difficulty": "Medium",
-        "frequency": 67,
+        "frequency": 36,
         "url": "https://leetcode.com/problems/using-a-robot-to-print-the-lexicographically-smallest-string",
         "topics": [
           "Hash Table",

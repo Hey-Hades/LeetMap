@@ -2,7 +2,7 @@
   "name": "Arcesium",
   "slug": "Arcesium",
   "dataKey": "arcesium",
-  "updatedAt": "2026-12-20T02:54:41.551Z",
+  "updatedAt": "2026-12-27T03:32:34.820Z",
   "problems": {
     "1. Thirty Days.csv": [],
     "2. Three Months.csv": [
@@ -72,20 +72,6 @@
       },
       {
         "id": 2,
-        "title": "Russian Doll Envelopes",
-        "difficulty": "Hard",
-        "frequency": 84,
-        "url": "https://leetcode.com/problems/russian-doll-envelopes",
-        "topics": [
-          "Array",
-          "Binary Search",
-          "Dynamic Programming",
-          "Sorting",
-          "Longest Increasing Subsequence"
-        ]
-      },
-      {
-        "id": 3,
         "title": "Beautiful Towers II",
         "difficulty": "Medium",
         "frequency": 84,
@@ -94,6 +80,20 @@
           "Array",
           "Stack",
           "Monotonic Stack"
+        ]
+      },
+      {
+        "id": 3,
+        "title": "Russian Doll Envelopes",
+        "difficulty": "Hard",
+        "frequency": 83,
+        "url": "https://leetcode.com/problems/russian-doll-envelopes",
+        "topics": [
+          "Array",
+          "Binary Search",
+          "Dynamic Programming",
+          "Sorting",
+          "Longest Increasing Subsequence"
         ]
       }
     ],
@@ -113,9 +113,32 @@
       },
       {
         "id": 2,
+        "title": "Maximum Length of Subarray With Positive Product",
+        "difficulty": "Medium",
+        "frequency": 76,
+        "url": "https://leetcode.com/problems/maximum-length-of-subarray-with-positive-product",
+        "topics": [
+          "Array",
+          "Dynamic Programming",
+          "Greedy"
+        ]
+      },
+      {
+        "id": 3,
+        "title": "Minimum Swaps to Group All 1's Together II",
+        "difficulty": "Medium",
+        "frequency": 76,
+        "url": "https://leetcode.com/problems/minimum-swaps-to-group-all-1s-together-ii",
+        "topics": [
+          "Array",
+          "Sliding Window"
+        ]
+      },
+      {
+        "id": 4,
         "title": "Partition Array Into Two Arrays to Minimize Sum Difference",
         "difficulty": "Hard",
-        "frequency": 96,
+        "frequency": 71,
         "url": "https://leetcode.com/problems/partition-array-into-two-arrays-to-minimize-sum-difference",
         "topics": [
           "Array",
@@ -127,56 +150,6 @@
           "Sorting",
           "Ordered Set",
           "Bitmask"
-        ]
-      },
-      {
-        "id": 3,
-        "title": "Minimum Swaps to Group All 1's Together II",
-        "difficulty": "Medium",
-        "frequency": 80,
-        "url": "https://leetcode.com/problems/minimum-swaps-to-group-all-1s-together-ii",
-        "topics": [
-          "Array",
-          "Sliding Window"
-        ]
-      },
-      {
-        "id": 4,
-        "title": "Median of Two Sorted Arrays",
-        "difficulty": "Hard",
-        "frequency": 70,
-        "url": "https://leetcode.com/problems/median-of-two-sorted-arrays",
-        "topics": [
-          "Array",
-          "Binary Search",
-          "Divide and Conquer"
-        ]
-      },
-      {
-        "id": 5,
-        "title": "Sudoku Solver",
-        "difficulty": "Hard",
-        "frequency": 70,
-        "url": "https://leetcode.com/problems/sudoku-solver",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "Backtracking",
-          "Matrix",
-          "Algorithm X",
-          "Dancing Links"
-        ]
-      },
-      {
-        "id": 6,
-        "title": "Maximum Length of Subarray With Positive Product",
-        "difficulty": "Medium",
-        "frequency": 70,
-        "url": "https://leetcode.com/problems/maximum-length-of-subarray-with-positive-product",
-        "topics": [
-          "Array",
-          "Dynamic Programming",
-          "Greedy"
         ]
       }
     ],
@@ -195,9 +168,60 @@
       },
       {
         "id": 2,
+        "title": "Count Collisions on a Road",
+        "difficulty": "Medium",
+        "frequency": 98,
+        "url": "https://leetcode.com/problems/count-collisions-on-a-road",
+        "topics": [
+          "String",
+          "Stack",
+          "Simulation"
+        ]
+      },
+      {
+        "id": 3,
+        "title": "Cycle Length Queries in a Tree",
+        "difficulty": "Hard",
+        "frequency": 97,
+        "url": "https://leetcode.com/problems/cycle-length-queries-in-a-tree",
+        "topics": [
+          "Array",
+          "Tree",
+          "Binary Tree",
+          "Binary Lifting",
+          "Lowest Common Ancestor"
+        ]
+      },
+      {
+        "id": 4,
+        "title": "Maximize the Confusion of an Exam",
+        "difficulty": "Medium",
+        "frequency": 97,
+        "url": "https://leetcode.com/problems/maximize-the-confusion-of-an-exam",
+        "topics": [
+          "String",
+          "Binary Search",
+          "Sliding Window",
+          "Prefix Sum"
+        ]
+      },
+      {
+        "id": 5,
+        "title": "Number of People Aware of a Secret",
+        "difficulty": "Medium",
+        "frequency": 97,
+        "url": "https://leetcode.com/problems/number-of-people-aware-of-a-secret",
+        "topics": [
+          "Dynamic Programming",
+          "Queue",
+          "Simulation"
+        ]
+      },
+      {
+        "id": 6,
         "title": "Partition Array Into Two Arrays to Minimize Sum Difference",
         "difficulty": "Hard",
-        "frequency": 100,
+        "frequency": 81,
         "url": "https://leetcode.com/problems/partition-array-into-two-arrays-to-minimize-sum-difference",
         "topics": [
           "Array",
@@ -212,61 +236,10 @@
         ]
       },
       {
-        "id": 3,
-        "title": "Count Collisions on a Road",
-        "difficulty": "Medium",
-        "frequency": 98,
-        "url": "https://leetcode.com/problems/count-collisions-on-a-road",
-        "topics": [
-          "String",
-          "Stack",
-          "Simulation"
-        ]
-      },
-      {
-        "id": 4,
-        "title": "Cycle Length Queries in a Tree",
-        "difficulty": "Hard",
-        "frequency": 95,
-        "url": "https://leetcode.com/problems/cycle-length-queries-in-a-tree",
-        "topics": [
-          "Array",
-          "Tree",
-          "Binary Tree",
-          "Binary Lifting",
-          "Lowest Common Ancestor"
-        ]
-      },
-      {
-        "id": 5,
-        "title": "Maximize the Confusion of an Exam",
-        "difficulty": "Medium",
-        "frequency": 95,
-        "url": "https://leetcode.com/problems/maximize-the-confusion-of-an-exam",
-        "topics": [
-          "String",
-          "Binary Search",
-          "Sliding Window",
-          "Prefix Sum"
-        ]
-      },
-      {
-        "id": 6,
-        "title": "Number of People Aware of a Secret",
-        "difficulty": "Medium",
-        "frequency": 95,
-        "url": "https://leetcode.com/problems/number-of-people-aware-of-a-secret",
-        "topics": [
-          "Dynamic Programming",
-          "Queue",
-          "Simulation"
-        ]
-      },
-      {
         "id": 7,
         "title": "House Robber IV",
         "difficulty": "Medium",
-        "frequency": 91,
+        "frequency": 72,
         "url": "https://leetcode.com/problems/house-robber-iv",
         "topics": [
           "Array",
@@ -277,32 +250,35 @@
       },
       {
         "id": 8,
-        "title": "Minimum Swaps to Group All 1's Together II",
+        "title": "Beautiful Towers II",
         "difficulty": "Medium",
-        "frequency": 71,
-        "url": "https://leetcode.com/problems/minimum-swaps-to-group-all-1s-together-ii",
+        "frequency": 59,
+        "url": "https://leetcode.com/problems/beautiful-towers-ii",
         "topics": [
           "Array",
-          "Sliding Window"
+          "Stack",
+          "Monotonic Stack"
         ]
       },
       {
         "id": 9,
-        "title": "Median of Two Sorted Arrays",
+        "title": "Russian Doll Envelopes",
         "difficulty": "Hard",
-        "frequency": 61,
-        "url": "https://leetcode.com/problems/median-of-two-sorted-arrays",
+        "frequency": 59,
+        "url": "https://leetcode.com/problems/russian-doll-envelopes",
         "topics": [
           "Array",
           "Binary Search",
-          "Divide and Conquer"
+          "Dynamic Programming",
+          "Sorting",
+          "Longest Increasing Subsequence"
         ]
       },
       {
         "id": 10,
         "title": "Find Median from Data Stream",
         "difficulty": "Hard",
-        "frequency": 61,
+        "frequency": 52,
         "url": "https://leetcode.com/problems/find-median-from-data-stream",
         "topics": [
           "Two Pointers",
@@ -314,55 +290,25 @@
       },
       {
         "id": 11,
-        "title": "Russian Doll Envelopes",
-        "difficulty": "Hard",
-        "frequency": 61,
-        "url": "https://leetcode.com/problems/russian-doll-envelopes",
+        "title": "Minimum Swaps to Group All 1's Together II",
+        "difficulty": "Medium",
+        "frequency": 52,
+        "url": "https://leetcode.com/problems/minimum-swaps-to-group-all-1s-together-ii",
         "topics": [
           "Array",
-          "Binary Search",
-          "Dynamic Programming",
-          "Sorting",
-          "Longest Increasing Subsequence"
+          "Sliding Window"
         ]
       },
       {
         "id": 12,
         "title": "Longest Consecutive Sequence",
         "difficulty": "Medium",
-        "frequency": 61,
+        "frequency": 44,
         "url": "https://leetcode.com/problems/longest-consecutive-sequence",
         "topics": [
           "Array",
           "Hash Table",
           "Union-Find"
-        ]
-      },
-      {
-        "id": 13,
-        "title": "Sudoku Solver",
-        "difficulty": "Hard",
-        "frequency": 61,
-        "url": "https://leetcode.com/problems/sudoku-solver",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "Backtracking",
-          "Matrix",
-          "Algorithm X",
-          "Dancing Links"
-        ]
-      },
-      {
-        "id": 14,
-        "title": "Beautiful Towers II",
-        "difficulty": "Medium",
-        "frequency": 61,
-        "url": "https://leetcode.com/problems/beautiful-towers-ii",
-        "topics": [
-          "Array",
-          "Stack",
-          "Monotonic Stack"
         ]
       }
     ]

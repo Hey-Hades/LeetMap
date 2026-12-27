@@ -2,7 +2,7 @@
   "name": "Coinbase",
   "slug": "Coinbase",
   "dataKey": "coinbase",
-  "updatedAt": "2026-12-20T02:54:41.580Z",
+  "updatedAt": "2026-12-27T03:32:34.871Z",
   "problems": {
     "1. Thirty Days.csv": [],
     "2. Three Months.csv": [],
@@ -25,7 +25,7 @@
         "id": 2,
         "title": "Time Based Key-Value Store",
         "difficulty": "Medium",
-        "frequency": 91,
+        "frequency": 92,
         "url": "https://leetcode.com/problems/time-based-key-value-store",
         "topics": [
           "Hash Table",
@@ -38,7 +38,7 @@
         "id": 3,
         "title": "Zigzag Iterator",
         "difficulty": "Medium",
-        "frequency": 90,
+        "frequency": 87,
         "url": "https://leetcode.com/problems/zigzag-iterator",
         "topics": [
           "Array",
@@ -51,7 +51,7 @@
         "id": 4,
         "title": "Design In-Memory File System",
         "difficulty": "Hard",
-        "frequency": 81,
+        "frequency": 77,
         "url": "https://leetcode.com/problems/design-in-memory-file-system",
         "topics": [
           "Hash Table",
@@ -65,7 +65,7 @@
         "id": 5,
         "title": "Random Pick with Weight",
         "difficulty": "Medium",
-        "frequency": 73,
+        "frequency": 74,
         "url": "https://leetcode.com/problems/random-pick-with-weight",
         "topics": [
           "Array",
@@ -77,9 +77,22 @@
       },
       {
         "id": 6,
+        "title": "Design Circular Queue",
+        "difficulty": "Medium",
+        "frequency": 55,
+        "url": "https://leetcode.com/problems/design-circular-queue",
+        "topics": [
+          "Array",
+          "Linked List",
+          "Design",
+          "Queue"
+        ]
+      },
+      {
+        "id": 7,
         "title": "Design File System",
         "difficulty": "Medium",
-        "frequency": 52,
+        "frequency": 50,
         "url": "https://leetcode.com/problems/design-file-system",
         "topics": [
           "Hash Table",
@@ -89,49 +102,34 @@
         ]
       },
       {
-        "id": 7,
+        "id": 8,
         "title": "Best Time to Buy and Sell Stock",
         "difficulty": "Easy",
-        "frequency": 52,
+        "frequency": 36,
         "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock",
         "topics": [
           "Array",
           "Dynamic Programming"
-        ]
-      },
-      {
-        "id": 8,
-        "title": "Course Schedule II",
-        "difficulty": "Medium",
-        "frequency": 52,
-        "url": "https://leetcode.com/problems/course-schedule-ii",
-        "topics": [
-          "Depth-First Search",
-          "Breadth-First Search",
-          "Graph Theory",
-          "Topological Sort"
-        ]
-      },
-      {
-        "id": 9,
-        "title": "Design Circular Queue",
-        "difficulty": "Medium",
-        "frequency": 52,
-        "url": "https://leetcode.com/problems/design-circular-queue",
-        "topics": [
-          "Array",
-          "Linked List",
-          "Design",
-          "Queue"
         ]
       }
     ],
     "5. All.csv": [
       {
         "id": 1,
+        "title": "Decode the Message",
+        "difficulty": "Easy",
+        "frequency": 100,
+        "url": "https://leetcode.com/problems/decode-the-message",
+        "topics": [
+          "Hash Table",
+          "String"
+        ]
+      },
+      {
+        "id": 2,
         "title": "Simple Bank System",
         "difficulty": "Medium",
-        "frequency": 100,
+        "frequency": 97,
         "url": "https://leetcode.com/problems/simple-bank-system",
         "topics": [
           "Array",
@@ -141,10 +139,10 @@
         ]
       },
       {
-        "id": 2,
+        "id": 3,
         "title": "Time Based Key-Value Store",
         "difficulty": "Medium",
-        "frequency": 91,
+        "frequency": 89,
         "url": "https://leetcode.com/problems/time-based-key-value-store",
         "topics": [
           "Hash Table",
@@ -154,10 +152,10 @@
         ]
       },
       {
-        "id": 3,
+        "id": 4,
         "title": "Zigzag Iterator",
         "difficulty": "Medium",
-        "frequency": 89,
+        "frequency": 84,
         "url": "https://leetcode.com/problems/zigzag-iterator",
         "topics": [
           "Array",
@@ -167,10 +165,10 @@
         ]
       },
       {
-        "id": 4,
+        "id": 5,
         "title": "Design In-Memory File System",
         "difficulty": "Hard",
-        "frequency": 81,
+        "frequency": 74,
         "url": "https://leetcode.com/problems/design-in-memory-file-system",
         "topics": [
           "Hash Table",
@@ -181,21 +179,10 @@
         ]
       },
       {
-        "id": 5,
-        "title": "Decode the Message",
-        "difficulty": "Easy",
-        "frequency": 81,
-        "url": "https://leetcode.com/problems/decode-the-message",
-        "topics": [
-          "Hash Table",
-          "String"
-        ]
-      },
-      {
         "id": 6,
         "title": "Random Pick with Weight",
         "difficulty": "Medium",
-        "frequency": 73,
+        "frequency": 71,
         "url": "https://leetcode.com/problems/random-pick-with-weight",
         "topics": [
           "Array",
@@ -207,33 +194,20 @@
       },
       {
         "id": 7,
-        "title": "Design File System",
+        "title": "Minimize Result by Adding Parentheses to Expression",
         "difficulty": "Medium",
-        "frequency": 51,
-        "url": "https://leetcode.com/problems/design-file-system",
+        "frequency": 56,
+        "url": "https://leetcode.com/problems/minimize-result-by-adding-parentheses-to-expression",
         "topics": [
-          "Hash Table",
           "String",
-          "Design",
-          "Trie"
+          "Enumeration"
         ]
       },
       {
         "id": 8,
-        "title": "Best Time to Buy and Sell Stock",
-        "difficulty": "Easy",
-        "frequency": 51,
-        "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock",
-        "topics": [
-          "Array",
-          "Dynamic Programming"
-        ]
-      },
-      {
-        "id": 9,
         "title": "Design Circular Queue",
         "difficulty": "Medium",
-        "frequency": 51,
+        "frequency": 52,
         "url": "https://leetcode.com/problems/design-circular-queue",
         "topics": [
           "Array",
@@ -243,27 +217,27 @@
         ]
       },
       {
-        "id": 10,
-        "title": "Course Schedule II",
+        "id": 9,
+        "title": "Design File System",
         "difficulty": "Medium",
-        "frequency": 51,
-        "url": "https://leetcode.com/problems/course-schedule-ii",
+        "frequency": 47,
+        "url": "https://leetcode.com/problems/design-file-system",
         "topics": [
-          "Depth-First Search",
-          "Breadth-First Search",
-          "Graph Theory",
-          "Topological Sort"
+          "Hash Table",
+          "String",
+          "Design",
+          "Trie"
         ]
       },
       {
-        "id": 11,
-        "title": "Minimize Result by Adding Parentheses to Expression",
-        "difficulty": "Medium",
-        "frequency": 51,
-        "url": "https://leetcode.com/problems/minimize-result-by-adding-parentheses-to-expression",
+        "id": 10,
+        "title": "Best Time to Buy and Sell Stock",
+        "difficulty": "Easy",
+        "frequency": 33,
+        "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock",
         "topics": [
-          "String",
-          "Enumeration"
+          "Array",
+          "Dynamic Programming"
         ]
       }
     ]

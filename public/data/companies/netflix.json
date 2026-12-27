@@ -2,43 +2,30 @@
   "name": "Netflix",
   "slug": "Netflix",
   "dataKey": "netflix",
-  "updatedAt": "2026-12-20T02:54:41.682Z",
+  "updatedAt": "2026-12-27T03:32:35.034Z",
   "problems": {
     "1. Thirty Days.csv": [],
     "2. Three Months.csv": [],
     "3. Six Months.csv": [
       {
         "id": 1,
-        "title": "Cache With Time Limit",
-        "difficulty": "Medium",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/cache-with-time-limit",
-        "topics": []
-      },
-      {
-        "id": 2,
-        "title": "Time Based Key-Value Store",
-        "difficulty": "Medium",
-        "frequency": 75,
-        "url": "https://leetcode.com/problems/time-based-key-value-store",
-        "topics": [
-          "Hash Table",
-          "String",
-          "Binary Search",
-          "Design"
-        ]
-      },
-      {
-        "id": 3,
         "title": "Longest Substring Without Repeating Characters",
         "difficulty": "Medium",
-        "frequency": 75,
+        "frequency": 100,
         "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters",
         "topics": [
           "Hash Table",
           "String",
           "Sliding Window"
         ]
+      },
+      {
+        "id": 2,
+        "title": "Cache With Time Limit",
+        "difficulty": "Medium",
+        "frequency": 86,
+        "url": "https://leetcode.com/problems/cache-with-time-limit",
+        "topics": []
       }
     ],
     "4. More Than Six Months.csv": [
@@ -54,7 +41,7 @@
         "id": 2,
         "title": "Course Schedule II",
         "difficulty": "Medium",
-        "frequency": 94,
+        "frequency": 93,
         "url": "https://leetcode.com/problems/course-schedule-ii",
         "topics": [
           "Depth-First Search",
@@ -65,33 +52,9 @@
       },
       {
         "id": 3,
-        "title": "Longest Substring Without Repeating Characters",
-        "difficulty": "Medium",
-        "frequency": 94,
-        "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters",
-        "topics": [
-          "Hash Table",
-          "String",
-          "Sliding Window"
-        ]
-      },
-      {
-        "id": 4,
-        "title": "Merge Intervals",
-        "difficulty": "Medium",
-        "frequency": 92,
-        "url": "https://leetcode.com/problems/merge-intervals",
-        "topics": [
-          "Array",
-          "Sorting",
-          "Quicksort"
-        ]
-      },
-      {
-        "id": 5,
         "title": "Time Based Key-Value Store",
         "difficulty": "Medium",
-        "frequency": 92,
+        "frequency": 91,
         "url": "https://leetcode.com/problems/time-based-key-value-store",
         "topics": [
           "Hash Table",
@@ -101,10 +64,48 @@
         ]
       },
       {
+        "id": 4,
+        "title": "Contains Duplicate III",
+        "difficulty": "Hard",
+        "frequency": 85,
+        "url": "https://leetcode.com/problems/contains-duplicate-iii",
+        "topics": [
+          "Array",
+          "Sliding Window",
+          "Sorting",
+          "Bucket Sort",
+          "Ordered Set"
+        ]
+      },
+      {
+        "id": 5,
+        "title": "Longest Substring Without Repeating Characters",
+        "difficulty": "Medium",
+        "frequency": 84,
+        "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters",
+        "topics": [
+          "Hash Table",
+          "String",
+          "Sliding Window"
+        ]
+      },
+      {
         "id": 6,
+        "title": "Parallel Courses",
+        "difficulty": "Medium",
+        "frequency": 81,
+        "url": "https://leetcode.com/problems/parallel-courses",
+        "topics": [
+          "Graph Theory",
+          "Topological Sort",
+          "Directed Acyclic Graph"
+        ]
+      },
+      {
+        "id": 7,
         "title": "Reconstruct Itinerary",
         "difficulty": "Hard",
-        "frequency": 92,
+        "frequency": 77,
         "url": "https://leetcode.com/problems/reconstruct-itinerary",
         "topics": [
           "Array",
@@ -119,24 +120,20 @@
         ]
       },
       {
-        "id": 7,
-        "title": "Contains Duplicate III",
-        "difficulty": "Hard",
-        "frequency": 92,
-        "url": "https://leetcode.com/problems/contains-duplicate-iii",
+        "id": 8,
+        "title": "String to Integer (atoi)",
+        "difficulty": "Medium",
+        "frequency": 75,
+        "url": "https://leetcode.com/problems/string-to-integer-atoi",
         "topics": [
-          "Array",
-          "Sliding Window",
-          "Sorting",
-          "Bucket Sort",
-          "Ordered Set"
+          "String"
         ]
       },
       {
-        "id": 8,
+        "id": 9,
         "title": "Logger Rate Limiter",
         "difficulty": "Easy",
-        "frequency": 87,
+        "frequency": 66,
         "url": "https://leetcode.com/problems/logger-rate-limiter",
         "topics": [
           "Hash Table",
@@ -145,37 +142,22 @@
         ]
       },
       {
-        "id": 9,
-        "title": "Meeting Rooms II",
+        "id": 10,
+        "title": "Merge Intervals",
         "difficulty": "Medium",
-        "frequency": 84,
-        "url": "https://leetcode.com/problems/meeting-rooms-ii",
+        "frequency": 64,
+        "url": "https://leetcode.com/problems/merge-intervals",
         "topics": [
           "Array",
-          "Two Pointers",
-          "Greedy",
           "Sorting",
-          "Heap (Priority Queue)",
-          "Prefix Sum"
-        ]
-      },
-      {
-        "id": 10,
-        "title": "Parallel Courses",
-        "difficulty": "Medium",
-        "frequency": 84,
-        "url": "https://leetcode.com/problems/parallel-courses",
-        "topics": [
-          "Graph Theory",
-          "Topological Sort",
-          "Directed Acyclic Graph"
+          "Quicksort"
         ]
       },
       {
         "id": 11,
         "title": "Network Delay Time",
         "difficulty": "Medium",
-        "frequency": 76,
+        "frequency": 64,
         "url": "https://leetcode.com/problems/network-delay-time",
         "topics": [
           "Depth-First Search",
@@ -188,9 +170,48 @@
       },
       {
         "id": 12,
+        "title": "Contains Duplicate II",
+        "difficulty": "Easy",
+        "frequency": 64,
+        "url": "https://leetcode.com/problems/contains-duplicate-ii",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "Sliding Window"
+        ]
+      },
+      {
+        "id": 13,
+        "title": "Meeting Rooms II",
+        "difficulty": "Medium",
+        "frequency": 63,
+        "url": "https://leetcode.com/problems/meeting-rooms-ii",
+        "topics": [
+          "Array",
+          "Two Pointers",
+          "Greedy",
+          "Sorting",
+          "Heap (Priority Queue)",
+          "Prefix Sum"
+        ]
+      },
+      {
+        "id": 14,
+        "title": "Contains Duplicate",
+        "difficulty": "Easy",
+        "frequency": 57,
+        "url": "https://leetcode.com/problems/contains-duplicate",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "Sorting"
+        ]
+      },
+      {
+        "id": 15,
         "title": "Word Search",
         "difficulty": "Medium",
-        "frequency": 76,
+        "frequency": 55,
         "url": "https://leetcode.com/problems/word-search",
         "topics": [
           "Array",
@@ -201,44 +222,86 @@
         ]
       },
       {
-        "id": 13,
-        "title": "String to Integer (atoi)",
-        "difficulty": "Medium",
-        "frequency": 76,
-        "url": "https://leetcode.com/problems/string-to-integer-atoi",
-        "topics": [
-          "String"
-        ]
-      },
-      {
-        "id": 14,
-        "title": "Contains Duplicate II",
-        "difficulty": "Easy",
-        "frequency": 71,
-        "url": "https://leetcode.com/problems/contains-duplicate-ii",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "Sliding Window"
-        ]
-      },
-      {
-        "id": 15,
-        "title": "Contains Duplicate",
-        "difficulty": "Easy",
-        "frequency": 71,
-        "url": "https://leetcode.com/problems/contains-duplicate",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "Sorting"
-        ]
-      },
-      {
         "id": 16,
+        "title": "LRU Cache",
+        "difficulty": "Medium",
+        "frequency": 55,
+        "url": "https://leetcode.com/problems/lru-cache",
+        "topics": [
+          "Hash Table",
+          "Linked List",
+          "Design",
+          "Doubly-Linked List"
+        ]
+      },
+      {
+        "id": 17,
+        "title": "Snapshot Array",
+        "difficulty": "Medium",
+        "frequency": 53,
+        "url": "https://leetcode.com/problems/snapshot-array",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "Binary Search",
+          "Design",
+          "Persistent Data Structure"
+        ]
+      },
+      {
+        "id": 18,
+        "title": "Find Peak Element",
+        "difficulty": "Medium",
+        "frequency": 52,
+        "url": "https://leetcode.com/problems/find-peak-element",
+        "topics": [
+          "Array",
+          "Binary Search"
+        ]
+      },
+      {
+        "id": 19,
+        "title": "LFU Cache",
+        "difficulty": "Hard",
+        "frequency": 50,
+        "url": "https://leetcode.com/problems/lfu-cache",
+        "topics": [
+          "Hash Table",
+          "Linked List",
+          "Design",
+          "Doubly-Linked List"
+        ]
+      },
+      {
+        "id": 20,
+        "title": "Koko Eating Bananas",
+        "difficulty": "Medium",
+        "frequency": 49,
+        "url": "https://leetcode.com/problems/koko-eating-bananas",
+        "topics": [
+          "Array",
+          "Binary Search"
+        ]
+      },
+      {
+        "id": 21,
+        "title": "All Paths From Source to Target",
+        "difficulty": "Medium",
+        "frequency": 48,
+        "url": "https://leetcode.com/problems/all-paths-from-source-to-target",
+        "topics": [
+          "Backtracking",
+          "Depth-First Search",
+          "Breadth-First Search",
+          "Graph Theory",
+          "Directed Acyclic Graph"
+        ]
+      },
+      {
+        "id": 22,
         "title": "Word Break",
         "difficulty": "Medium",
-        "frequency": 64,
+        "frequency": 48,
         "url": "https://leetcode.com/problems/word-break",
         "topics": [
           "Array",
@@ -251,45 +314,25 @@
         ]
       },
       {
-        "id": 17,
-        "title": "Koko Eating Bananas",
+        "id": 23,
+        "title": "Maximum Length of Repeated Subarray",
         "difficulty": "Medium",
-        "frequency": 64,
-        "url": "https://leetcode.com/problems/koko-eating-bananas",
+        "frequency": 48,
+        "url": "https://leetcode.com/problems/maximum-length-of-repeated-subarray",
         "topics": [
           "Array",
-          "Binary Search"
+          "Binary Search",
+          "Dynamic Programming",
+          "Sliding Window",
+          "Rolling Hash",
+          "Hash Function"
         ]
       },
       {
-        "id": 18,
-        "title": "First Missing Positive",
-        "difficulty": "Hard",
-        "frequency": 54,
-        "url": "https://leetcode.com/problems/first-missing-positive",
-        "topics": [
-          "Array",
-          "Hash Table"
-        ]
-      },
-      {
-        "id": 19,
-        "title": "LRU Cache",
-        "difficulty": "Medium",
-        "frequency": 54,
-        "url": "https://leetcode.com/problems/lru-cache",
-        "topics": [
-          "Hash Table",
-          "Linked List",
-          "Design",
-          "Doubly-Linked List"
-        ]
-      },
-      {
-        "id": 20,
+        "id": 24,
         "title": "Top K Frequent Elements",
         "difficulty": "Medium",
-        "frequency": 54,
+        "frequency": 47,
         "url": "https://leetcode.com/problems/top-k-frequent-elements",
         "topics": [
           "Array",
@@ -303,92 +346,31 @@
         ]
       },
       {
-        "id": 21,
-        "title": "Summary Ranges",
-        "difficulty": "Easy",
-        "frequency": 54,
-        "url": "https://leetcode.com/problems/summary-ranges",
+        "id": 25,
+        "title": "Design Search Autocomplete System",
+        "difficulty": "Hard",
+        "frequency": 27,
+        "url": "https://leetcode.com/problems/design-search-autocomplete-system",
         "topics": [
-          "Array"
+          "String",
+          "Depth-First Search",
+          "Design",
+          "Trie",
+          "Sorting",
+          "Heap (Priority Queue)",
+          "Data Stream"
         ]
       },
       {
-        "id": 22,
+        "id": 26,
         "title": "Fruit Into Baskets",
         "difficulty": "Medium",
-        "frequency": 54,
+        "frequency": 22,
         "url": "https://leetcode.com/problems/fruit-into-baskets",
         "topics": [
           "Array",
           "Hash Table",
           "Sliding Window"
-        ]
-      },
-      {
-        "id": 23,
-        "title": "All Paths From Source to Target",
-        "difficulty": "Medium",
-        "frequency": 54,
-        "url": "https://leetcode.com/problems/all-paths-from-source-to-target",
-        "topics": [
-          "Backtracking",
-          "Depth-First Search",
-          "Breadth-First Search",
-          "Graph Theory",
-          "Directed Acyclic Graph"
-        ]
-      },
-      {
-        "id": 24,
-        "title": "Snapshot Array",
-        "difficulty": "Medium",
-        "frequency": 54,
-        "url": "https://leetcode.com/problems/snapshot-array",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "Binary Search",
-          "Design",
-          "Persistent Data Structure"
-        ]
-      },
-      {
-        "id": 25,
-        "title": "Maximum Length of Repeated Subarray",
-        "difficulty": "Medium",
-        "frequency": 54,
-        "url": "https://leetcode.com/problems/maximum-length-of-repeated-subarray",
-        "topics": [
-          "Array",
-          "Binary Search",
-          "Dynamic Programming",
-          "Sliding Window",
-          "Rolling Hash",
-          "Hash Function"
-        ]
-      },
-      {
-        "id": 26,
-        "title": "LFU Cache",
-        "difficulty": "Hard",
-        "frequency": 54,
-        "url": "https://leetcode.com/problems/lfu-cache",
-        "topics": [
-          "Hash Table",
-          "Linked List",
-          "Design",
-          "Doubly-Linked List"
-        ]
-      },
-      {
-        "id": 27,
-        "title": "Find Peak Element",
-        "difficulty": "Medium",
-        "frequency": 54,
-        "url": "https://leetcode.com/problems/find-peak-element",
-        "topics": [
-          "Array",
-          "Binary Search"
         ]
       }
     ],
@@ -403,21 +385,22 @@
       },
       {
         "id": 2,
-        "title": "Longest Substring Without Repeating Characters",
+        "title": "Time Based Key-Value Store",
         "difficulty": "Medium",
-        "frequency": 91,
-        "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters",
+        "frequency": 92,
+        "url": "https://leetcode.com/problems/time-based-key-value-store",
         "topics": [
           "Hash Table",
           "String",
-          "Sliding Window"
+          "Binary Search",
+          "Design"
         ]
       },
       {
         "id": 3,
         "title": "Course Schedule II",
         "difficulty": "Medium",
-        "frequency": 89,
+        "frequency": 90,
         "url": "https://leetcode.com/problems/course-schedule-ii",
         "topics": [
           "Depth-First Search",
@@ -428,22 +411,21 @@
       },
       {
         "id": 4,
-        "title": "Time Based Key-Value Store",
+        "title": "Longest Substring Without Repeating Characters",
         "difficulty": "Medium",
         "frequency": 89,
-        "url": "https://leetcode.com/problems/time-based-key-value-store",
+        "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters",
         "topics": [
           "Hash Table",
           "String",
-          "Binary Search",
-          "Design"
+          "Sliding Window"
         ]
       },
       {
         "id": 5,
         "title": "Contains Duplicate III",
         "difficulty": "Hard",
-        "frequency": 87,
+        "frequency": 82,
         "url": "https://leetcode.com/problems/contains-duplicate-iii",
         "topics": [
           "Array",
@@ -455,21 +437,21 @@
       },
       {
         "id": 6,
-        "title": "Merge Intervals",
+        "title": "Parallel Courses",
         "difficulty": "Medium",
-        "frequency": 85,
-        "url": "https://leetcode.com/problems/merge-intervals",
+        "frequency": 79,
+        "url": "https://leetcode.com/problems/parallel-courses",
         "topics": [
-          "Array",
-          "Sorting",
-          "Quicksort"
+          "Graph Theory",
+          "Topological Sort",
+          "Directed Acyclic Graph"
         ]
       },
       {
         "id": 7,
         "title": "Reconstruct Itinerary",
         "difficulty": "Hard",
-        "frequency": 85,
+        "frequency": 75,
         "url": "https://leetcode.com/problems/reconstruct-itinerary",
         "topics": [
           "Array",
@@ -485,48 +467,32 @@
       },
       {
         "id": 8,
-        "title": "Logger Rate Limiter",
-        "difficulty": "Easy",
-        "frequency": 80,
-        "url": "https://leetcode.com/problems/logger-rate-limiter",
+        "title": "String to Integer (atoi)",
+        "difficulty": "Medium",
+        "frequency": 73,
+        "url": "https://leetcode.com/problems/string-to-integer-atoi",
         "topics": [
-          "Hash Table",
-          "Design",
-          "Data Stream"
+          "String"
         ]
       },
       {
         "id": 9,
-        "title": "Parallel Courses",
+        "title": "LRU Cache",
         "difficulty": "Medium",
-        "frequency": 80,
-        "url": "https://leetcode.com/problems/parallel-courses",
+        "frequency": 65,
+        "url": "https://leetcode.com/problems/lru-cache",
         "topics": [
-          "Graph Theory",
-          "Topological Sort",
-          "Directed Acyclic Graph"
+          "Hash Table",
+          "Linked List",
+          "Design",
+          "Doubly-Linked List"
         ]
       },
       {
         "id": 10,
-        "title": "Meeting Rooms II",
-        "difficulty": "Medium",
-        "frequency": 77,
-        "url": "https://leetcode.com/problems/meeting-rooms-ii",
-        "topics": [
-          "Array",
-          "Two Pointers",
-          "Greedy",
-          "Sorting",
-          "Heap (Priority Queue)",
-          "Prefix Sum"
-        ]
-      },
-      {
-        "id": 11,
         "title": "Word Search",
         "difficulty": "Medium",
-        "frequency": 73,
+        "frequency": 65,
         "url": "https://leetcode.com/problems/word-search",
         "topics": [
           "Array",
@@ -537,120 +503,10 @@
         ]
       },
       {
-        "id": 12,
-        "title": "Contains Duplicate II",
-        "difficulty": "Easy",
-        "frequency": 69,
-        "url": "https://leetcode.com/problems/contains-duplicate-ii",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "Sliding Window"
-        ]
-      },
-      {
-        "id": 13,
-        "title": "Network Delay Time",
-        "difficulty": "Medium",
-        "frequency": 69,
-        "url": "https://leetcode.com/problems/network-delay-time",
-        "topics": [
-          "Depth-First Search",
-          "Breadth-First Search",
-          "Graph Theory",
-          "Heap (Priority Queue)",
-          "Shortest Path",
-          "Dijkstra's Algorithm"
-        ]
-      },
-      {
-        "id": 14,
-        "title": "Contains Duplicate",
-        "difficulty": "Easy",
-        "frequency": 69,
-        "url": "https://leetcode.com/problems/contains-duplicate",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "Sorting"
-        ]
-      },
-      {
-        "id": 15,
-        "title": "String to Integer (atoi)",
-        "difficulty": "Medium",
-        "frequency": 69,
-        "url": "https://leetcode.com/problems/string-to-integer-atoi",
-        "topics": [
-          "String"
-        ]
-      },
-      {
-        "id": 16,
-        "title": "LRU Cache",
-        "difficulty": "Medium",
-        "frequency": 58,
-        "url": "https://leetcode.com/problems/lru-cache",
-        "topics": [
-          "Hash Table",
-          "Linked List",
-          "Design",
-          "Doubly-Linked List"
-        ]
-      },
-      {
-        "id": 17,
-        "title": "Word Break",
-        "difficulty": "Medium",
-        "frequency": 58,
-        "url": "https://leetcode.com/problems/word-break",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "String",
-          "Dynamic Programming",
-          "Trie",
-          "Memoization",
-          "Brute-Force Search"
-        ]
-      },
-      {
-        "id": 18,
-        "title": "Koko Eating Bananas",
-        "difficulty": "Medium",
-        "frequency": 58,
-        "url": "https://leetcode.com/problems/koko-eating-bananas",
-        "topics": [
-          "Array",
-          "Binary Search"
-        ]
-      },
-      {
-        "id": 19,
-        "title": "First Missing Positive",
-        "difficulty": "Hard",
-        "frequency": 49,
-        "url": "https://leetcode.com/problems/first-missing-positive",
-        "topics": [
-          "Array",
-          "Hash Table"
-        ]
-      },
-      {
-        "id": 20,
-        "title": "Summary Ranges",
-        "difficulty": "Easy",
-        "frequency": 49,
-        "url": "https://leetcode.com/problems/summary-ranges",
-        "topics": [
-          "Array"
-        ]
-      },
-      {
-        "id": 21,
+        "id": 11,
         "title": "Top K Frequent Elements",
         "difficulty": "Medium",
-        "frequency": 49,
+        "frequency": 64,
         "url": "https://leetcode.com/problems/top-k-frequent-elements",
         "topics": [
           "Array",
@@ -664,11 +520,50 @@
         ]
       },
       {
-        "id": 22,
-        "title": "Fruit Into Baskets",
+        "id": 12,
+        "title": "Logger Rate Limiter",
+        "difficulty": "Easy",
+        "frequency": 63,
+        "url": "https://leetcode.com/problems/logger-rate-limiter",
+        "topics": [
+          "Hash Table",
+          "Design",
+          "Data Stream"
+        ]
+      },
+      {
+        "id": 13,
+        "title": "Merge Intervals",
         "difficulty": "Medium",
-        "frequency": 49,
-        "url": "https://leetcode.com/problems/fruit-into-baskets",
+        "frequency": 62,
+        "url": "https://leetcode.com/problems/merge-intervals",
+        "topics": [
+          "Array",
+          "Sorting",
+          "Quicksort"
+        ]
+      },
+      {
+        "id": 14,
+        "title": "Network Delay Time",
+        "difficulty": "Medium",
+        "frequency": 62,
+        "url": "https://leetcode.com/problems/network-delay-time",
+        "topics": [
+          "Depth-First Search",
+          "Breadth-First Search",
+          "Graph Theory",
+          "Heap (Priority Queue)",
+          "Shortest Path",
+          "Dijkstra's Algorithm"
+        ]
+      },
+      {
+        "id": 15,
+        "title": "Contains Duplicate II",
+        "difficulty": "Easy",
+        "frequency": 62,
+        "url": "https://leetcode.com/problems/contains-duplicate-ii",
         "topics": [
           "Array",
           "Hash Table",
@@ -676,10 +571,86 @@
         ]
       },
       {
-        "id": 23,
+        "id": 16,
+        "title": "Meeting Rooms II",
+        "difficulty": "Medium",
+        "frequency": 61,
+        "url": "https://leetcode.com/problems/meeting-rooms-ii",
+        "topics": [
+          "Array",
+          "Two Pointers",
+          "Greedy",
+          "Sorting",
+          "Heap (Priority Queue)",
+          "Prefix Sum"
+        ]
+      },
+      {
+        "id": 17,
+        "title": "Contains Duplicate",
+        "difficulty": "Easy",
+        "frequency": 55,
+        "url": "https://leetcode.com/problems/contains-duplicate",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "Sorting"
+        ]
+      },
+      {
+        "id": 18,
+        "title": "Snapshot Array",
+        "difficulty": "Medium",
+        "frequency": 51,
+        "url": "https://leetcode.com/problems/snapshot-array",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "Binary Search",
+          "Design",
+          "Persistent Data Structure"
+        ]
+      },
+      {
+        "id": 19,
+        "title": "Find Peak Element",
+        "difficulty": "Medium",
+        "frequency": 50,
+        "url": "https://leetcode.com/problems/find-peak-element",
+        "topics": [
+          "Array",
+          "Binary Search"
+        ]
+      },
+      {
+        "id": 20,
+        "title": "LFU Cache",
+        "difficulty": "Hard",
+        "frequency": 48,
+        "url": "https://leetcode.com/problems/lfu-cache",
+        "topics": [
+          "Hash Table",
+          "Linked List",
+          "Design",
+          "Doubly-Linked List"
+        ]
+      },
+      {
+        "id": 21,
+        "title": "Koko Eating Bananas",
+        "difficulty": "Medium",
+        "frequency": 47,
+        "url": "https://leetcode.com/problems/koko-eating-bananas",
+        "topics": [
+          "Array",
+          "Binary Search"
+        ]
+      },
+      {
+        "id": 22,
         "title": "All Paths From Source to Target",
         "difficulty": "Medium",
-        "frequency": 49,
+        "frequency": 47,
         "url": "https://leetcode.com/problems/all-paths-from-source-to-target",
         "topics": [
           "Backtracking",
@@ -690,10 +661,26 @@
         ]
       },
       {
+        "id": 23,
+        "title": "Word Break",
+        "difficulty": "Medium",
+        "frequency": 46,
+        "url": "https://leetcode.com/problems/word-break",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "String",
+          "Dynamic Programming",
+          "Trie",
+          "Memoization",
+          "Brute-Force Search"
+        ]
+      },
+      {
         "id": 24,
         "title": "Maximum Length of Repeated Subarray",
         "difficulty": "Medium",
-        "frequency": 49,
+        "frequency": 46,
         "url": "https://leetcode.com/problems/maximum-length-of-repeated-subarray",
         "topics": [
           "Array",
@@ -706,47 +693,9 @@
       },
       {
         "id": 25,
-        "title": "Snapshot Array",
-        "difficulty": "Medium",
-        "frequency": 49,
-        "url": "https://leetcode.com/problems/snapshot-array",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "Binary Search",
-          "Design",
-          "Persistent Data Structure"
-        ]
-      },
-      {
-        "id": 26,
-        "title": "LFU Cache",
-        "difficulty": "Hard",
-        "frequency": 49,
-        "url": "https://leetcode.com/problems/lfu-cache",
-        "topics": [
-          "Hash Table",
-          "Linked List",
-          "Design",
-          "Doubly-Linked List"
-        ]
-      },
-      {
-        "id": 27,
-        "title": "Find Peak Element",
-        "difficulty": "Medium",
-        "frequency": 49,
-        "url": "https://leetcode.com/problems/find-peak-element",
-        "topics": [
-          "Array",
-          "Binary Search"
-        ]
-      },
-      {
-        "id": 28,
         "title": "Design Search Autocomplete System",
         "difficulty": "Hard",
-        "frequency": 49,
+        "frequency": 25,
         "url": "https://leetcode.com/problems/design-search-autocomplete-system",
         "topics": [
           "String",
@@ -756,6 +705,18 @@
           "Sorting",
           "Heap (Priority Queue)",
           "Data Stream"
+        ]
+      },
+      {
+        "id": 26,
+        "title": "Fruit Into Baskets",
+        "difficulty": "Medium",
+        "frequency": 20,
+        "url": "https://leetcode.com/problems/fruit-into-baskets",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "Sliding Window"
         ]
       }
     ]

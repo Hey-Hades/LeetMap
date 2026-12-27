@@ -2,30 +2,16 @@
   "name": "Waymo",
   "slug": "Waymo",
   "dataKey": "waymo",
-  "updatedAt": "2026-12-20T02:54:41.724Z",
+  "updatedAt": "2026-12-27T03:32:35.130Z",
   "problems": {
     "1. Thirty Days.csv": [],
     "2. Three Months.csv": [],
     "3. Six Months.csv": [
       {
         "id": 1,
-        "title": "Number of Islands",
-        "difficulty": "Medium",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/number-of-islands",
-        "topics": [
-          "Array",
-          "Depth-First Search",
-          "Breadth-First Search",
-          "Union-Find",
-          "Matrix"
-        ]
-      },
-      {
-        "id": 2,
         "title": "Minimum Number of Refueling Stops",
         "difficulty": "Hard",
-        "frequency": 88,
+        "frequency": 100,
         "url": "https://leetcode.com/problems/minimum-number-of-refueling-stops",
         "topics": [
           "Array",
@@ -35,66 +21,16 @@
         ]
       },
       {
-        "id": 3,
-        "title": "Logger Rate Limiter",
-        "difficulty": "Easy",
-        "frequency": 88,
-        "url": "https://leetcode.com/problems/logger-rate-limiter",
+        "id": 2,
+        "title": "Range Sum Query 2D - Immutable",
+        "difficulty": "Medium",
+        "frequency": 91,
+        "url": "https://leetcode.com/problems/range-sum-query-2d-immutable",
         "topics": [
-          "Hash Table",
+          "Array",
           "Design",
-          "Data Stream"
-        ]
-      },
-      {
-        "id": 4,
-        "title": "Random Pick with Weight",
-        "difficulty": "Medium",
-        "frequency": 88,
-        "url": "https://leetcode.com/problems/random-pick-with-weight",
-        "topics": [
-          "Array",
-          "Math",
-          "Binary Search",
-          "Prefix Sum",
-          "Randomized"
-        ]
-      },
-      {
-        "id": 5,
-        "title": "Maximum Gap",
-        "difficulty": "Medium",
-        "frequency": 88,
-        "url": "https://leetcode.com/problems/maximum-gap",
-        "topics": [
-          "Array",
-          "Sorting",
-          "Bucket Sort",
-          "Radix Sort",
-          "Pigeonhole Principle"
-        ]
-      },
-      {
-        "id": 6,
-        "title": "Shortest Distance from All Buildings",
-        "difficulty": "Hard",
-        "frequency": 88,
-        "url": "https://leetcode.com/problems/shortest-distance-from-all-buildings",
-        "topics": [
-          "Array",
-          "Breadth-First Search",
-          "Matrix"
-        ]
-      },
-      {
-        "id": 7,
-        "title": "Robot Room Cleaner",
-        "difficulty": "Hard",
-        "frequency": 88,
-        "url": "https://leetcode.com/problems/robot-room-cleaner",
-        "topics": [
-          "Backtracking",
-          "Interactive"
+          "Matrix",
+          "Prefix Sum"
         ]
       }
     ],
@@ -116,9 +52,59 @@
       },
       {
         "id": 2,
+        "title": "Number of Islands",
+        "difficulty": "Medium",
+        "frequency": 86,
+        "url": "https://leetcode.com/problems/number-of-islands",
+        "topics": [
+          "Array",
+          "Depth-First Search",
+          "Breadth-First Search",
+          "Union-Find",
+          "Matrix"
+        ]
+      },
+      {
+        "id": 3,
+        "title": "Logger Rate Limiter",
+        "difficulty": "Easy",
+        "frequency": 81,
+        "url": "https://leetcode.com/problems/logger-rate-limiter",
+        "topics": [
+          "Hash Table",
+          "Design",
+          "Data Stream"
+        ]
+      },
+      {
+        "id": 4,
+        "title": "Number of Visible People in a Queue",
+        "difficulty": "Hard",
+        "frequency": 79,
+        "url": "https://leetcode.com/problems/number-of-visible-people-in-a-queue",
+        "topics": [
+          "Array",
+          "Stack",
+          "Monotonic Stack"
+        ]
+      },
+      {
+        "id": 5,
+        "title": "Regular Expression Matching",
+        "difficulty": "Hard",
+        "frequency": 70,
+        "url": "https://leetcode.com/problems/regular-expression-matching",
+        "topics": [
+          "String",
+          "Dynamic Programming",
+          "Recursion"
+        ]
+      },
+      {
+        "id": 6,
         "title": "Meeting Rooms II",
         "difficulty": "Medium",
-        "frequency": 75,
+        "frequency": 70,
         "url": "https://leetcode.com/problems/meeting-rooms-ii",
         "topics": [
           "Array",
@@ -130,49 +116,35 @@
         ]
       },
       {
-        "id": 3,
-        "title": "Logger Rate Limiter",
-        "difficulty": "Easy",
-        "frequency": 75,
-        "url": "https://leetcode.com/problems/logger-rate-limiter",
-        "topics": [
-          "Hash Table",
-          "Design",
-          "Data Stream"
-        ]
-      },
-      {
-        "id": 4,
-        "title": "Design Tic-Tac-Toe",
-        "difficulty": "Medium",
-        "frequency": 68,
-        "url": "https://leetcode.com/problems/design-tic-tac-toe",
+        "id": 7,
+        "title": "Shortest Distance from All Buildings",
+        "difficulty": "Hard",
+        "frequency": 69,
+        "url": "https://leetcode.com/problems/shortest-distance-from-all-buildings",
         "topics": [
           "Array",
-          "Hash Table",
-          "Design",
-          "Matrix",
-          "Simulation"
-        ]
-      },
-      {
-        "id": 5,
-        "title": "Minimum Knight Moves",
-        "difficulty": "Medium",
-        "frequency": 68,
-        "url": "https://leetcode.com/problems/minimum-knight-moves",
-        "topics": [
           "Breadth-First Search",
-          "Heuristic Search",
-          "Bidirectional Search",
-          "A* Search"
+          "Matrix"
         ]
       },
       {
-        "id": 6,
+        "id": 8,
+        "title": "Minimum Number of Refueling Stops",
+        "difficulty": "Hard",
+        "frequency": 66,
+        "url": "https://leetcode.com/problems/minimum-number-of-refueling-stops",
+        "topics": [
+          "Array",
+          "Dynamic Programming",
+          "Greedy",
+          "Heap (Priority Queue)"
+        ]
+      },
+      {
+        "id": 9,
         "title": "Minimum Area Rectangle",
         "difficulty": "Medium",
-        "frequency": 68,
+        "frequency": 65,
         "url": "https://leetcode.com/problems/minimum-area-rectangle",
         "topics": [
           "Array",
@@ -183,10 +155,10 @@
         ]
       },
       {
-        "id": 7,
+        "id": 10,
         "title": "Design Excel Sum Formula",
         "difficulty": "Hard",
-        "frequency": 68,
+        "frequency": 63,
         "url": "https://leetcode.com/problems/design-excel-sum-formula",
         "topics": [
           "Array",
@@ -199,35 +171,22 @@
         ]
       },
       {
-        "id": 8,
-        "title": "Minimum Number of Refueling Stops",
+        "id": 11,
+        "title": "Number of Islands II",
         "difficulty": "Hard",
-        "frequency": 68,
-        "url": "https://leetcode.com/problems/minimum-number-of-refueling-stops",
+        "frequency": 63,
+        "url": "https://leetcode.com/problems/number-of-islands-ii",
         "topics": [
           "Array",
-          "Dynamic Programming",
-          "Greedy",
-          "Heap (Priority Queue)"
+          "Hash Table",
+          "Union-Find"
         ]
       },
       {
-        "id": 9,
-        "title": "Number of Visible People in a Queue",
-        "difficulty": "Hard",
-        "frequency": 68,
-        "url": "https://leetcode.com/problems/number-of-visible-people-in-a-queue",
-        "topics": [
-          "Array",
-          "Stack",
-          "Monotonic Stack"
-        ]
-      },
-      {
-        "id": 10,
+        "id": 12,
         "title": "Random Pick with Weight",
         "difficulty": "Medium",
-        "frequency": 68,
+        "frequency": 61,
         "url": "https://leetcode.com/problems/random-pick-with-weight",
         "topics": [
           "Array",
@@ -238,82 +197,50 @@
         ]
       },
       {
-        "id": 11,
-        "title": "Number of Islands",
-        "difficulty": "Medium",
-        "frequency": 59,
-        "url": "https://leetcode.com/problems/number-of-islands",
-        "topics": [
-          "Array",
-          "Depth-First Search",
-          "Breadth-First Search",
-          "Union-Find",
-          "Matrix"
-        ]
-      },
-      {
-        "id": 12,
-        "title": "Divide Array in Sets of K Consecutive Numbers",
-        "difficulty": "Medium",
-        "frequency": 59,
-        "url": "https://leetcode.com/problems/divide-array-in-sets-of-k-consecutive-numbers",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "Greedy",
-          "Sorting"
-        ]
-      },
-      {
         "id": 13,
-        "title": "Shortest Distance from All Buildings",
-        "difficulty": "Hard",
-        "frequency": 59,
-        "url": "https://leetcode.com/problems/shortest-distance-from-all-buildings",
+        "title": "Range Sum Query 2D - Immutable",
+        "difficulty": "Medium",
+        "frequency": 60,
+        "url": "https://leetcode.com/problems/range-sum-query-2d-immutable",
         "topics": [
           "Array",
-          "Breadth-First Search",
-          "Matrix"
+          "Design",
+          "Matrix",
+          "Prefix Sum"
         ]
       },
       {
         "id": 14,
-        "title": "Find Peak Element",
-        "difficulty": "Medium",
-        "frequency": 59,
-        "url": "https://leetcode.com/problems/find-peak-element",
+        "title": "Alien Dictionary",
+        "difficulty": "Hard",
+        "frequency": 60,
+        "url": "https://leetcode.com/problems/alien-dictionary",
         "topics": [
           "Array",
-          "Binary Search"
+          "String",
+          "Depth-First Search",
+          "Breadth-First Search",
+          "Graph Theory",
+          "Topological Sort",
+          "Directed Acyclic Graph"
         ]
       },
       {
         "id": 15,
-        "title": "Text Justification",
-        "difficulty": "Hard",
+        "title": "Design Tic-Tac-Toe",
+        "difficulty": "Medium",
         "frequency": 59,
-        "url": "https://leetcode.com/problems/text-justification",
+        "url": "https://leetcode.com/problems/design-tic-tac-toe",
         "topics": [
           "Array",
-          "String",
+          "Hash Table",
+          "Design",
+          "Matrix",
           "Simulation"
         ]
       },
       {
         "id": 16,
-        "title": "Largest Rectangle in Histogram",
-        "difficulty": "Hard",
-        "frequency": 59,
-        "url": "https://leetcode.com/problems/largest-rectangle-in-histogram",
-        "topics": [
-          "Array",
-          "Stack",
-          "Monotonic Stack",
-          "Range Minimum/Maximum Query"
-        ]
-      },
-      {
-        "id": 17,
         "title": "Path With Minimum Effort",
         "difficulty": "Medium",
         "frequency": 59,
@@ -330,22 +257,84 @@
         ]
       },
       {
-        "id": 18,
-        "title": "Regular Expression Matching",
+        "id": 17,
+        "title": "Text Justification",
         "difficulty": "Hard",
-        "frequency": 59,
-        "url": "https://leetcode.com/problems/regular-expression-matching",
+        "frequency": 55,
+        "url": "https://leetcode.com/problems/text-justification",
         "topics": [
+          "Array",
           "String",
-          "Dynamic Programming",
-          "Recursion"
+          "Simulation"
+        ]
+      },
+      {
+        "id": 18,
+        "title": "Robot Room Cleaner",
+        "difficulty": "Hard",
+        "frequency": 51,
+        "url": "https://leetcode.com/problems/robot-room-cleaner",
+        "topics": [
+          "Backtracking",
+          "Interactive"
         ]
       },
       {
         "id": 19,
+        "title": "Maximum Gap",
+        "difficulty": "Medium",
+        "frequency": 51,
+        "url": "https://leetcode.com/problems/maximum-gap",
+        "topics": [
+          "Array",
+          "Sorting",
+          "Bucket Sort",
+          "Radix Sort",
+          "Pigeonhole Principle"
+        ]
+      },
+      {
+        "id": 20,
+        "title": "Minimum Knight Moves",
+        "difficulty": "Medium",
+        "frequency": 50,
+        "url": "https://leetcode.com/problems/minimum-knight-moves",
+        "topics": [
+          "Breadth-First Search",
+          "Heuristic Search",
+          "Bidirectional Search",
+          "A* Search"
+        ]
+      },
+      {
+        "id": 21,
+        "title": "Find Peak Element",
+        "difficulty": "Medium",
+        "frequency": 50,
+        "url": "https://leetcode.com/problems/find-peak-element",
+        "topics": [
+          "Array",
+          "Binary Search"
+        ]
+      },
+      {
+        "id": 22,
+        "title": "Largest Rectangle in Histogram",
+        "difficulty": "Hard",
+        "frequency": 49,
+        "url": "https://leetcode.com/problems/largest-rectangle-in-histogram",
+        "topics": [
+          "Array",
+          "Stack",
+          "Monotonic Stack",
+          "Range Minimum/Maximum Query"
+        ]
+      },
+      {
+        "id": 23,
         "title": "Maximum Earnings From Taxi",
         "difficulty": "Medium",
-        "frequency": 59,
+        "frequency": 47,
         "url": "https://leetcode.com/problems/maximum-earnings-from-taxi",
         "topics": [
           "Array",
@@ -356,26 +345,10 @@
         ]
       },
       {
-        "id": 20,
-        "title": "Alien Dictionary",
-        "difficulty": "Hard",
-        "frequency": 59,
-        "url": "https://leetcode.com/problems/alien-dictionary",
-        "topics": [
-          "Array",
-          "String",
-          "Depth-First Search",
-          "Breadth-First Search",
-          "Graph Theory",
-          "Topological Sort",
-          "Directed Acyclic Graph"
-        ]
-      },
-      {
-        "id": 21,
+        "id": 24,
         "title": "Car Fleet",
         "difficulty": "Medium",
-        "frequency": 59,
+        "frequency": 43,
         "url": "https://leetcode.com/problems/car-fleet",
         "topics": [
           "Array",
@@ -385,16 +358,16 @@
         ]
       },
       {
-        "id": 22,
-        "title": "Range Sum Query 2D - Immutable",
+        "id": 25,
+        "title": "Divide Array in Sets of K Consecutive Numbers",
         "difficulty": "Medium",
-        "frequency": 59,
-        "url": "https://leetcode.com/problems/range-sum-query-2d-immutable",
+        "frequency": 29,
+        "url": "https://leetcode.com/problems/divide-array-in-sets-of-k-consecutive-numbers",
         "topics": [
           "Array",
-          "Design",
-          "Matrix",
-          "Prefix Sum"
+          "Hash Table",
+          "Greedy",
+          "Sorting"
         ]
       }
     ],
@@ -416,9 +389,22 @@
       },
       {
         "id": 2,
+        "title": "Minimum Number of Refueling Stops",
+        "difficulty": "Hard",
+        "frequency": 95,
+        "url": "https://leetcode.com/problems/minimum-number-of-refueling-stops",
+        "topics": [
+          "Array",
+          "Dynamic Programming",
+          "Greedy",
+          "Heap (Priority Queue)"
+        ]
+      },
+      {
+        "id": 3,
         "title": "Logger Rate Limiter",
         "difficulty": "Easy",
-        "frequency": 84,
+        "frequency": 89,
         "url": "https://leetcode.com/problems/logger-rate-limiter",
         "topics": [
           "Hash Table",
@@ -427,10 +413,23 @@
         ]
       },
       {
-        "id": 3,
+        "id": 4,
+        "title": "Range Sum Query 2D - Immutable",
+        "difficulty": "Medium",
+        "frequency": 88,
+        "url": "https://leetcode.com/problems/range-sum-query-2d-immutable",
+        "topics": [
+          "Array",
+          "Design",
+          "Matrix",
+          "Prefix Sum"
+        ]
+      },
+      {
+        "id": 5,
         "title": "Number of Islands",
         "difficulty": "Medium",
-        "frequency": 79,
+        "frequency": 85,
         "url": "https://leetcode.com/problems/number-of-islands",
         "topics": [
           "Array",
@@ -441,10 +440,87 @@
         ]
       },
       {
-        "id": 4,
+        "id": 6,
+        "title": "Shortest Distance from All Buildings",
+        "difficulty": "Hard",
+        "frequency": 81,
+        "url": "https://leetcode.com/problems/shortest-distance-from-all-buildings",
+        "topics": [
+          "Array",
+          "Breadth-First Search",
+          "Matrix"
+        ]
+      },
+      {
+        "id": 7,
+        "title": "Number of Visible People in a Queue",
+        "difficulty": "Hard",
+        "frequency": 78,
+        "url": "https://leetcode.com/problems/number-of-visible-people-in-a-queue",
+        "topics": [
+          "Array",
+          "Stack",
+          "Monotonic Stack"
+        ]
+      },
+      {
+        "id": 8,
+        "title": "Alien Dictionary",
+        "difficulty": "Hard",
+        "frequency": 75,
+        "url": "https://leetcode.com/problems/alien-dictionary",
+        "topics": [
+          "Array",
+          "String",
+          "Depth-First Search",
+          "Breadth-First Search",
+          "Graph Theory",
+          "Topological Sort",
+          "Directed Acyclic Graph"
+        ]
+      },
+      {
+        "id": 9,
+        "title": "Lowest Common Ancestor of a Binary Tree",
+        "difficulty": "Medium",
+        "frequency": 75,
+        "url": "https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree",
+        "topics": [
+          "Tree",
+          "Depth-First Search",
+          "Binary Tree",
+          "Binary Lifting",
+          "Lowest Common Ancestor"
+        ]
+      },
+      {
+        "id": 10,
+        "title": "Robot Room Cleaner",
+        "difficulty": "Hard",
+        "frequency": 72,
+        "url": "https://leetcode.com/problems/robot-room-cleaner",
+        "topics": [
+          "Backtracking",
+          "Interactive"
+        ]
+      },
+      {
+        "id": 11,
+        "title": "Regular Expression Matching",
+        "difficulty": "Hard",
+        "frequency": 68,
+        "url": "https://leetcode.com/problems/regular-expression-matching",
+        "topics": [
+          "String",
+          "Dynamic Programming",
+          "Recursion"
+        ]
+      },
+      {
+        "id": 12,
         "title": "Meeting Rooms II",
         "difficulty": "Medium",
-        "frequency": 79,
+        "frequency": 68,
         "url": "https://leetcode.com/problems/meeting-rooms-ii",
         "topics": [
           "Array",
@@ -456,100 +532,24 @@
         ]
       },
       {
-        "id": 5,
-        "title": "Minimum Number of Refueling Stops",
-        "difficulty": "Hard",
-        "frequency": 79,
-        "url": "https://leetcode.com/problems/minimum-number-of-refueling-stops",
-        "topics": [
-          "Array",
-          "Dynamic Programming",
-          "Greedy",
-          "Heap (Priority Queue)"
-        ]
-      },
-      {
-        "id": 6,
-        "title": "Random Pick with Weight",
+        "id": 13,
+        "title": "Minimum Area Rectangle",
         "difficulty": "Medium",
-        "frequency": 79,
-        "url": "https://leetcode.com/problems/random-pick-with-weight",
-        "topics": [
-          "Array",
-          "Math",
-          "Binary Search",
-          "Prefix Sum",
-          "Randomized"
-        ]
-      },
-      {
-        "id": 7,
-        "title": "Shortest Distance from All Buildings",
-        "difficulty": "Hard",
-        "frequency": 74,
-        "url": "https://leetcode.com/problems/shortest-distance-from-all-buildings",
-        "topics": [
-          "Array",
-          "Breadth-First Search",
-          "Matrix"
-        ]
-      },
-      {
-        "id": 8,
-        "title": "Number of Visible People in a Queue",
-        "difficulty": "Hard",
-        "frequency": 74,
-        "url": "https://leetcode.com/problems/number-of-visible-people-in-a-queue",
-        "topics": [
-          "Array",
-          "Stack",
-          "Monotonic Stack"
-        ]
-      },
-      {
-        "id": 9,
-        "title": "Design Tic-Tac-Toe",
-        "difficulty": "Medium",
-        "frequency": 67,
-        "url": "https://leetcode.com/problems/design-tic-tac-toe",
+        "frequency": 64,
+        "url": "https://leetcode.com/problems/minimum-area-rectangle",
         "topics": [
           "Array",
           "Hash Table",
-          "Design",
-          "Matrix",
-          "Simulation"
+          "Math",
+          "Geometry",
+          "Sorting"
         ]
       },
       {
-        "id": 10,
-        "title": "Minimum Knight Moves",
-        "difficulty": "Medium",
-        "frequency": 67,
-        "url": "https://leetcode.com/problems/minimum-knight-moves",
-        "topics": [
-          "Breadth-First Search",
-          "Heuristic Search",
-          "Bidirectional Search",
-          "A* Search"
-        ]
-      },
-      {
-        "id": 11,
-        "title": "Text Justification",
-        "difficulty": "Hard",
-        "frequency": 67,
-        "url": "https://leetcode.com/problems/text-justification",
-        "topics": [
-          "Array",
-          "String",
-          "Simulation"
-        ]
-      },
-      {
-        "id": 12,
+        "id": 14,
         "title": "Design Excel Sum Formula",
         "difficulty": "Hard",
-        "frequency": 67,
+        "frequency": 62,
         "url": "https://leetcode.com/problems/design-excel-sum-formula",
         "topics": [
           "Array",
@@ -562,24 +562,62 @@
         ]
       },
       {
-        "id": 13,
-        "title": "Minimum Area Rectangle",
-        "difficulty": "Medium",
-        "frequency": 67,
-        "url": "https://leetcode.com/problems/minimum-area-rectangle",
+        "id": 15,
+        "title": "Number of Islands II",
+        "difficulty": "Hard",
+        "frequency": 62,
+        "url": "https://leetcode.com/problems/number-of-islands-ii",
         "topics": [
           "Array",
           "Hash Table",
-          "Math",
-          "Geometry",
-          "Sorting"
+          "Union-Find"
         ]
       },
       {
-        "id": 14,
+        "id": 16,
+        "title": "Minimum Path Sum",
+        "difficulty": "Medium",
+        "frequency": 61,
+        "url": "https://leetcode.com/problems/minimum-path-sum",
+        "topics": [
+          "Array",
+          "Dynamic Programming",
+          "Matrix"
+        ]
+      },
+      {
+        "id": 17,
+        "title": "Random Pick with Weight",
+        "difficulty": "Medium",
+        "frequency": 60,
+        "url": "https://leetcode.com/problems/random-pick-with-weight",
+        "topics": [
+          "Array",
+          "Math",
+          "Binary Search",
+          "Prefix Sum",
+          "Randomized"
+        ]
+      },
+      {
+        "id": 18,
+        "title": "Design Tic-Tac-Toe",
+        "difficulty": "Medium",
+        "frequency": 57,
+        "url": "https://leetcode.com/problems/design-tic-tac-toe",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "Design",
+          "Matrix",
+          "Simulation"
+        ]
+      },
+      {
+        "id": 19,
         "title": "Path With Minimum Effort",
         "difficulty": "Medium",
-        "frequency": 67,
+        "frequency": 57,
         "url": "https://leetcode.com/problems/path-with-minimum-effort",
         "topics": [
           "Array",
@@ -593,138 +631,35 @@
         ]
       },
       {
-        "id": 15,
-        "title": "Regular Expression Matching",
-        "difficulty": "Hard",
-        "frequency": 67,
-        "url": "https://leetcode.com/problems/regular-expression-matching",
-        "topics": [
-          "String",
-          "Dynamic Programming",
-          "Recursion"
-        ]
-      },
-      {
-        "id": 16,
-        "title": "Alien Dictionary",
-        "difficulty": "Hard",
-        "frequency": 67,
-        "url": "https://leetcode.com/problems/alien-dictionary",
-        "topics": [
-          "Array",
-          "String",
-          "Depth-First Search",
-          "Breadth-First Search",
-          "Graph Theory",
-          "Topological Sort",
-          "Directed Acyclic Graph"
-        ]
-      },
-      {
-        "id": 17,
-        "title": "Range Sum Query 2D - Immutable",
-        "difficulty": "Medium",
-        "frequency": 67,
-        "url": "https://leetcode.com/problems/range-sum-query-2d-immutable",
-        "topics": [
-          "Array",
-          "Design",
-          "Matrix",
-          "Prefix Sum"
-        ]
-      },
-      {
-        "id": 18,
-        "title": "Robot Room Cleaner",
-        "difficulty": "Hard",
-        "frequency": 67,
-        "url": "https://leetcode.com/problems/robot-room-cleaner",
-        "topics": [
-          "Backtracking",
-          "Interactive"
-        ]
-      },
-      {
-        "id": 19,
-        "title": "Divide Array in Sets of K Consecutive Numbers",
-        "difficulty": "Medium",
-        "frequency": 58,
-        "url": "https://leetcode.com/problems/divide-array-in-sets-of-k-consecutive-numbers",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "Greedy",
-          "Sorting"
-        ]
-      },
-      {
         "id": 20,
-        "title": "Find Peak Element",
+        "title": "Design Circular Queue",
         "difficulty": "Medium",
-        "frequency": 58,
-        "url": "https://leetcode.com/problems/find-peak-element",
+        "frequency": 54,
+        "url": "https://leetcode.com/problems/design-circular-queue",
         "topics": [
           "Array",
-          "Binary Search"
+          "Linked List",
+          "Design",
+          "Queue"
         ]
       },
       {
         "id": 21,
-        "title": "Largest Rectangle in Histogram",
+        "title": "Text Justification",
         "difficulty": "Hard",
-        "frequency": 58,
-        "url": "https://leetcode.com/problems/largest-rectangle-in-histogram",
+        "frequency": 53,
+        "url": "https://leetcode.com/problems/text-justification",
         "topics": [
           "Array",
-          "Stack",
-          "Monotonic Stack",
-          "Range Minimum/Maximum Query"
+          "String",
+          "Simulation"
         ]
       },
       {
         "id": 22,
-        "title": "Maximum Earnings From Taxi",
-        "difficulty": "Medium",
-        "frequency": 58,
-        "url": "https://leetcode.com/problems/maximum-earnings-from-taxi",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "Binary Search",
-          "Dynamic Programming",
-          "Sorting"
-        ]
-      },
-      {
-        "id": 23,
-        "title": "Number of Islands II",
-        "difficulty": "Hard",
-        "frequency": 58,
-        "url": "https://leetcode.com/problems/number-of-islands-ii",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "Union-Find"
-        ]
-      },
-      {
-        "id": 24,
-        "title": "Car Fleet",
-        "difficulty": "Medium",
-        "frequency": 58,
-        "url": "https://leetcode.com/problems/car-fleet",
-        "topics": [
-          "Array",
-          "Stack",
-          "Sorting",
-          "Monotonic Stack"
-        ]
-      },
-      {
-        "id": 25,
         "title": "Maximum Gap",
         "difficulty": "Medium",
-        "frequency": 58,
+        "frequency": 49,
         "url": "https://leetcode.com/problems/maximum-gap",
         "topics": [
           "Array",
@@ -735,42 +670,80 @@
         ]
       },
       {
-        "id": 26,
-        "title": "Minimum Path Sum",
+        "id": 23,
+        "title": "Minimum Knight Moves",
         "difficulty": "Medium",
-        "frequency": 58,
-        "url": "https://leetcode.com/problems/minimum-path-sum",
+        "frequency": 48,
+        "url": "https://leetcode.com/problems/minimum-knight-moves",
+        "topics": [
+          "Breadth-First Search",
+          "Heuristic Search",
+          "Bidirectional Search",
+          "A* Search"
+        ]
+      },
+      {
+        "id": 24,
+        "title": "Find Peak Element",
+        "difficulty": "Medium",
+        "frequency": 48,
+        "url": "https://leetcode.com/problems/find-peak-element",
         "topics": [
           "Array",
+          "Binary Search"
+        ]
+      },
+      {
+        "id": 25,
+        "title": "Largest Rectangle in Histogram",
+        "difficulty": "Hard",
+        "frequency": 46,
+        "url": "https://leetcode.com/problems/largest-rectangle-in-histogram",
+        "topics": [
+          "Array",
+          "Stack",
+          "Monotonic Stack",
+          "Range Minimum/Maximum Query"
+        ]
+      },
+      {
+        "id": 26,
+        "title": "Maximum Earnings From Taxi",
+        "difficulty": "Medium",
+        "frequency": 45,
+        "url": "https://leetcode.com/problems/maximum-earnings-from-taxi",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "Binary Search",
           "Dynamic Programming",
-          "Matrix"
+          "Sorting"
         ]
       },
       {
         "id": 27,
-        "title": "Majority Element II",
+        "title": "Car Fleet",
         "difficulty": "Medium",
-        "frequency": 58,
-        "url": "https://leetcode.com/problems/majority-element-ii",
+        "frequency": 40,
+        "url": "https://leetcode.com/problems/car-fleet",
         "topics": [
           "Array",
-          "Hash Table",
+          "Stack",
           "Sorting",
-          "Counting",
-          "Boyer–Moore Majority Vote Algorithm"
+          "Monotonic Stack"
         ]
       },
       {
         "id": 28,
-        "title": "Design Circular Queue",
+        "title": "Divide Array in Sets of K Consecutive Numbers",
         "difficulty": "Medium",
-        "frequency": 58,
-        "url": "https://leetcode.com/problems/design-circular-queue",
+        "frequency": 27,
+        "url": "https://leetcode.com/problems/divide-array-in-sets-of-k-consecutive-numbers",
         "topics": [
           "Array",
-          "Linked List",
-          "Design",
-          "Queue"
+          "Hash Table",
+          "Greedy",
+          "Sorting"
         ]
       }
     ]

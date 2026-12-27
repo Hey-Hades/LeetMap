@@ -2,7 +2,7 @@
   "name": "Wipro",
   "slug": "Wipro",
   "dataKey": "wipro",
-  "updatedAt": "2026-12-20T02:54:41.725Z",
+  "updatedAt": "2026-12-27T03:32:35.133Z",
   "problems": {
     "1. Thirty Days.csv": [],
     "2. Three Months.csv": [
@@ -21,30 +21,6 @@
     "3. Six Months.csv": [
       {
         "id": 1,
-        "title": "Two Sum",
-        "difficulty": "Easy",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/two-sum",
-        "topics": [
-          "Array",
-          "Hash Table"
-        ]
-      },
-      {
-        "id": 2,
-        "title": "Group Anagrams",
-        "difficulty": "Medium",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/group-anagrams",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "String",
-          "Sorting"
-        ]
-      },
-      {
-        "id": 3,
         "title": "Best Time to Buy and Sell Stock",
         "difficulty": "Easy",
         "frequency": 100,
@@ -52,6 +28,17 @@
         "topics": [
           "Array",
           "Dynamic Programming"
+        ]
+      },
+      {
+        "id": 2,
+        "title": "Two Sum",
+        "difficulty": "Easy",
+        "frequency": 86,
+        "url": "https://leetcode.com/problems/two-sum",
+        "topics": [
+          "Array",
+          "Hash Table"
         ]
       }
     ],
@@ -69,102 +56,31 @@
       },
       {
         "id": 2,
-        "title": "Longest Common Prefix",
-        "difficulty": "Easy",
-        "frequency": 91,
-        "url": "https://leetcode.com/problems/longest-common-prefix",
+        "title": "Longest Substring Without Repeating Characters",
+        "difficulty": "Medium",
+        "frequency": 83,
+        "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters",
         "topics": [
-          "Array",
+          "Hash Table",
           "String",
-          "Trie"
+          "Sliding Window"
         ]
       },
       {
         "id": 3,
-        "title": "Palindrome Number",
+        "title": "Kids With the Greatest Number of Candies",
         "difficulty": "Easy",
-        "frequency": 78,
-        "url": "https://leetcode.com/problems/palindrome-number",
+        "frequency": 73,
+        "url": "https://leetcode.com/problems/kids-with-the-greatest-number-of-candies",
         "topics": [
-          "Math"
+          "Array"
         ]
       },
       {
         "id": 4,
-        "title": "Valid Anagram",
-        "difficulty": "Easy",
-        "frequency": 78,
-        "url": "https://leetcode.com/problems/valid-anagram",
-        "topics": [
-          "Hash Table",
-          "String",
-          "Sorting"
-        ]
-      },
-      {
-        "id": 5,
-        "title": "Merge Intervals",
-        "difficulty": "Medium",
-        "frequency": 68,
-        "url": "https://leetcode.com/problems/merge-intervals",
-        "topics": [
-          "Array",
-          "Sorting",
-          "Quicksort"
-        ]
-      },
-      {
-        "id": 6,
-        "title": "Add Binary",
-        "difficulty": "Easy",
-        "frequency": 68,
-        "url": "https://leetcode.com/problems/add-binary",
-        "topics": [
-          "Math",
-          "String",
-          "Bit Manipulation",
-          "Simulation"
-        ]
-      },
-      {
-        "id": 7,
-        "title": "Merge Sorted Array",
-        "difficulty": "Easy",
-        "frequency": 68,
-        "url": "https://leetcode.com/problems/merge-sorted-array",
-        "topics": [
-          "Array",
-          "Two Pointers",
-          "Sorting"
-        ]
-      },
-      {
-        "id": 8,
-        "title": "Toeplitz Matrix",
-        "difficulty": "Easy",
-        "frequency": 68,
-        "url": "https://leetcode.com/problems/toeplitz-matrix",
-        "topics": [
-          "Array",
-          "Matrix"
-        ]
-      },
-      {
-        "id": 9,
-        "title": "Pascal's Triangle",
-        "difficulty": "Easy",
-        "frequency": 68,
-        "url": "https://leetcode.com/problems/pascals-triangle",
-        "topics": [
-          "Array",
-          "Dynamic Programming"
-        ]
-      },
-      {
-        "id": 10,
         "title": "Group Anagrams",
         "difficulty": "Medium",
-        "frequency": 68,
+        "frequency": 73,
         "url": "https://leetcode.com/problems/group-anagrams",
         "topics": [
           "Array",
@@ -174,22 +90,115 @@
         ]
       },
       {
-        "id": 11,
-        "title": "Longest Substring Without Repeating Characters",
+        "id": 5,
+        "title": "Merge Sorted Array",
+        "difficulty": "Easy",
+        "frequency": 71,
+        "url": "https://leetcode.com/problems/merge-sorted-array",
+        "topics": [
+          "Array",
+          "Two Pointers",
+          "Sorting"
+        ]
+      },
+      {
+        "id": 6,
+        "title": "Merge Intervals",
         "difficulty": "Medium",
-        "frequency": 68,
-        "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters",
+        "frequency": 70,
+        "url": "https://leetcode.com/problems/merge-intervals",
+        "topics": [
+          "Array",
+          "Sorting",
+          "Quicksort"
+        ]
+      },
+      {
+        "id": 7,
+        "title": "Pascal's Triangle",
+        "difficulty": "Easy",
+        "frequency": 67,
+        "url": "https://leetcode.com/problems/pascals-triangle",
+        "topics": [
+          "Array",
+          "Dynamic Programming"
+        ]
+      },
+      {
+        "id": 8,
+        "title": "Longest Common Prefix",
+        "difficulty": "Easy",
+        "frequency": 66,
+        "url": "https://leetcode.com/problems/longest-common-prefix",
+        "topics": [
+          "Array",
+          "String",
+          "Trie"
+        ]
+      },
+      {
+        "id": 9,
+        "title": "Valid Anagram",
+        "difficulty": "Easy",
+        "frequency": 65,
+        "url": "https://leetcode.com/problems/valid-anagram",
         "topics": [
           "Hash Table",
           "String",
-          "Sliding Window"
+          "Sorting"
+        ]
+      },
+      {
+        "id": 10,
+        "title": "Valid Parentheses",
+        "difficulty": "Easy",
+        "frequency": 60,
+        "url": "https://leetcode.com/problems/valid-parentheses",
+        "topics": [
+          "String",
+          "Stack",
+          "Bracket Sequences"
+        ]
+      },
+      {
+        "id": 11,
+        "title": "Toeplitz Matrix",
+        "difficulty": "Easy",
+        "frequency": 56,
+        "url": "https://leetcode.com/problems/toeplitz-matrix",
+        "topics": [
+          "Array",
+          "Matrix"
         ]
       },
       {
         "id": 12,
+        "title": "Add Binary",
+        "difficulty": "Medium",
+        "frequency": 52,
+        "url": "https://leetcode.com/problems/add-binary",
+        "topics": [
+          "Math",
+          "String",
+          "Bit Manipulation",
+          "Simulation"
+        ]
+      },
+      {
+        "id": 13,
+        "title": "Palindrome Number",
+        "difficulty": "Easy",
+        "frequency": 51,
+        "url": "https://leetcode.com/problems/palindrome-number",
+        "topics": [
+          "Math"
+        ]
+      },
+      {
+        "id": 14,
         "title": "Reverse String",
         "difficulty": "Easy",
-        "frequency": 68,
+        "frequency": 45,
         "url": "https://leetcode.com/problems/reverse-string",
         "topics": [
           "Two Pointers",
@@ -211,21 +220,9 @@
       },
       {
         "id": 2,
-        "title": "Longest Common Prefix",
-        "difficulty": "Easy",
-        "frequency": 85,
-        "url": "https://leetcode.com/problems/longest-common-prefix",
-        "topics": [
-          "Array",
-          "String",
-          "Trie"
-        ]
-      },
-      {
-        "id": 3,
         "title": "Group Anagrams",
         "difficulty": "Medium",
-        "frequency": 80,
+        "frequency": 85,
         "url": "https://leetcode.com/problems/group-anagrams",
         "topics": [
           "Array",
@@ -235,10 +232,21 @@
         ]
       },
       {
+        "id": 3,
+        "title": "Best Time to Buy and Sell Stock",
+        "difficulty": "Easy",
+        "frequency": 81,
+        "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock",
+        "topics": [
+          "Array",
+          "Dynamic Programming"
+        ]
+      },
+      {
         "id": 4,
         "title": "Longest Substring Without Repeating Characters",
         "difficulty": "Medium",
-        "frequency": 73,
+        "frequency": 74,
         "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters",
         "topics": [
           "Hash Table",
@@ -248,98 +256,27 @@
       },
       {
         "id": 5,
-        "title": "Palindrome Number",
+        "title": "Reverse Words in a String III",
         "difficulty": "Easy",
-        "frequency": 73,
-        "url": "https://leetcode.com/problems/palindrome-number",
+        "frequency": 74,
+        "url": "https://leetcode.com/problems/reverse-words-in-a-string-iii",
         "topics": [
-          "Math"
+          "Two Pointers",
+          "String"
         ]
       },
       {
         "id": 6,
-        "title": "Valid Anagram",
+        "title": "Kids With the Greatest Number of Candies",
         "difficulty": "Easy",
-        "frequency": 73,
-        "url": "https://leetcode.com/problems/valid-anagram",
+        "frequency": 65,
+        "url": "https://leetcode.com/problems/kids-with-the-greatest-number-of-candies",
         "topics": [
-          "Hash Table",
-          "String",
-          "Sorting"
+          "Array"
         ]
       },
       {
         "id": 7,
-        "title": "Best Time to Buy and Sell Stock",
-        "difficulty": "Easy",
-        "frequency": 73,
-        "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock",
-        "topics": [
-          "Array",
-          "Dynamic Programming"
-        ]
-      },
-      {
-        "id": 8,
-        "title": "Valid Parentheses",
-        "difficulty": "Easy",
-        "frequency": 63,
-        "url": "https://leetcode.com/problems/valid-parentheses",
-        "topics": [
-          "String",
-          "Stack",
-          "Bracket Sequences"
-        ]
-      },
-      {
-        "id": 9,
-        "title": "Merge Intervals",
-        "difficulty": "Medium",
-        "frequency": 63,
-        "url": "https://leetcode.com/problems/merge-intervals",
-        "topics": [
-          "Array",
-          "Sorting",
-          "Quicksort"
-        ]
-      },
-      {
-        "id": 10,
-        "title": "Add Binary",
-        "difficulty": "Easy",
-        "frequency": 63,
-        "url": "https://leetcode.com/problems/add-binary",
-        "topics": [
-          "Math",
-          "String",
-          "Bit Manipulation",
-          "Simulation"
-        ]
-      },
-      {
-        "id": 11,
-        "title": "Toeplitz Matrix",
-        "difficulty": "Easy",
-        "frequency": 63,
-        "url": "https://leetcode.com/problems/toeplitz-matrix",
-        "topics": [
-          "Array",
-          "Matrix"
-        ]
-      },
-      {
-        "id": 12,
-        "title": "Pascal's Triangle",
-        "difficulty": "Easy",
-        "frequency": 63,
-        "url": "https://leetcode.com/problems/pascals-triangle",
-        "topics": [
-          "Array",
-          "Dynamic Programming"
-        ]
-      },
-      {
-        "id": 13,
         "title": "Merge Sorted Array",
         "difficulty": "Easy",
         "frequency": 63,
@@ -351,41 +288,22 @@
         ]
       },
       {
-        "id": 14,
-        "title": "Kids With the Greatest Number of Candies",
-        "difficulty": "Easy",
-        "frequency": 63,
-        "url": "https://leetcode.com/problems/kids-with-the-greatest-number-of-candies",
+        "id": 8,
+        "title": "Merge Intervals",
+        "difficulty": "Medium",
+        "frequency": 62,
+        "url": "https://leetcode.com/problems/merge-intervals",
         "topics": [
-          "Array"
+          "Array",
+          "Sorting",
+          "Quicksort"
         ]
       },
       {
-        "id": 15,
-        "title": "Max Consecutive Ones",
-        "difficulty": "Easy",
-        "frequency": 63,
-        "url": "https://leetcode.com/problems/max-consecutive-ones",
-        "topics": [
-          "Array"
-        ]
-      },
-      {
-        "id": 16,
-        "title": "Reverse String",
-        "difficulty": "Easy",
-        "frequency": 63,
-        "url": "https://leetcode.com/problems/reverse-string",
-        "topics": [
-          "Two Pointers",
-          "String"
-        ]
-      },
-      {
-        "id": 17,
+        "id": 9,
         "title": "Add Strings",
         "difficulty": "Easy",
-        "frequency": 63,
+        "frequency": 61,
         "url": "https://leetcode.com/problems/add-strings",
         "topics": [
           "Math",
@@ -394,11 +312,102 @@
         ]
       },
       {
-        "id": 18,
-        "title": "Reverse Words in a String III",
+        "id": 10,
+        "title": "Pascal's Triangle",
         "difficulty": "Easy",
-        "frequency": 63,
-        "url": "https://leetcode.com/problems/reverse-words-in-a-string-iii",
+        "frequency": 59,
+        "url": "https://leetcode.com/problems/pascals-triangle",
+        "topics": [
+          "Array",
+          "Dynamic Programming"
+        ]
+      },
+      {
+        "id": 11,
+        "title": "Longest Common Prefix",
+        "difficulty": "Easy",
+        "frequency": 58,
+        "url": "https://leetcode.com/problems/longest-common-prefix",
+        "topics": [
+          "Array",
+          "String",
+          "Trie"
+        ]
+      },
+      {
+        "id": 12,
+        "title": "Valid Anagram",
+        "difficulty": "Easy",
+        "frequency": 57,
+        "url": "https://leetcode.com/problems/valid-anagram",
+        "topics": [
+          "Hash Table",
+          "String",
+          "Sorting"
+        ]
+      },
+      {
+        "id": 13,
+        "title": "Valid Parentheses",
+        "difficulty": "Easy",
+        "frequency": 52,
+        "url": "https://leetcode.com/problems/valid-parentheses",
+        "topics": [
+          "String",
+          "Stack",
+          "Bracket Sequences"
+        ]
+      },
+      {
+        "id": 14,
+        "title": "Toeplitz Matrix",
+        "difficulty": "Easy",
+        "frequency": 48,
+        "url": "https://leetcode.com/problems/toeplitz-matrix",
+        "topics": [
+          "Array",
+          "Matrix"
+        ]
+      },
+      {
+        "id": 15,
+        "title": "Add Binary",
+        "difficulty": "Medium",
+        "frequency": 45,
+        "url": "https://leetcode.com/problems/add-binary",
+        "topics": [
+          "Math",
+          "String",
+          "Bit Manipulation",
+          "Simulation"
+        ]
+      },
+      {
+        "id": 16,
+        "title": "Palindrome Number",
+        "difficulty": "Easy",
+        "frequency": 44,
+        "url": "https://leetcode.com/problems/palindrome-number",
+        "topics": [
+          "Math"
+        ]
+      },
+      {
+        "id": 17,
+        "title": "Max Consecutive Ones",
+        "difficulty": "Easy",
+        "frequency": 39,
+        "url": "https://leetcode.com/problems/max-consecutive-ones",
+        "topics": [
+          "Array"
+        ]
+      },
+      {
+        "id": 18,
+        "title": "Reverse String",
+        "difficulty": "Easy",
+        "frequency": 38,
+        "url": "https://leetcode.com/problems/reverse-string",
         "topics": [
           "Two Pointers",
           "String"

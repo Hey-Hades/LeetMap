@@ -2,7 +2,7 @@
   "name": "FreshWorks",
   "slug": "FreshWorks",
   "dataKey": "freshworks",
-  "updatedAt": "2026-12-20T02:54:41.597Z",
+  "updatedAt": "2026-12-27T03:32:34.905Z",
   "problems": {
     "1. Thirty Days.csv": [],
     "2. Three Months.csv": [],
@@ -25,18 +25,6 @@
     "4. More Than Six Months.csv": [
       {
         "id": 1,
-        "title": "Longest Substring Without Repeating Characters",
-        "difficulty": "Medium",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters",
-        "topics": [
-          "Hash Table",
-          "String",
-          "Sliding Window"
-        ]
-      },
-      {
-        "id": 2,
         "title": "Valid Parentheses",
         "difficulty": "Easy",
         "frequency": 100,
@@ -48,10 +36,10 @@
         ]
       },
       {
-        "id": 3,
+        "id": 2,
         "title": "Meeting Rooms II",
         "difficulty": "Medium",
-        "frequency": 92,
+        "frequency": 87,
         "url": "https://leetcode.com/problems/meeting-rooms-ii",
         "topics": [
           "Array",
@@ -63,22 +51,10 @@
         ]
       },
       {
-        "id": 4,
-        "title": "Container With Most Water",
-        "difficulty": "Medium",
-        "frequency": 81,
-        "url": "https://leetcode.com/problems/container-with-most-water",
-        "topics": [
-          "Array",
-          "Two Pointers",
-          "Greedy"
-        ]
-      },
-      {
-        "id": 5,
+        "id": 3,
         "title": "Remove Duplicates from Sorted Array II",
         "difficulty": "Medium",
-        "frequency": 81,
+        "frequency": 86,
         "url": "https://leetcode.com/problems/remove-duplicates-from-sorted-array-ii",
         "topics": [
           "Array",
@@ -86,10 +62,33 @@
         ]
       },
       {
+        "id": 4,
+        "title": "Product of Array Except Self",
+        "difficulty": "Medium",
+        "frequency": 80,
+        "url": "https://leetcode.com/problems/product-of-array-except-self",
+        "topics": [
+          "Array",
+          "Prefix Sum"
+        ]
+      },
+      {
+        "id": 5,
+        "title": "Longest Substring Without Repeating Characters",
+        "difficulty": "Medium",
+        "frequency": 76,
+        "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters",
+        "topics": [
+          "Hash Table",
+          "String",
+          "Sliding Window"
+        ]
+      },
+      {
         "id": 6,
         "title": "Group Anagrams",
         "difficulty": "Medium",
-        "frequency": 81,
+        "frequency": 58,
         "url": "https://leetcode.com/problems/group-anagrams",
         "topics": [
           "Array",
@@ -100,61 +99,23 @@
       },
       {
         "id": 7,
-        "title": "Product of Array Except Self",
+        "title": "Container With Most Water",
         "difficulty": "Medium",
-        "frequency": 81,
-        "url": "https://leetcode.com/problems/product-of-array-except-self",
+        "frequency": 55,
+        "url": "https://leetcode.com/problems/container-with-most-water",
         "topics": [
           "Array",
-          "Prefix Sum"
+          "Two Pointers",
+          "Greedy"
         ]
       }
     ],
     "5. All.csv": [
       {
         "id": 1,
-        "title": "Longest Substring Without Repeating Characters",
-        "difficulty": "Medium",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters",
-        "topics": [
-          "Hash Table",
-          "String",
-          "Sliding Window"
-        ]
-      },
-      {
-        "id": 2,
-        "title": "Valid Parentheses",
-        "difficulty": "Easy",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/valid-parentheses",
-        "topics": [
-          "String",
-          "Stack",
-          "Bracket Sequences"
-        ]
-      },
-      {
-        "id": 3,
-        "title": "Meeting Rooms II",
-        "difficulty": "Medium",
-        "frequency": 92,
-        "url": "https://leetcode.com/problems/meeting-rooms-ii",
-        "topics": [
-          "Array",
-          "Two Pointers",
-          "Greedy",
-          "Sorting",
-          "Heap (Priority Queue)",
-          "Prefix Sum"
-        ]
-      },
-      {
-        "id": 4,
         "title": "Merge k Sorted Lists",
         "difficulty": "Hard",
-        "frequency": 92,
+        "frequency": 100,
         "url": "https://leetcode.com/problems/merge-k-sorted-lists",
         "topics": [
           "Linked List",
@@ -165,22 +126,82 @@
         ]
       },
       {
-        "id": 5,
-        "title": "Container With Most Water",
+        "id": 2,
+        "title": "Valid Parentheses",
+        "difficulty": "Easy",
+        "frequency": 96,
+        "url": "https://leetcode.com/problems/valid-parentheses",
+        "topics": [
+          "String",
+          "Stack",
+          "Bracket Sequences"
+        ]
+      },
+      {
+        "id": 3,
+        "title": "Product of Array Except Self",
         "difficulty": "Medium",
-        "frequency": 81,
-        "url": "https://leetcode.com/problems/container-with-most-water",
+        "frequency": 96,
+        "url": "https://leetcode.com/problems/product-of-array-except-self",
+        "topics": [
+          "Array",
+          "Prefix Sum"
+        ]
+      },
+      {
+        "id": 4,
+        "title": "Search in Rotated Sorted Array",
+        "difficulty": "Medium",
+        "frequency": 85,
+        "url": "https://leetcode.com/problems/search-in-rotated-sorted-array",
+        "topics": [
+          "Array",
+          "Binary Search"
+        ]
+      },
+      {
+        "id": 5,
+        "title": "Meeting Rooms II",
+        "difficulty": "Medium",
+        "frequency": 83,
+        "url": "https://leetcode.com/problems/meeting-rooms-ii",
         "topics": [
           "Array",
           "Two Pointers",
-          "Greedy"
+          "Greedy",
+          "Sorting",
+          "Heap (Priority Queue)",
+          "Prefix Sum"
         ]
       },
       {
         "id": 6,
+        "title": "Remove Duplicates from Sorted Array II",
+        "difficulty": "Medium",
+        "frequency": 82,
+        "url": "https://leetcode.com/problems/remove-duplicates-from-sorted-array-ii",
+        "topics": [
+          "Array",
+          "Two Pointers"
+        ]
+      },
+      {
+        "id": 7,
+        "title": "Longest Substring Without Repeating Characters",
+        "difficulty": "Medium",
+        "frequency": 72,
+        "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters",
+        "topics": [
+          "Hash Table",
+          "String",
+          "Sliding Window"
+        ]
+      },
+      {
+        "id": 8,
         "title": "Group Anagrams",
         "difficulty": "Medium",
-        "frequency": 81,
+        "frequency": 53,
         "url": "https://leetcode.com/problems/group-anagrams",
         "topics": [
           "Array",
@@ -190,43 +211,22 @@
         ]
       },
       {
-        "id": 7,
-        "title": "Remove Duplicates from Sorted Array II",
-        "difficulty": "Medium",
-        "frequency": 81,
-        "url": "https://leetcode.com/problems/remove-duplicates-from-sorted-array-ii",
-        "topics": [
-          "Array",
-          "Two Pointers"
-        ]
-      },
-      {
-        "id": 8,
-        "title": "Product of Array Except Self",
-        "difficulty": "Medium",
-        "frequency": 81,
-        "url": "https://leetcode.com/problems/product-of-array-except-self",
-        "topics": [
-          "Array",
-          "Prefix Sum"
-        ]
-      },
-      {
         "id": 9,
-        "title": "Search in Rotated Sorted Array",
+        "title": "Container With Most Water",
         "difficulty": "Medium",
-        "frequency": 81,
-        "url": "https://leetcode.com/problems/search-in-rotated-sorted-array",
+        "frequency": 50,
+        "url": "https://leetcode.com/problems/container-with-most-water",
         "topics": [
           "Array",
-          "Binary Search"
+          "Two Pointers",
+          "Greedy"
         ]
       },
       {
         "id": 10,
         "title": "Two Sum",
         "difficulty": "Easy",
-        "frequency": 81,
+        "frequency": 43,
         "url": "https://leetcode.com/problems/two-sum",
         "topics": [
           "Array",

@@ -2,7 +2,7 @@
   "name": "Paytm",
   "slug": "Paytm",
   "dataKey": "paytm",
-  "updatedAt": "2026-12-20T02:54:41.691Z",
+  "updatedAt": "2026-12-27T03:32:35.053Z",
   "problems": {
     "1. Thirty Days.csv": [],
     "2. Three Months.csv": [
@@ -23,10 +23,10 @@
     "3. Six Months.csv": [
       {
         "id": 1,
-        "title": "Smallest Subsequence of Distinct Characters",
+        "title": "Remove Duplicate Letters",
         "difficulty": "Medium",
         "frequency": 100,
-        "url": "https://leetcode.com/problems/smallest-subsequence-of-distinct-characters",
+        "url": "https://leetcode.com/problems/remove-duplicate-letters",
         "topics": [
           "String",
           "Stack",
@@ -36,10 +36,10 @@
       },
       {
         "id": 2,
-        "title": "Remove Duplicate Letters",
+        "title": "Smallest Subsequence of Distinct Characters",
         "difficulty": "Medium",
-        "frequency": 90,
-        "url": "https://leetcode.com/problems/remove-duplicate-letters",
+        "frequency": 99,
+        "url": "https://leetcode.com/problems/smallest-subsequence-of-distinct-characters",
         "topics": [
           "String",
           "Stack",
@@ -62,22 +62,9 @@
       },
       {
         "id": 2,
-        "title": "Linked List Cycle II",
-        "difficulty": "Medium",
-        "frequency": 83,
-        "url": "https://leetcode.com/problems/linked-list-cycle-ii",
-        "topics": [
-          "Hash Table",
-          "Linked List",
-          "Two Pointers",
-          "Floyd's Cycle Finding Algorithm"
-        ]
-      },
-      {
-        "id": 3,
         "title": "Longest Consecutive Sequence",
         "difficulty": "Medium",
-        "frequency": 83,
+        "frequency": 85,
         "url": "https://leetcode.com/problems/longest-consecutive-sequence",
         "topics": [
           "Array",
@@ -86,33 +73,23 @@
         ]
       },
       {
-        "id": 4,
-        "title": "Search in Rotated Sorted Array",
+        "id": 3,
+        "title": "Smallest Subsequence of Distinct Characters",
         "difficulty": "Medium",
-        "frequency": 75,
-        "url": "https://leetcode.com/problems/search-in-rotated-sorted-array",
+        "frequency": 78,
+        "url": "https://leetcode.com/problems/smallest-subsequence-of-distinct-characters",
         "topics": [
-          "Array",
-          "Binary Search"
-        ]
-      },
-      {
-        "id": 5,
-        "title": "Longest Substring Without Repeating Characters",
-        "difficulty": "Medium",
-        "frequency": 75,
-        "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters",
-        "topics": [
-          "Hash Table",
           "String",
-          "Sliding Window"
+          "Stack",
+          "Greedy",
+          "Monotonic Stack"
         ]
       },
       {
-        "id": 6,
+        "id": 4,
         "title": "String Compression",
         "difficulty": "Medium",
-        "frequency": 75,
+        "frequency": 77,
         "url": "https://leetcode.com/problems/string-compression",
         "topics": [
           "Two Pointers",
@@ -120,10 +97,10 @@
         ]
       },
       {
-        "id": 7,
+        "id": 5,
         "title": "Reverse Linked List",
         "difficulty": "Easy",
-        "frequency": 75,
+        "frequency": 74,
         "url": "https://leetcode.com/problems/reverse-linked-list",
         "topics": [
           "Linked List",
@@ -131,10 +108,23 @@
         ]
       },
       {
-        "id": 8,
+        "id": 6,
+        "title": "Ugly Number II",
+        "difficulty": "Medium",
+        "frequency": 73,
+        "url": "https://leetcode.com/problems/ugly-number-ii",
+        "topics": [
+          "Hash Table",
+          "Math",
+          "Dynamic Programming",
+          "Heap (Priority Queue)"
+        ]
+      },
+      {
+        "id": 7,
         "title": "Trapping Rain Water",
         "difficulty": "Hard",
-        "frequency": 75,
+        "frequency": 72,
         "url": "https://leetcode.com/problems/trapping-rain-water",
         "topics": [
           "Array",
@@ -145,10 +135,22 @@
         ]
       },
       {
+        "id": 8,
+        "title": "Longest Substring Without Repeating Characters",
+        "difficulty": "Medium",
+        "frequency": 71,
+        "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters",
+        "topics": [
+          "Hash Table",
+          "String",
+          "Sliding Window"
+        ]
+      },
+      {
         "id": 9,
         "title": "Remove Duplicate Letters",
         "difficulty": "Medium",
-        "frequency": 65,
+        "frequency": 68,
         "url": "https://leetcode.com/problems/remove-duplicate-letters",
         "topics": [
           "String",
@@ -172,7 +174,7 @@
         "id": 11,
         "title": "Car Pooling",
         "difficulty": "Medium",
-        "frequency": 65,
+        "frequency": 64,
         "url": "https://leetcode.com/problems/car-pooling",
         "topics": [
           "Array",
@@ -184,9 +186,22 @@
       },
       {
         "id": 12,
+        "title": "Linked List Cycle II",
+        "difficulty": "Medium",
+        "frequency": 56,
+        "url": "https://leetcode.com/problems/linked-list-cycle-ii",
+        "topics": [
+          "Hash Table",
+          "Linked List",
+          "Two Pointers",
+          "Floyd's Cycle Finding Algorithm"
+        ]
+      },
+      {
+        "id": 13,
         "title": "Search a 2D Matrix",
         "difficulty": "Medium",
-        "frequency": 65,
+        "frequency": 54,
         "url": "https://leetcode.com/problems/search-a-2d-matrix",
         "topics": [
           "Array",
@@ -195,33 +210,20 @@
         ]
       },
       {
-        "id": 13,
-        "title": "Ugly Number II",
-        "difficulty": "Medium",
-        "frequency": 65,
-        "url": "https://leetcode.com/problems/ugly-number-ii",
+        "id": 14,
+        "title": "Best Time to Buy and Sell Stock",
+        "difficulty": "Easy",
+        "frequency": 48,
+        "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock",
         "topics": [
-          "Hash Table",
-          "Math",
-          "Dynamic Programming",
-          "Heap (Priority Queue)"
+          "Array",
+          "Dynamic Programming"
         ]
       }
     ],
     "5. All.csv": [
       {
         "id": 1,
-        "title": "Min Stack",
-        "difficulty": "Medium",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/min-stack",
-        "topics": [
-          "Stack",
-          "Design"
-        ]
-      },
-      {
-        "id": 2,
         "title": "Lexicographically Smallest String After Deleting Duplicate Characters",
         "difficulty": "Hard",
         "frequency": 100,
@@ -235,10 +237,10 @@
         ]
       },
       {
-        "id": 3,
+        "id": 2,
         "title": "Find Indices With Index and Value Difference I",
         "difficulty": "Easy",
-        "frequency": 97,
+        "frequency": 98,
         "url": "https://leetcode.com/problems/find-indices-with-index-and-value-difference-i",
         "topics": [
           "Array",
@@ -246,10 +248,10 @@
         ]
       },
       {
-        "id": 4,
+        "id": 3,
         "title": "Find Indices With Index and Value Difference II",
         "difficulty": "Medium",
-        "frequency": 97,
+        "frequency": 98,
         "url": "https://leetcode.com/problems/find-indices-with-index-and-value-difference-ii",
         "topics": [
           "Array",
@@ -257,10 +259,10 @@
         ]
       },
       {
-        "id": 5,
+        "id": 4,
         "title": "Remove All Adjacent Duplicates In String",
         "difficulty": "Easy",
-        "frequency": 97,
+        "frequency": 98,
         "url": "https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string",
         "topics": [
           "String",
@@ -268,10 +270,10 @@
         ]
       },
       {
-        "id": 6,
+        "id": 5,
         "title": "Longest Nice Subarray",
         "difficulty": "Medium",
-        "frequency": 97,
+        "frequency": 98,
         "url": "https://leetcode.com/problems/longest-nice-subarray",
         "topics": [
           "Array",
@@ -280,10 +282,10 @@
         ]
       },
       {
-        "id": 7,
+        "id": 6,
         "title": "Minimize Maximum of Array",
         "difficulty": "Medium",
-        "frequency": 97,
+        "frequency": 98,
         "url": "https://leetcode.com/problems/minimize-maximum-of-array",
         "topics": [
           "Array",
@@ -294,10 +296,10 @@
         ]
       },
       {
-        "id": 8,
+        "id": 7,
         "title": "Number of Unequal Triplets in Array",
         "difficulty": "Easy",
-        "frequency": 97,
+        "frequency": 98,
         "url": "https://leetcode.com/problems/number-of-unequal-triplets-in-array",
         "topics": [
           "Array",
@@ -306,10 +308,10 @@
         ]
       },
       {
-        "id": 9,
+        "id": 8,
         "title": "Maximum Transactions Without Negative Balance",
         "difficulty": "Medium",
-        "frequency": 97,
+        "frequency": 98,
         "url": "https://leetcode.com/problems/maximum-transactions-without-negative-balance",
         "topics": [
           "Array",
@@ -318,48 +320,10 @@
         ]
       },
       {
-        "id": 10,
-        "title": "Longest Consecutive Sequence",
-        "difficulty": "Medium",
-        "frequency": 85,
-        "url": "https://leetcode.com/problems/longest-consecutive-sequence",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "Union-Find"
-        ]
-      },
-      {
-        "id": 11,
-        "title": "Linked List Cycle II",
-        "difficulty": "Medium",
-        "frequency": 79,
-        "url": "https://leetcode.com/problems/linked-list-cycle-ii",
-        "topics": [
-          "Hash Table",
-          "Linked List",
-          "Two Pointers",
-          "Floyd's Cycle Finding Algorithm"
-        ]
-      },
-      {
-        "id": 12,
-        "title": "Remove Duplicate Letters",
-        "difficulty": "Medium",
-        "frequency": 79,
-        "url": "https://leetcode.com/problems/remove-duplicate-letters",
-        "topics": [
-          "String",
-          "Stack",
-          "Greedy",
-          "Monotonic Stack"
-        ]
-      },
-      {
-        "id": 13,
+        "id": 9,
         "title": "Smallest Subsequence of Distinct Characters",
         "difficulty": "Medium",
-        "frequency": 79,
+        "frequency": 72,
         "url": "https://leetcode.com/problems/smallest-subsequence-of-distinct-characters",
         "topics": [
           "String",
@@ -369,10 +333,106 @@
         ]
       },
       {
+        "id": 10,
+        "title": "Min Stack",
+        "difficulty": "Medium",
+        "frequency": 71,
+        "url": "https://leetcode.com/problems/min-stack",
+        "topics": [
+          "Stack",
+          "Design"
+        ]
+      },
+      {
+        "id": 11,
+        "title": "Remove Duplicate Letters",
+        "difficulty": "Medium",
+        "frequency": 69,
+        "url": "https://leetcode.com/problems/remove-duplicate-letters",
+        "topics": [
+          "String",
+          "Stack",
+          "Greedy",
+          "Monotonic Stack"
+        ]
+      },
+      {
+        "id": 12,
+        "title": "Longest Consecutive Sequence",
+        "difficulty": "Medium",
+        "frequency": 65,
+        "url": "https://leetcode.com/problems/longest-consecutive-sequence",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "Union-Find"
+        ]
+      },
+      {
+        "id": 13,
+        "title": "Longest Substring Without Repeating Characters",
+        "difficulty": "Medium",
+        "frequency": 62,
+        "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters",
+        "topics": [
+          "Hash Table",
+          "String",
+          "Sliding Window"
+        ]
+      },
+      {
         "id": 14,
+        "title": "LRU Cache",
+        "difficulty": "Medium",
+        "frequency": 53,
+        "url": "https://leetcode.com/problems/lru-cache",
+        "topics": [
+          "Hash Table",
+          "Linked List",
+          "Design",
+          "Doubly-Linked List"
+        ]
+      },
+      {
+        "id": 15,
+        "title": "String Compression",
+        "difficulty": "Medium",
+        "frequency": 51,
+        "url": "https://leetcode.com/problems/string-compression",
+        "topics": [
+          "Two Pointers",
+          "String"
+        ]
+      },
+      {
+        "id": 16,
+        "title": "Reverse Linked List",
+        "difficulty": "Easy",
+        "frequency": 49,
+        "url": "https://leetcode.com/problems/reverse-linked-list",
+        "topics": [
+          "Linked List",
+          "Recursion"
+        ]
+      },
+      {
+        "id": 17,
+        "title": "Ugly Number II",
+        "difficulty": "Medium",
+        "frequency": 48,
+        "url": "https://leetcode.com/problems/ugly-number-ii",
+        "topics": [
+          "Hash Table",
+          "Math",
+          "Dynamic Programming",
+          "Heap (Priority Queue)"
+        ]
+      },
+      {
+        "id": 18,
         "title": "Trapping Rain Water",
         "difficulty": "Hard",
-        "frequency": 71,
+        "frequency": 47,
         "url": "https://leetcode.com/problems/trapping-rain-water",
         "topics": [
           "Array",
@@ -383,67 +443,22 @@
         ]
       },
       {
-        "id": 15,
-        "title": "Reverse Linked List",
-        "difficulty": "Easy",
-        "frequency": 71,
-        "url": "https://leetcode.com/problems/reverse-linked-list",
-        "topics": [
-          "Linked List",
-          "Recursion"
-        ]
-      },
-      {
-        "id": 16,
-        "title": "Search in Rotated Sorted Array",
-        "difficulty": "Medium",
-        "frequency": 71,
-        "url": "https://leetcode.com/problems/search-in-rotated-sorted-array",
-        "topics": [
-          "Array",
-          "Binary Search"
-        ]
-      },
-      {
-        "id": 17,
-        "title": "Longest Substring Without Repeating Characters",
-        "difficulty": "Medium",
-        "frequency": 71,
-        "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters",
-        "topics": [
-          "Hash Table",
-          "String",
-          "Sliding Window"
-        ]
-      },
-      {
-        "id": 18,
-        "title": "String Compression",
-        "difficulty": "Medium",
-        "frequency": 71,
-        "url": "https://leetcode.com/problems/string-compression",
-        "topics": [
-          "Two Pointers",
-          "String"
-        ]
-      },
-      {
         "id": 19,
-        "title": "Search a 2D Matrix",
+        "title": "Spiral Matrix",
         "difficulty": "Medium",
-        "frequency": 61,
-        "url": "https://leetcode.com/problems/search-a-2d-matrix",
+        "frequency": 42,
+        "url": "https://leetcode.com/problems/spiral-matrix",
         "topics": [
           "Array",
-          "Binary Search",
-          "Matrix"
+          "Matrix",
+          "Simulation"
         ]
       },
       {
         "id": 20,
         "title": "Burst Balloons",
         "difficulty": "Hard",
-        "frequency": 61,
+        "frequency": 41,
         "url": "https://leetcode.com/problems/burst-balloons",
         "topics": [
           "Array",
@@ -454,7 +469,7 @@
         "id": 21,
         "title": "Car Pooling",
         "difficulty": "Medium",
-        "frequency": 61,
+        "frequency": 40,
         "url": "https://leetcode.com/problems/car-pooling",
         "topics": [
           "Array",
@@ -466,51 +481,38 @@
       },
       {
         "id": 22,
-        "title": "Ugly Number II",
+        "title": "Linked List Cycle II",
         "difficulty": "Medium",
-        "frequency": 61,
-        "url": "https://leetcode.com/problems/ugly-number-ii",
+        "frequency": 33,
+        "url": "https://leetcode.com/problems/linked-list-cycle-ii",
         "topics": [
           "Hash Table",
-          "Math",
-          "Dynamic Programming",
-          "Heap (Priority Queue)"
+          "Linked List",
+          "Two Pointers",
+          "Floyd's Cycle Finding Algorithm"
         ]
       },
       {
         "id": 23,
-        "title": "Best Time to Buy and Sell Stock",
-        "difficulty": "Easy",
-        "frequency": 61,
-        "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock",
+        "title": "Search a 2D Matrix",
+        "difficulty": "Medium",
+        "frequency": 32,
+        "url": "https://leetcode.com/problems/search-a-2d-matrix",
         "topics": [
           "Array",
-          "Dynamic Programming"
+          "Binary Search",
+          "Matrix"
         ]
       },
       {
         "id": 24,
-        "title": "LRU Cache",
-        "difficulty": "Medium",
-        "frequency": 61,
-        "url": "https://leetcode.com/problems/lru-cache",
-        "topics": [
-          "Hash Table",
-          "Linked List",
-          "Design",
-          "Doubly-Linked List"
-        ]
-      },
-      {
-        "id": 25,
-        "title": "Spiral Matrix",
-        "difficulty": "Medium",
-        "frequency": 61,
-        "url": "https://leetcode.com/problems/spiral-matrix",
+        "title": "Best Time to Buy and Sell Stock",
+        "difficulty": "Easy",
+        "frequency": 27,
+        "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock",
         "topics": [
           "Array",
-          "Matrix",
-          "Simulation"
+          "Dynamic Programming"
         ]
       }
     ]

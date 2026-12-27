@@ -2,30 +2,60 @@
   "name": "Nuro",
   "slug": "Nuro",
   "dataKey": "nuro",
-  "updatedAt": "2026-12-20T02:54:41.684Z",
+  "updatedAt": "2026-12-27T03:32:35.038Z",
   "problems": {
-    "1. Thirty Days.csv": [],
+    "1. Thirty Days.csv": [
+      {
+        "id": 1,
+        "title": "Maximum Number of Visible Points",
+        "difficulty": "Hard",
+        "frequency": 100,
+        "url": "https://leetcode.com/problems/maximum-number-of-visible-points",
+        "topics": [
+          "Array",
+          "Math",
+          "Geometry",
+          "Sliding Window",
+          "Sorting"
+        ]
+      }
+    ],
     "2. Three Months.csv": [
       {
         "id": 1,
-        "title": "Minesweeper",
-        "difficulty": "Medium",
+        "title": "Maximum Number of Visible Points",
+        "difficulty": "Hard",
         "frequency": 100,
-        "url": "https://leetcode.com/problems/minesweeper",
+        "url": "https://leetcode.com/problems/maximum-number-of-visible-points",
         "topics": [
           "Array",
-          "Depth-First Search",
-          "Breadth-First Search",
-          "Matrix"
+          "Math",
+          "Geometry",
+          "Sliding Window",
+          "Sorting"
         ]
       }
     ],
     "3. Six Months.csv": [
       {
         "id": 1,
+        "title": "Maximum Number of Visible Points",
+        "difficulty": "Hard",
+        "frequency": 100,
+        "url": "https://leetcode.com/problems/maximum-number-of-visible-points",
+        "topics": [
+          "Array",
+          "Math",
+          "Geometry",
+          "Sliding Window",
+          "Sorting"
+        ]
+      },
+      {
+        "id": 2,
         "title": "Random Pick with Weight",
         "difficulty": "Medium",
-        "frequency": 100,
+        "frequency": 83,
         "url": "https://leetcode.com/problems/random-pick-with-weight",
         "topics": [
           "Array",
@@ -36,10 +66,10 @@
         ]
       },
       {
-        "id": 2,
+        "id": 3,
         "title": "Minesweeper",
         "difficulty": "Medium",
-        "frequency": 100,
+        "frequency": 67,
         "url": "https://leetcode.com/problems/minesweeper",
         "topics": [
           "Array",
@@ -66,9 +96,48 @@
       },
       {
         "id": 2,
+        "title": "Random Pick with Weight",
+        "difficulty": "Medium",
+        "frequency": 99,
+        "url": "https://leetcode.com/problems/random-pick-with-weight",
+        "topics": [
+          "Array",
+          "Math",
+          "Binary Search",
+          "Prefix Sum",
+          "Randomized"
+        ]
+      },
+      {
+        "id": 3,
+        "title": "Minesweeper",
+        "difficulty": "Medium",
+        "frequency": 76,
+        "url": "https://leetcode.com/problems/minesweeper",
+        "topics": [
+          "Array",
+          "Depth-First Search",
+          "Breadth-First Search",
+          "Matrix"
+        ]
+      },
+      {
+        "id": 4,
+        "title": "Interval List Intersections",
+        "difficulty": "Medium",
+        "frequency": 64,
+        "url": "https://leetcode.com/problems/interval-list-intersections",
+        "topics": [
+          "Array",
+          "Two Pointers",
+          "Sweep Line"
+        ]
+      },
+      {
+        "id": 5,
         "title": "Evaluate Division",
         "difficulty": "Medium",
-        "frequency": 77,
+        "frequency": 56,
         "url": "https://leetcode.com/problems/evaluate-division",
         "topics": [
           "Array",
@@ -83,67 +152,29 @@
         ]
       },
       {
-        "id": 3,
-        "title": "Random Pick with Weight",
-        "difficulty": "Medium",
-        "frequency": 77,
-        "url": "https://leetcode.com/problems/random-pick-with-weight",
-        "topics": [
-          "Array",
-          "Math",
-          "Binary Search",
-          "Prefix Sum",
-          "Randomized"
-        ]
-      },
-      {
-        "id": 4,
-        "title": "Target Sum",
-        "difficulty": "Medium",
-        "frequency": 62,
-        "url": "https://leetcode.com/problems/target-sum",
-        "topics": [
-          "Array",
-          "Dynamic Programming",
-          "Backtracking",
-          "Knapsack Problem",
-          "0-1 Knapsack"
-        ]
-      },
-      {
-        "id": 5,
-        "title": "Interval List Intersections",
-        "difficulty": "Medium",
-        "frequency": 62,
-        "url": "https://leetcode.com/problems/interval-list-intersections",
-        "topics": [
-          "Array",
-          "Two Pointers",
-          "Sweep Line"
-        ]
-      },
-      {
         "id": 6,
-        "title": "Asteroid Collision",
+        "title": "Remove Sub-Folders from the Filesystem",
         "difficulty": "Medium",
-        "frequency": 62,
-        "url": "https://leetcode.com/problems/asteroid-collision",
+        "frequency": 55,
+        "url": "https://leetcode.com/problems/remove-sub-folders-from-the-filesystem",
         "topics": [
           "Array",
-          "Stack",
-          "Simulation"
+          "String",
+          "Depth-First Search",
+          "Trie"
         ]
       },
       {
         "id": 7,
-        "title": "Sparse Matrix Multiplication",
+        "title": "Dot Product of Two Sparse Vectors",
         "difficulty": "Medium",
-        "frequency": 62,
-        "url": "https://leetcode.com/problems/sparse-matrix-multiplication",
+        "frequency": 53,
+        "url": "https://leetcode.com/problems/dot-product-of-two-sparse-vectors",
         "topics": [
           "Array",
           "Hash Table",
-          "Matrix",
+          "Two Pointers",
+          "Design",
           "Linear Algebra"
         ]
       },
@@ -151,7 +182,7 @@
         "id": 8,
         "title": "Alien Dictionary",
         "difficulty": "Hard",
-        "frequency": 62,
+        "frequency": 51,
         "url": "https://leetcode.com/problems/alien-dictionary",
         "topics": [
           "Array",
@@ -165,38 +196,48 @@
       },
       {
         "id": 9,
-        "title": "Dot Product of Two Sparse Vectors",
+        "title": "Sparse Matrix Multiplication",
         "difficulty": "Medium",
-        "frequency": 62,
-        "url": "https://leetcode.com/problems/dot-product-of-two-sparse-vectors",
+        "frequency": 45,
+        "url": "https://leetcode.com/problems/sparse-matrix-multiplication",
         "topics": [
           "Array",
           "Hash Table",
-          "Two Pointers",
-          "Design",
+          "Matrix",
           "Linear Algebra"
         ]
       },
       {
         "id": 10,
-        "title": "Remove Sub-Folders from the Filesystem",
+        "title": "Asteroid Collision",
         "difficulty": "Medium",
-        "frequency": 62,
-        "url": "https://leetcode.com/problems/remove-sub-folders-from-the-filesystem",
+        "frequency": 45,
+        "url": "https://leetcode.com/problems/asteroid-collision",
         "topics": [
           "Array",
-          "String",
-          "Depth-First Search",
-          "Trie"
+          "Stack",
+          "Simulation"
         ]
       }
     ],
     "5. All.csv": [
       {
         "id": 1,
+        "title": "Subrectangle Queries",
+        "difficulty": "Medium",
+        "frequency": 100,
+        "url": "https://leetcode.com/problems/subrectangle-queries",
+        "topics": [
+          "Array",
+          "Design",
+          "Matrix"
+        ]
+      },
+      {
+        "id": 2,
         "title": "Maximum Number of Visible Points",
         "difficulty": "Hard",
-        "frequency": 100,
+        "frequency": 97,
         "url": "https://leetcode.com/problems/maximum-number-of-visible-points",
         "topics": [
           "Array",
@@ -207,22 +248,10 @@
         ]
       },
       {
-        "id": 2,
-        "title": "Subrectangle Queries",
-        "difficulty": "Medium",
-        "frequency": 90,
-        "url": "https://leetcode.com/problems/subrectangle-queries",
-        "topics": [
-          "Array",
-          "Design",
-          "Matrix"
-        ]
-      },
-      {
         "id": 3,
         "title": "Random Pick with Weight",
         "difficulty": "Medium",
-        "frequency": 87,
+        "frequency": 89,
         "url": "https://leetcode.com/problems/random-pick-with-weight",
         "topics": [
           "Array",
@@ -234,9 +263,46 @@
       },
       {
         "id": 4,
+        "title": "Minesweeper",
+        "difficulty": "Medium",
+        "frequency": 71,
+        "url": "https://leetcode.com/problems/minesweeper",
+        "topics": [
+          "Array",
+          "Depth-First Search",
+          "Breadth-First Search",
+          "Matrix"
+        ]
+      },
+      {
+        "id": 5,
+        "title": "Shortest Path in a Grid with Obstacles Elimination",
+        "difficulty": "Hard",
+        "frequency": 55,
+        "url": "https://leetcode.com/problems/shortest-path-in-a-grid-with-obstacles-elimination",
+        "topics": [
+          "Array",
+          "Breadth-First Search",
+          "Matrix"
+        ]
+      },
+      {
+        "id": 6,
+        "title": "Interval List Intersections",
+        "difficulty": "Medium",
+        "frequency": 50,
+        "url": "https://leetcode.com/problems/interval-list-intersections",
+        "topics": [
+          "Array",
+          "Two Pointers",
+          "Sweep Line"
+        ]
+      },
+      {
+        "id": 7,
         "title": "Evaluate Division",
         "difficulty": "Medium",
-        "frequency": 75,
+        "frequency": 43,
         "url": "https://leetcode.com/problems/evaluate-division",
         "topics": [
           "Array",
@@ -251,86 +317,37 @@
         ]
       },
       {
-        "id": 5,
-        "title": "Minesweeper",
-        "difficulty": "Medium",
-        "frequency": 75,
-        "url": "https://leetcode.com/problems/minesweeper",
-        "topics": [
-          "Array",
-          "Depth-First Search",
-          "Breadth-First Search",
-          "Matrix"
-        ]
-      },
-      {
-        "id": 6,
-        "title": "Shortest Path in a Grid with Obstacles Elimination",
-        "difficulty": "Hard",
-        "frequency": 60,
-        "url": "https://leetcode.com/problems/shortest-path-in-a-grid-with-obstacles-elimination",
-        "topics": [
-          "Array",
-          "Breadth-First Search",
-          "Matrix"
-        ]
-      },
-      {
-        "id": 7,
-        "title": "Interval List Intersections",
-        "difficulty": "Medium",
-        "frequency": 60,
-        "url": "https://leetcode.com/problems/interval-list-intersections",
-        "topics": [
-          "Array",
-          "Two Pointers",
-          "Sweep Line"
-        ]
-      },
-      {
         "id": 8,
-        "title": "Asteroid Collision",
+        "title": "Remove Sub-Folders from the Filesystem",
         "difficulty": "Medium",
-        "frequency": 60,
-        "url": "https://leetcode.com/problems/asteroid-collision",
+        "frequency": 42,
+        "url": "https://leetcode.com/problems/remove-sub-folders-from-the-filesystem",
         "topics": [
           "Array",
-          "Stack",
-          "Simulation"
+          "String",
+          "Depth-First Search",
+          "Trie"
         ]
       },
       {
         "id": 9,
-        "title": "Sparse Matrix Multiplication",
+        "title": "Dot Product of Two Sparse Vectors",
         "difficulty": "Medium",
-        "frequency": 60,
-        "url": "https://leetcode.com/problems/sparse-matrix-multiplication",
+        "frequency": 40,
+        "url": "https://leetcode.com/problems/dot-product-of-two-sparse-vectors",
         "topics": [
           "Array",
           "Hash Table",
-          "Matrix",
+          "Two Pointers",
+          "Design",
           "Linear Algebra"
         ]
       },
       {
         "id": 10,
-        "title": "Target Sum",
-        "difficulty": "Medium",
-        "frequency": 60,
-        "url": "https://leetcode.com/problems/target-sum",
-        "topics": [
-          "Array",
-          "Dynamic Programming",
-          "Backtracking",
-          "Knapsack Problem",
-          "0-1 Knapsack"
-        ]
-      },
-      {
-        "id": 11,
         "title": "Alien Dictionary",
         "difficulty": "Hard",
-        "frequency": 60,
+        "frequency": 38,
         "url": "https://leetcode.com/problems/alien-dictionary",
         "topics": [
           "Array",
@@ -343,30 +360,28 @@
         ]
       },
       {
-        "id": 12,
-        "title": "Remove Sub-Folders from the Filesystem",
+        "id": 11,
+        "title": "Sparse Matrix Multiplication",
         "difficulty": "Medium",
-        "frequency": 60,
-        "url": "https://leetcode.com/problems/remove-sub-folders-from-the-filesystem",
-        "topics": [
-          "Array",
-          "String",
-          "Depth-First Search",
-          "Trie"
-        ]
-      },
-      {
-        "id": 13,
-        "title": "Dot Product of Two Sparse Vectors",
-        "difficulty": "Medium",
-        "frequency": 60,
-        "url": "https://leetcode.com/problems/dot-product-of-two-sparse-vectors",
+        "frequency": 33,
+        "url": "https://leetcode.com/problems/sparse-matrix-multiplication",
         "topics": [
           "Array",
           "Hash Table",
-          "Two Pointers",
-          "Design",
+          "Matrix",
           "Linear Algebra"
+        ]
+      },
+      {
+        "id": 12,
+        "title": "Asteroid Collision",
+        "difficulty": "Medium",
+        "frequency": 33,
+        "url": "https://leetcode.com/problems/asteroid-collision",
+        "topics": [
+          "Array",
+          "Stack",
+          "Simulation"
         ]
       }
     ]

@@ -2,28 +2,53 @@
   "name": "Fidelity",
   "slug": "Fidelity",
   "dataKey": "fidelity",
-  "updatedAt": "2026-12-20T02:54:41.595Z",
+  "updatedAt": "2026-12-27T03:32:34.901Z",
   "problems": {
     "1. Thirty Days.csv": [],
-    "2. Three Months.csv": [],
-    "3. Six Months.csv": [],
+    "2. Three Months.csv": [
+      {
+        "id": 1,
+        "title": "Minimum Path Sum",
+        "difficulty": "Medium",
+        "frequency": 100,
+        "url": "https://leetcode.com/problems/minimum-path-sum",
+        "topics": [
+          "Array",
+          "Dynamic Programming",
+          "Matrix"
+        ]
+      }
+    ],
+    "3. Six Months.csv": [
+      {
+        "id": 1,
+        "title": "Minimum Path Sum",
+        "difficulty": "Medium",
+        "frequency": 100,
+        "url": "https://leetcode.com/problems/minimum-path-sum",
+        "topics": [
+          "Array",
+          "Dynamic Programming",
+          "Matrix"
+        ]
+      }
+    ],
     "4. More Than Six Months.csv": [
       {
         "id": 1,
-        "title": "Valid Palindrome",
-        "difficulty": "Easy",
+        "title": "Angle Between Hands of a Clock",
+        "difficulty": "Medium",
         "frequency": 100,
-        "url": "https://leetcode.com/problems/valid-palindrome",
+        "url": "https://leetcode.com/problems/angle-between-hands-of-a-clock",
         "topics": [
-          "Two Pointers",
-          "String"
+          "Math"
         ]
       },
       {
         "id": 2,
         "title": "First Unique Character in a String",
         "difficulty": "Easy",
-        "frequency": 100,
+        "frequency": 97,
         "url": "https://leetcode.com/problems/first-unique-character-in-a-string",
         "topics": [
           "Hash Table",
@@ -34,24 +59,25 @@
       },
       {
         "id": 3,
+        "title": "Valid Palindrome",
+        "difficulty": "Easy",
+        "frequency": 92,
+        "url": "https://leetcode.com/problems/valid-palindrome",
+        "topics": [
+          "Two Pointers",
+          "String"
+        ]
+      },
+      {
+        "id": 4,
         "title": "Longest Common Prefix",
         "difficulty": "Easy",
-        "frequency": 100,
+        "frequency": 75,
         "url": "https://leetcode.com/problems/longest-common-prefix",
         "topics": [
           "Array",
           "String",
           "Trie"
-        ]
-      },
-      {
-        "id": 4,
-        "title": "Angle Between Hands of a Clock",
-        "difficulty": "Medium",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/angle-between-hands-of-a-clock",
-        "topics": [
-          "Math"
         ]
       }
     ],
@@ -69,20 +95,31 @@
       },
       {
         "id": 2,
-        "title": "Valid Palindrome",
-        "difficulty": "Easy",
-        "frequency": 68,
-        "url": "https://leetcode.com/problems/valid-palindrome",
+        "title": "Angle Between Hands of a Clock",
+        "difficulty": "Medium",
+        "frequency": 55,
+        "url": "https://leetcode.com/problems/angle-between-hands-of-a-clock",
         "topics": [
-          "Two Pointers",
-          "String"
+          "Math"
         ]
       },
       {
         "id": 3,
+        "title": "Minimum Path Sum",
+        "difficulty": "Medium",
+        "frequency": 54,
+        "url": "https://leetcode.com/problems/minimum-path-sum",
+        "topics": [
+          "Array",
+          "Dynamic Programming",
+          "Matrix"
+        ]
+      },
+      {
+        "id": 4,
         "title": "First Unique Character in a String",
         "difficulty": "Easy",
-        "frequency": 68,
+        "frequency": 53,
         "url": "https://leetcode.com/problems/first-unique-character-in-a-string",
         "topics": [
           "Hash Table",
@@ -92,10 +129,21 @@
         ]
       },
       {
-        "id": 4,
+        "id": 5,
+        "title": "Valid Palindrome",
+        "difficulty": "Easy",
+        "frequency": 50,
+        "url": "https://leetcode.com/problems/valid-palindrome",
+        "topics": [
+          "Two Pointers",
+          "String"
+        ]
+      },
+      {
+        "id": 6,
         "title": "Longest Common Prefix",
         "difficulty": "Easy",
-        "frequency": 68,
+        "frequency": 39,
         "url": "https://leetcode.com/problems/longest-common-prefix",
         "topics": [
           "Array",
@@ -104,13 +152,14 @@
         ]
       },
       {
-        "id": 5,
-        "title": "Angle Between Hands of a Clock",
-        "difficulty": "Medium",
-        "frequency": 68,
-        "url": "https://leetcode.com/problems/angle-between-hands-of-a-clock",
+        "id": 7,
+        "title": "Two Sum",
+        "difficulty": "Easy",
+        "frequency": 28,
+        "url": "https://leetcode.com/problems/two-sum",
         "topics": [
-          "Math"
+          "Array",
+          "Hash Table"
         ]
       }
     ]

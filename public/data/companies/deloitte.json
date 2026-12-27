@@ -2,20 +2,20 @@
   "name": "Deloitte",
   "slug": "Deloitte",
   "dataKey": "deloitte",
-  "updatedAt": "2026-12-20T02:54:41.589Z",
+  "updatedAt": "2026-12-27T03:32:34.890Z",
   "problems": {
     "1. Thirty Days.csv": [],
     "2. Three Months.csv": [
       {
         "id": 1,
-        "title": "Longest Substring Without Repeating Characters",
+        "title": "Merge Intervals",
         "difficulty": "Medium",
         "frequency": 100,
-        "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters",
+        "url": "https://leetcode.com/problems/merge-intervals",
         "topics": [
-          "Hash Table",
-          "String",
-          "Sliding Window"
+          "Array",
+          "Sorting",
+          "Quicksort"
         ]
       }
     ],
@@ -34,39 +34,29 @@
       },
       {
         "id": 2,
-        "title": "Group Anagrams",
+        "title": "Merge Intervals",
         "difficulty": "Medium",
-        "frequency": 87,
-        "url": "https://leetcode.com/problems/group-anagrams",
+        "frequency": 96,
+        "url": "https://leetcode.com/problems/merge-intervals",
         "topics": [
           "Array",
-          "Hash Table",
-          "String",
-          "Sorting"
+          "Sorting",
+          "Quicksort"
         ]
       },
       {
         "id": 3,
-        "title": "Merge k Sorted Lists",
-        "difficulty": "Hard",
-        "frequency": 77,
-        "url": "https://leetcode.com/problems/merge-k-sorted-lists",
+        "title": "Find the Index of the First Occurrence in a String",
+        "difficulty": "Easy",
+        "frequency": 65,
+        "url": "https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string",
         "topics": [
-          "Linked List",
-          "Divide and Conquer",
-          "Heap (Priority Queue)",
-          "Merge Sort",
-          "Tournament Sort"
-        ]
-      },
-      {
-        "id": 4,
-        "title": "Nth Highest Salary",
-        "difficulty": "Medium",
-        "frequency": 77,
-        "url": "https://leetcode.com/problems/nth-highest-salary",
-        "topics": [
-          "Database"
+          "Two Pointers",
+          "String",
+          "String Matching",
+          "Z Algorithm",
+          "Knuth–Morris–Pratt Algorithm",
+          "Boyer–Moore String-Search Algorithm"
         ]
       }
     ],
@@ -89,7 +79,7 @@
         "id": 2,
         "title": "Two Sum",
         "difficulty": "Easy",
-        "frequency": 99,
+        "frequency": 89,
         "url": "https://leetcode.com/problems/two-sum",
         "topics": [
           "Array",
@@ -100,7 +90,7 @@
         "id": 3,
         "title": "Valid Parentheses",
         "difficulty": "Easy",
-        "frequency": 81,
+        "frequency": 75,
         "url": "https://leetcode.com/problems/valid-parentheses",
         "topics": [
           "String",
@@ -110,77 +100,22 @@
       },
       {
         "id": 4,
-        "title": "Second Highest Salary",
+        "title": "Group Anagrams",
         "difficulty": "Medium",
-        "frequency": 81,
-        "url": "https://leetcode.com/problems/second-highest-salary",
+        "frequency": 72,
+        "url": "https://leetcode.com/problems/group-anagrams",
         "topics": [
-          "Database"
+          "Array",
+          "Hash Table",
+          "String",
+          "Sorting"
         ]
       },
       {
         "id": 5,
-        "title": "Longest Palindromic Substring",
-        "difficulty": "Medium",
-        "frequency": 77,
-        "url": "https://leetcode.com/problems/longest-palindromic-substring",
-        "topics": [
-          "Two Pointers",
-          "String",
-          "Dynamic Programming",
-          "Manacher"
-        ]
-      },
-      {
-        "id": 6,
-        "title": "Best Time to Buy and Sell Stock",
-        "difficulty": "Easy",
-        "frequency": 73,
-        "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock",
-        "topics": [
-          "Array",
-          "Dynamic Programming"
-        ]
-      },
-      {
-        "id": 7,
-        "title": "Palindrome Number",
-        "difficulty": "Easy",
-        "frequency": 68,
-        "url": "https://leetcode.com/problems/palindrome-number",
-        "topics": [
-          "Math"
-        ]
-      },
-      {
-        "id": 8,
-        "title": "Longest Common Prefix",
-        "difficulty": "Easy",
-        "frequency": 68,
-        "url": "https://leetcode.com/problems/longest-common-prefix",
-        "topics": [
-          "Array",
-          "String",
-          "Trie"
-        ]
-      },
-      {
-        "id": 9,
-        "title": "Container With Most Water",
-        "difficulty": "Medium",
-        "frequency": 68,
-        "url": "https://leetcode.com/problems/container-with-most-water",
-        "topics": [
-          "Array",
-          "Two Pointers",
-          "Greedy"
-        ]
-      },
-      {
-        "id": 10,
         "title": "Longest Substring Without Repeating Characters",
         "difficulty": "Medium",
-        "frequency": 68,
+        "frequency": 71,
         "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters",
         "topics": [
           "Hash Table",
@@ -189,51 +124,17 @@
         ]
       },
       {
-        "id": 11,
-        "title": "Managers with at Least 5 Direct Reports",
+        "id": 6,
+        "title": "Second Highest Salary",
         "difficulty": "Medium",
-        "frequency": 61,
-        "url": "https://leetcode.com/problems/managers-with-at-least-5-direct-reports",
+        "frequency": 63,
+        "url": "https://leetcode.com/problems/second-highest-salary",
         "topics": [
           "Database"
         ]
       },
       {
-        "id": 12,
-        "title": "Minimum Time to Repair Cars",
-        "difficulty": "Medium",
-        "frequency": 61,
-        "url": "https://leetcode.com/problems/minimum-time-to-repair-cars",
-        "topics": [
-          "Array",
-          "Binary Search"
-        ]
-      },
-      {
-        "id": 13,
-        "title": "Merge Intervals",
-        "difficulty": "Medium",
-        "frequency": 61,
-        "url": "https://leetcode.com/problems/merge-intervals",
-        "topics": [
-          "Array",
-          "Sorting",
-          "Quicksort"
-        ]
-      },
-      {
-        "id": 14,
-        "title": "Remove Duplicates from Sorted Array",
-        "difficulty": "Easy",
-        "frequency": 61,
-        "url": "https://leetcode.com/problems/remove-duplicates-from-sorted-array",
-        "topics": [
-          "Array",
-          "Two Pointers"
-        ]
-      },
-      {
-        "id": 15,
+        "id": 7,
         "title": "First Unique Character in a String",
         "difficulty": "Easy",
         "frequency": 61,
@@ -246,179 +147,80 @@
         ]
       },
       {
-        "id": 16,
-        "title": "3Sum",
+        "id": 8,
+        "title": "Super Ugly Number",
         "difficulty": "Medium",
         "frequency": 61,
-        "url": "https://leetcode.com/problems/3sum",
+        "url": "https://leetcode.com/problems/super-ugly-number",
         "topics": [
           "Array",
-          "Two Pointers",
-          "Sorting"
-        ]
-      },
-      {
-        "id": 17,
-        "title": "Add Binary",
-        "difficulty": "Easy",
-        "frequency": 61,
-        "url": "https://leetcode.com/problems/add-binary",
-        "topics": [
           "Math",
-          "String",
-          "Bit Manipulation",
-          "Simulation"
-        ]
-      },
-      {
-        "id": 18,
-        "title": "Rising Temperature",
-        "difficulty": "Easy",
-        "frequency": 52,
-        "url": "https://leetcode.com/problems/rising-temperature",
-        "topics": [
-          "Database"
-        ]
-      },
-      {
-        "id": 19,
-        "title": "Remove K-Balanced Substrings",
-        "difficulty": "Medium",
-        "frequency": 52,
-        "url": "https://leetcode.com/problems/remove-k-balanced-substrings",
-        "topics": [
-          "String",
-          "Stack",
-          "Simulation"
-        ]
-      },
-      {
-        "id": 20,
-        "title": "Kth Largest Element in an Array",
-        "difficulty": "Medium",
-        "frequency": 52,
-        "url": "https://leetcode.com/problems/kth-largest-element-in-an-array",
-        "topics": [
-          "Array",
-          "Divide and Conquer",
-          "Sorting",
-          "Heap (Priority Queue)",
-          "Quickselect"
-        ]
-      },
-      {
-        "id": 21,
-        "title": "Maximum Subarray",
-        "difficulty": "Medium",
-        "frequency": 52,
-        "url": "https://leetcode.com/problems/maximum-subarray",
-        "topics": [
-          "Array",
-          "Divide and Conquer",
           "Dynamic Programming"
         ]
       },
       {
-        "id": 22,
-        "title": "Roman to Integer",
-        "difficulty": "Easy",
-        "frequency": 52,
-        "url": "https://leetcode.com/problems/roman-to-integer",
-        "topics": [
-          "Hash Table",
-          "Math",
-          "String"
-        ]
-      },
-      {
-        "id": 23,
-        "title": "Split Array Largest Sum",
-        "difficulty": "Hard",
-        "frequency": 52,
-        "url": "https://leetcode.com/problems/split-array-largest-sum",
-        "topics": [
-          "Array",
-          "Binary Search",
-          "Dynamic Programming",
-          "Greedy",
-          "Prefix Sum"
-        ]
-      },
-      {
-        "id": 24,
-        "title": "Group Anagrams",
+        "id": 9,
+        "title": "Remove K Digits",
         "difficulty": "Medium",
-        "frequency": 52,
-        "url": "https://leetcode.com/problems/group-anagrams",
+        "frequency": 61,
+        "url": "https://leetcode.com/problems/remove-k-digits",
         "topics": [
-          "Array",
-          "Hash Table",
           "String",
-          "Sorting"
+          "Stack",
+          "Greedy",
+          "Monotonic Stack"
         ]
       },
       {
-        "id": 25,
-        "title": "Longest Consecutive Sequence",
+        "id": 10,
+        "title": "Longest Palindromic Substring",
         "difficulty": "Medium",
-        "frequency": 52,
-        "url": "https://leetcode.com/problems/longest-consecutive-sequence",
+        "frequency": 60,
+        "url": "https://leetcode.com/problems/longest-palindromic-substring",
         "topics": [
-          "Array",
-          "Hash Table",
-          "Union-Find"
+          "Two Pointers",
+          "String",
+          "Dynamic Programming",
+          "Manacher"
         ]
       },
       {
-        "id": 26,
-        "title": "Customers Who Never Order",
+        "id": 11,
+        "title": "Best Time to Buy and Sell Stock",
         "difficulty": "Easy",
-        "frequency": 52,
-        "url": "https://leetcode.com/problems/customers-who-never-order",
-        "topics": [
-          "Database"
-        ]
-      },
-      {
-        "id": 27,
-        "title": "Rotate Array",
-        "difficulty": "Medium",
-        "frequency": 52,
-        "url": "https://leetcode.com/problems/rotate-array",
+        "frequency": 59,
+        "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock",
         "topics": [
           "Array",
-          "Math",
-          "Two Pointers"
+          "Dynamic Programming"
         ]
       },
       {
-        "id": 28,
-        "title": "Next Permutation",
+        "id": 12,
+        "title": "Minimum Time to Repair Cars",
         "difficulty": "Medium",
-        "frequency": 52,
-        "url": "https://leetcode.com/problems/next-permutation",
+        "frequency": 58,
+        "url": "https://leetcode.com/problems/minimum-time-to-repair-cars",
         "topics": [
           "Array",
-          "Two Pointers"
+          "Binary Search"
         ]
       },
       {
-        "id": 29,
-        "title": "Subarray Sum Equals K",
-        "difficulty": "Medium",
-        "frequency": 52,
-        "url": "https://leetcode.com/problems/subarray-sum-equals-k",
+        "id": 13,
+        "title": "Palindrome Number",
+        "difficulty": "Easy",
+        "frequency": 57,
+        "url": "https://leetcode.com/problems/palindrome-number",
         "topics": [
-          "Array",
-          "Hash Table",
-          "Prefix Sum"
+          "Math"
         ]
       },
       {
-        "id": 30,
+        "id": 14,
         "title": "Shortest Unsorted Continuous Subarray",
         "difficulty": "Medium",
-        "frequency": 52,
+        "frequency": 57,
         "url": "https://leetcode.com/problems/shortest-unsorted-continuous-subarray",
         "topics": [
           "Array",
@@ -430,10 +232,57 @@
         ]
       },
       {
-        "id": 31,
+        "id": 15,
+        "title": "Remove Duplicates from Sorted Array",
+        "difficulty": "Easy",
+        "frequency": 53,
+        "url": "https://leetcode.com/problems/remove-duplicates-from-sorted-array",
+        "topics": [
+          "Array",
+          "Two Pointers"
+        ]
+      },
+      {
+        "id": 16,
+        "title": "Maximum Subarray",
+        "difficulty": "Medium",
+        "frequency": 52,
+        "url": "https://leetcode.com/problems/maximum-subarray",
+        "topics": [
+          "Array",
+          "Divide and Conquer",
+          "Dynamic Programming"
+        ]
+      },
+      {
+        "id": 17,
+        "title": "Subarray Sum Equals K",
+        "difficulty": "Medium",
+        "frequency": 51,
+        "url": "https://leetcode.com/problems/subarray-sum-equals-k",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "Prefix Sum"
+        ]
+      },
+      {
+        "id": 18,
+        "title": "Climbing Stairs",
+        "difficulty": "Easy",
+        "frequency": 51,
+        "url": "https://leetcode.com/problems/climbing-stairs",
+        "topics": [
+          "Math",
+          "Dynamic Programming",
+          "Memoization"
+        ]
+      },
+      {
+        "id": 19,
         "title": "Valid Anagram",
         "difficulty": "Easy",
-        "frequency": 52,
+        "frequency": 48,
         "url": "https://leetcode.com/problems/valid-anagram",
         "topics": [
           "Hash Table",
@@ -442,23 +291,161 @@
         ]
       },
       {
-        "id": 32,
-        "title": "Remove K Digits",
+        "id": 20,
+        "title": "3Sum",
         "difficulty": "Medium",
-        "frequency": 52,
-        "url": "https://leetcode.com/problems/remove-k-digits",
+        "frequency": 47,
+        "url": "https://leetcode.com/problems/3sum",
+        "topics": [
+          "Array",
+          "Two Pointers",
+          "Sorting"
+        ]
+      },
+      {
+        "id": 21,
+        "title": "Rotate Array",
+        "difficulty": "Medium",
+        "frequency": 47,
+        "url": "https://leetcode.com/problems/rotate-array",
+        "topics": [
+          "Array",
+          "Math",
+          "Two Pointers"
+        ]
+      },
+      {
+        "id": 22,
+        "title": "Container With Most Water",
+        "difficulty": "Medium",
+        "frequency": 47,
+        "url": "https://leetcode.com/problems/container-with-most-water",
+        "topics": [
+          "Array",
+          "Two Pointers",
+          "Greedy"
+        ]
+      },
+      {
+        "id": 23,
+        "title": "Check If Word Is Valid After Substitutions",
+        "difficulty": "Medium",
+        "frequency": 47,
+        "url": "https://leetcode.com/problems/check-if-word-is-valid-after-substitutions",
+        "topics": [
+          "String",
+          "Stack"
+        ]
+      },
+      {
+        "id": 24,
+        "title": "Split Array Largest Sum",
+        "difficulty": "Hard",
+        "frequency": 46,
+        "url": "https://leetcode.com/problems/split-array-largest-sum",
+        "topics": [
+          "Array",
+          "Binary Search",
+          "Dynamic Programming",
+          "Greedy",
+          "Prefix Sum"
+        ]
+      },
+      {
+        "id": 25,
+        "title": "Merge Intervals",
+        "difficulty": "Medium",
+        "frequency": 45,
+        "url": "https://leetcode.com/problems/merge-intervals",
+        "topics": [
+          "Array",
+          "Sorting",
+          "Quicksort"
+        ]
+      },
+      {
+        "id": 26,
+        "title": "Valid Palindrome",
+        "difficulty": "Easy",
+        "frequency": 45,
+        "url": "https://leetcode.com/problems/valid-palindrome",
+        "topics": [
+          "Two Pointers",
+          "String"
+        ]
+      },
+      {
+        "id": 27,
+        "title": "Remove K-Balanced Substrings",
+        "difficulty": "Medium",
+        "frequency": 45,
+        "url": "https://leetcode.com/problems/remove-k-balanced-substrings",
         "topics": [
           "String",
           "Stack",
-          "Greedy",
-          "Monotonic Stack"
+          "Simulation"
+        ]
+      },
+      {
+        "id": 28,
+        "title": "Customers Who Never Order",
+        "difficulty": "Easy",
+        "frequency": 44,
+        "url": "https://leetcode.com/problems/customers-who-never-order",
+        "topics": [
+          "Database"
+        ]
+      },
+      {
+        "id": 29,
+        "title": "Longest Consecutive Sequence",
+        "difficulty": "Medium",
+        "frequency": 43,
+        "url": "https://leetcode.com/problems/longest-consecutive-sequence",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "Union-Find"
+        ]
+      },
+      {
+        "id": 30,
+        "title": "Add Binary",
+        "difficulty": "Medium",
+        "frequency": 43,
+        "url": "https://leetcode.com/problems/add-binary",
+        "topics": [
+          "Math",
+          "String",
+          "Bit Manipulation",
+          "Simulation"
+        ]
+      },
+      {
+        "id": 31,
+        "title": "Managers with at Least 5 Direct Reports",
+        "difficulty": "Medium",
+        "frequency": 41,
+        "url": "https://leetcode.com/problems/managers-with-at-least-5-direct-reports",
+        "topics": [
+          "Database"
+        ]
+      },
+      {
+        "id": 32,
+        "title": "Nth Highest Salary",
+        "difficulty": "Medium",
+        "frequency": 40,
+        "url": "https://leetcode.com/problems/nth-highest-salary",
+        "topics": [
+          "Database"
         ]
       },
       {
         "id": 33,
         "title": "Reverse Vowels of a String",
         "difficulty": "Easy",
-        "frequency": 52,
+        "frequency": 40,
         "url": "https://leetcode.com/problems/reverse-vowels-of-a-string",
         "topics": [
           "Two Pointers",
@@ -469,7 +456,7 @@
         "id": 34,
         "title": "Remove All Adjacent Duplicates In String",
         "difficulty": "Easy",
-        "frequency": 52,
+        "frequency": 30,
         "url": "https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string",
         "topics": [
           "String",
@@ -478,34 +465,55 @@
       },
       {
         "id": 35,
-        "title": "Climbing Stairs",
+        "title": "Longest Common Prefix",
         "difficulty": "Easy",
-        "frequency": 52,
-        "url": "https://leetcode.com/problems/climbing-stairs",
+        "frequency": 24,
+        "url": "https://leetcode.com/problems/longest-common-prefix",
         "topics": [
-          "Math",
-          "Dynamic Programming",
-          "Memoization"
+          "Array",
+          "String",
+          "Trie"
         ]
       },
       {
         "id": 36,
-        "title": "Valid Palindrome",
+        "title": "Roman to Integer",
         "difficulty": "Easy",
-        "frequency": 52,
-        "url": "https://leetcode.com/problems/valid-palindrome",
+        "frequency": 18,
+        "url": "https://leetcode.com/problems/roman-to-integer",
         "topics": [
-          "Two Pointers",
+          "Hash Table",
+          "Math",
           "String"
+        ]
+      },
+      {
+        "id": 37,
+        "title": "Rising Temperature",
+        "difficulty": "Easy",
+        "frequency": 12,
+        "url": "https://leetcode.com/problems/rising-temperature",
+        "topics": [
+          "Database"
         ]
       }
     ],
     "5. All.csv": [
       {
         "id": 1,
+        "title": "Change Null Values in a Table to the Previous Value",
+        "difficulty": "Medium",
+        "frequency": 100,
+        "url": "https://leetcode.com/problems/change-null-values-in-a-table-to-the-previous-value",
+        "topics": [
+          "Database"
+        ]
+      },
+      {
+        "id": 2,
         "title": "Merge k Sorted Lists",
         "difficulty": "Hard",
-        "frequency": 100,
+        "frequency": 89,
         "url": "https://leetcode.com/problems/merge-k-sorted-lists",
         "topics": [
           "Linked List",
@@ -516,21 +524,10 @@
         ]
       },
       {
-        "id": 2,
-        "title": "Two Sum",
-        "difficulty": "Easy",
-        "frequency": 96,
-        "url": "https://leetcode.com/problems/two-sum",
-        "topics": [
-          "Array",
-          "Hash Table"
-        ]
-      },
-      {
         "id": 3,
         "title": "Longest Substring Without Repeating Characters",
         "difficulty": "Medium",
-        "frequency": 84,
+        "frequency": 82,
         "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters",
         "topics": [
           "Hash Table",
@@ -540,19 +537,32 @@
       },
       {
         "id": 4,
-        "title": "Change Null Values in a Table to the Previous Value",
-        "difficulty": "Medium",
-        "frequency": 81,
-        "url": "https://leetcode.com/problems/change-null-values-in-a-table-to-the-previous-value",
+        "title": "Two Sum",
+        "difficulty": "Easy",
+        "frequency": 79,
+        "url": "https://leetcode.com/problems/two-sum",
         "topics": [
-          "Database"
+          "Array",
+          "Hash Table"
         ]
       },
       {
         "id": 5,
+        "title": "Merge Intervals",
+        "difficulty": "Medium",
+        "frequency": 71,
+        "url": "https://leetcode.com/problems/merge-intervals",
+        "topics": [
+          "Array",
+          "Sorting",
+          "Quicksort"
+        ]
+      },
+      {
+        "id": 6,
         "title": "Valid Parentheses",
         "difficulty": "Easy",
-        "frequency": 78,
+        "frequency": 66,
         "url": "https://leetcode.com/problems/valid-parentheses",
         "topics": [
           "String",
@@ -561,54 +571,10 @@
         ]
       },
       {
-        "id": 6,
-        "title": "Second Highest Salary",
-        "difficulty": "Medium",
-        "frequency": 78,
-        "url": "https://leetcode.com/problems/second-highest-salary",
-        "topics": [
-          "Database"
-        ]
-      },
-      {
         "id": 7,
-        "title": "Longest Palindromic Substring",
-        "difficulty": "Medium",
-        "frequency": 75,
-        "url": "https://leetcode.com/problems/longest-palindromic-substring",
-        "topics": [
-          "Two Pointers",
-          "String",
-          "Dynamic Programming",
-          "Manacher"
-        ]
-      },
-      {
-        "id": 8,
-        "title": "Palindrome Number",
-        "difficulty": "Easy",
-        "frequency": 71,
-        "url": "https://leetcode.com/problems/palindrome-number",
-        "topics": [
-          "Math"
-        ]
-      },
-      {
-        "id": 9,
-        "title": "Best Time to Buy and Sell Stock",
-        "difficulty": "Easy",
-        "frequency": 71,
-        "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock",
-        "topics": [
-          "Array",
-          "Dynamic Programming"
-        ]
-      },
-      {
-        "id": 10,
         "title": "Group Anagrams",
         "difficulty": "Medium",
-        "frequency": 71,
+        "frequency": 63,
         "url": "https://leetcode.com/problems/group-anagrams",
         "topics": [
           "Array",
@@ -618,79 +584,44 @@
         ]
       },
       {
-        "id": 11,
-        "title": "Longest Common Prefix",
+        "id": 8,
+        "title": "Best Time to Buy and Sell Stock",
         "difficulty": "Easy",
-        "frequency": 65,
-        "url": "https://leetcode.com/problems/longest-common-prefix",
+        "frequency": 62,
+        "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock",
         "topics": [
           "Array",
-          "String",
-          "Trie"
+          "Dynamic Programming"
         ]
       },
       {
-        "id": 12,
-        "title": "Container With Most Water",
-        "difficulty": "Medium",
-        "frequency": 65,
-        "url": "https://leetcode.com/problems/container-with-most-water",
-        "topics": [
-          "Array",
-          "Two Pointers",
-          "Greedy"
-        ]
-      },
-      {
-        "id": 13,
-        "title": "Merge Intervals",
-        "difficulty": "Medium",
-        "frequency": 65,
-        "url": "https://leetcode.com/problems/merge-intervals",
-        "topics": [
-          "Array",
-          "Sorting",
-          "Quicksort"
-        ]
-      },
-      {
-        "id": 14,
-        "title": "Managers with at Least 5 Direct Reports",
-        "difficulty": "Medium",
+        "id": 9,
+        "title": "Subarrays with K Different Integers",
+        "difficulty": "Hard",
         "frequency": 59,
-        "url": "https://leetcode.com/problems/managers-with-at-least-5-direct-reports",
+        "url": "https://leetcode.com/problems/subarrays-with-k-different-integers",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "Sliding Window",
+          "Counting"
+        ]
+      },
+      {
+        "id": 10,
+        "title": "Second Highest Salary",
+        "difficulty": "Medium",
+        "frequency": 55,
+        "url": "https://leetcode.com/problems/second-highest-salary",
         "topics": [
           "Database"
         ]
       },
       {
-        "id": 15,
-        "title": "Minimum Time to Repair Cars",
-        "difficulty": "Medium",
-        "frequency": 59,
-        "url": "https://leetcode.com/problems/minimum-time-to-repair-cars",
-        "topics": [
-          "Array",
-          "Binary Search"
-        ]
-      },
-      {
-        "id": 16,
-        "title": "Maximum Subarray",
-        "difficulty": "Medium",
-        "frequency": 59,
-        "url": "https://leetcode.com/problems/maximum-subarray",
-        "topics": [
-          "Array",
-          "Divide and Conquer",
-          "Dynamic Programming"
-        ]
-      },
-      {
-        "id": 17,
+        "id": 11,
         "title": "First Unique Character in a String",
         "difficulty": "Easy",
-        "frequency": 59,
+        "frequency": 53,
         "url": "https://leetcode.com/problems/first-unique-character-in-a-string",
         "topics": [
           "Hash Table",
@@ -700,56 +631,48 @@
         ]
       },
       {
-        "id": 18,
-        "title": "Nth Highest Salary",
+        "id": 12,
+        "title": "Super Ugly Number",
         "difficulty": "Medium",
-        "frequency": 59,
-        "url": "https://leetcode.com/problems/nth-highest-salary",
-        "topics": [
-          "Database"
-        ]
-      },
-      {
-        "id": 19,
-        "title": "3Sum",
-        "difficulty": "Medium",
-        "frequency": 59,
-        "url": "https://leetcode.com/problems/3sum",
+        "frequency": 53,
+        "url": "https://leetcode.com/problems/super-ugly-number",
         "topics": [
           "Array",
-          "Two Pointers",
-          "Sorting"
-        ]
-      },
-      {
-        "id": 20,
-        "title": "Remove Duplicates from Sorted Array",
-        "difficulty": "Easy",
-        "frequency": 59,
-        "url": "https://leetcode.com/problems/remove-duplicates-from-sorted-array",
-        "topics": [
-          "Array",
-          "Two Pointers"
-        ]
-      },
-      {
-        "id": 21,
-        "title": "Add Binary",
-        "difficulty": "Easy",
-        "frequency": 59,
-        "url": "https://leetcode.com/problems/add-binary",
-        "topics": [
           "Math",
-          "String",
-          "Bit Manipulation",
-          "Simulation"
+          "Dynamic Programming"
         ]
       },
       {
-        "id": 22,
+        "id": 13,
+        "title": "Remove K Digits",
+        "difficulty": "Medium",
+        "frequency": 53,
+        "url": "https://leetcode.com/problems/remove-k-digits",
+        "topics": [
+          "String",
+          "Stack",
+          "Greedy",
+          "Monotonic Stack"
+        ]
+      },
+      {
+        "id": 14,
+        "title": "Longest Palindromic Substring",
+        "difficulty": "Medium",
+        "frequency": 53,
+        "url": "https://leetcode.com/problems/longest-palindromic-substring",
+        "topics": [
+          "Two Pointers",
+          "String",
+          "Dynamic Programming",
+          "Manacher"
+        ]
+      },
+      {
+        "id": 15,
         "title": "Valid Anagram",
         "difficulty": "Easy",
-        "frequency": 59,
+        "frequency": 52,
         "url": "https://leetcode.com/problems/valid-anagram",
         "topics": [
           "Hash Table",
@@ -758,117 +681,43 @@
         ]
       },
       {
-        "id": 23,
-        "title": "Climbing Stairs",
-        "difficulty": "Easy",
-        "frequency": 59,
-        "url": "https://leetcode.com/problems/climbing-stairs",
-        "topics": [
-          "Math",
-          "Dynamic Programming",
-          "Memoization"
-        ]
-      },
-      {
-        "id": 24,
-        "title": "Valid Palindrome",
-        "difficulty": "Easy",
-        "frequency": 59,
-        "url": "https://leetcode.com/problems/valid-palindrome",
-        "topics": [
-          "Two Pointers",
-          "String"
-        ]
-      },
-      {
-        "id": 25,
-        "title": "Rising Temperature",
-        "difficulty": "Easy",
-        "frequency": 50,
-        "url": "https://leetcode.com/problems/rising-temperature",
-        "topics": [
-          "Database"
-        ]
-      },
-      {
-        "id": 26,
-        "title": "Kth Largest Element in an Array",
+        "id": 16,
+        "title": "Minimum Time to Repair Cars",
         "difficulty": "Medium",
         "frequency": 50,
-        "url": "https://leetcode.com/problems/kth-largest-element-in-an-array",
+        "url": "https://leetcode.com/problems/minimum-time-to-repair-cars",
         "topics": [
           "Array",
-          "Divide and Conquer",
-          "Sorting",
-          "Heap (Priority Queue)",
-          "Quickselect"
+          "Binary Search"
         ]
       },
       {
-        "id": 27,
-        "title": "Customers Who Never Order",
-        "difficulty": "Easy",
-        "frequency": 50,
-        "url": "https://leetcode.com/problems/customers-who-never-order",
-        "topics": [
-          "Database"
-        ]
-      },
-      {
-        "id": 28,
-        "title": "Roman to Integer",
-        "difficulty": "Easy",
-        "frequency": 50,
-        "url": "https://leetcode.com/problems/roman-to-integer",
-        "topics": [
-          "Hash Table",
-          "Math",
-          "String"
-        ]
-      },
-      {
-        "id": 29,
-        "title": "Longest Consecutive Sequence",
+        "id": 17,
+        "title": "Asteroid Collision",
         "difficulty": "Medium",
         "frequency": 50,
-        "url": "https://leetcode.com/problems/longest-consecutive-sequence",
+        "url": "https://leetcode.com/problems/asteroid-collision",
         "topics": [
           "Array",
-          "Hash Table",
-          "Union-Find"
-        ]
-      },
-      {
-        "id": 30,
-        "title": "Remove K-Balanced Substrings",
-        "difficulty": "Medium",
-        "frequency": 50,
-        "url": "https://leetcode.com/problems/remove-k-balanced-substrings",
-        "topics": [
-          "String",
           "Stack",
           "Simulation"
         ]
       },
       {
-        "id": 31,
-        "title": "Split Array Largest Sum",
-        "difficulty": "Hard",
+        "id": 18,
+        "title": "Palindrome Number",
+        "difficulty": "Easy",
         "frequency": 50,
-        "url": "https://leetcode.com/problems/split-array-largest-sum",
+        "url": "https://leetcode.com/problems/palindrome-number",
         "topics": [
-          "Array",
-          "Binary Search",
-          "Dynamic Programming",
-          "Greedy",
-          "Prefix Sum"
+          "Math"
         ]
       },
       {
-        "id": 32,
+        "id": 19,
         "title": "Shortest Unsorted Continuous Subarray",
         "difficulty": "Medium",
-        "frequency": 50,
+        "frequency": 49,
         "url": "https://leetcode.com/problems/shortest-unsorted-continuous-subarray",
         "topics": [
           "Array",
@@ -880,46 +729,56 @@
         ]
       },
       {
-        "id": 33,
-        "title": "Rotate Array",
+        "id": 20,
+        "title": "Generate Parentheses",
         "difficulty": "Medium",
-        "frequency": 50,
-        "url": "https://leetcode.com/problems/rotate-array",
+        "frequency": 48,
+        "url": "https://leetcode.com/problems/generate-parentheses",
+        "topics": [
+          "String",
+          "Dynamic Programming",
+          "Backtracking",
+          "Bracket Sequences"
+        ]
+      },
+      {
+        "id": 21,
+        "title": "Nth Highest Salary",
+        "difficulty": "Medium",
+        "frequency": 47,
+        "url": "https://leetcode.com/problems/nth-highest-salary",
+        "topics": [
+          "Database"
+        ]
+      },
+      {
+        "id": 22,
+        "title": "Remove Duplicates from Sorted Array",
+        "difficulty": "Easy",
+        "frequency": 46,
+        "url": "https://leetcode.com/problems/remove-duplicates-from-sorted-array",
         "topics": [
           "Array",
-          "Math",
           "Two Pointers"
         ]
       },
       {
-        "id": 34,
-        "title": "Remove K Digits",
+        "id": 23,
+        "title": "Maximum Subarray",
         "difficulty": "Medium",
-        "frequency": 50,
-        "url": "https://leetcode.com/problems/remove-k-digits",
+        "frequency": 45,
+        "url": "https://leetcode.com/problems/maximum-subarray",
         "topics": [
-          "String",
-          "Stack",
-          "Greedy",
-          "Monotonic Stack"
+          "Array",
+          "Divide and Conquer",
+          "Dynamic Programming"
         ]
       },
       {
-        "id": 35,
-        "title": "Remove All Adjacent Duplicates In String",
-        "difficulty": "Easy",
-        "frequency": 50,
-        "url": "https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string",
-        "topics": [
-          "String",
-          "Stack"
-        ]
-      },
-      {
-        "id": 36,
+        "id": 24,
         "title": "Subarray Sum Equals K",
         "difficulty": "Medium",
-        "frequency": 50,
+        "frequency": 44,
         "url": "https://leetcode.com/problems/subarray-sum-equals-k",
         "topics": [
           "Array",
@@ -928,21 +787,166 @@
         ]
       },
       {
-        "id": 37,
-        "title": "Next Permutation",
+        "id": 25,
+        "title": "Climbing Stairs",
+        "difficulty": "Easy",
+        "frequency": 44,
+        "url": "https://leetcode.com/problems/climbing-stairs",
+        "topics": [
+          "Math",
+          "Dynamic Programming",
+          "Memoization"
+        ]
+      },
+      {
+        "id": 26,
+        "title": "3Sum",
         "difficulty": "Medium",
-        "frequency": 50,
-        "url": "https://leetcode.com/problems/next-permutation",
+        "frequency": 40,
+        "url": "https://leetcode.com/problems/3sum",
         "topics": [
           "Array",
+          "Two Pointers",
+          "Sorting"
+        ]
+      },
+      {
+        "id": 27,
+        "title": "Rotate Array",
+        "difficulty": "Medium",
+        "frequency": 40,
+        "url": "https://leetcode.com/problems/rotate-array",
+        "topics": [
+          "Array",
+          "Math",
           "Two Pointers"
+        ]
+      },
+      {
+        "id": 28,
+        "title": "Container With Most Water",
+        "difficulty": "Medium",
+        "frequency": 40,
+        "url": "https://leetcode.com/problems/container-with-most-water",
+        "topics": [
+          "Array",
+          "Two Pointers",
+          "Greedy"
+        ]
+      },
+      {
+        "id": 29,
+        "title": "Check If Word Is Valid After Substitutions",
+        "difficulty": "Medium",
+        "frequency": 40,
+        "url": "https://leetcode.com/problems/check-if-word-is-valid-after-substitutions",
+        "topics": [
+          "String",
+          "Stack"
+        ]
+      },
+      {
+        "id": 30,
+        "title": "Split Array Largest Sum",
+        "difficulty": "Hard",
+        "frequency": 39,
+        "url": "https://leetcode.com/problems/split-array-largest-sum",
+        "topics": [
+          "Array",
+          "Binary Search",
+          "Dynamic Programming",
+          "Greedy",
+          "Prefix Sum"
+        ]
+      },
+      {
+        "id": 31,
+        "title": "Valid Palindrome",
+        "difficulty": "Easy",
+        "frequency": 38,
+        "url": "https://leetcode.com/problems/valid-palindrome",
+        "topics": [
+          "Two Pointers",
+          "String"
+        ]
+      },
+      {
+        "id": 32,
+        "title": "Remove K-Balanced Substrings",
+        "difficulty": "Medium",
+        "frequency": 38,
+        "url": "https://leetcode.com/problems/remove-k-balanced-substrings",
+        "topics": [
+          "String",
+          "Stack",
+          "Simulation"
+        ]
+      },
+      {
+        "id": 33,
+        "title": "Customers Who Never Order",
+        "difficulty": "Easy",
+        "frequency": 38,
+        "url": "https://leetcode.com/problems/customers-who-never-order",
+        "topics": [
+          "Database"
+        ]
+      },
+      {
+        "id": 34,
+        "title": "Find the Index of the First Occurrence in a String",
+        "difficulty": "Easy",
+        "frequency": 37,
+        "url": "https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string",
+        "topics": [
+          "Two Pointers",
+          "String",
+          "String Matching",
+          "Z Algorithm",
+          "Knuth–Morris–Pratt Algorithm",
+          "Boyer–Moore String-Search Algorithm"
+        ]
+      },
+      {
+        "id": 35,
+        "title": "Longest Consecutive Sequence",
+        "difficulty": "Medium",
+        "frequency": 37,
+        "url": "https://leetcode.com/problems/longest-consecutive-sequence",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "Union-Find"
+        ]
+      },
+      {
+        "id": 36,
+        "title": "Add Binary",
+        "difficulty": "Medium",
+        "frequency": 37,
+        "url": "https://leetcode.com/problems/add-binary",
+        "topics": [
+          "Math",
+          "String",
+          "Bit Manipulation",
+          "Simulation"
+        ]
+      },
+      {
+        "id": 37,
+        "title": "Managers with at Least 5 Direct Reports",
+        "difficulty": "Medium",
+        "frequency": 35,
+        "url": "https://leetcode.com/problems/managers-with-at-least-5-direct-reports",
+        "topics": [
+          "Database"
         ]
       },
       {
         "id": 38,
         "title": "Reverse Vowels of a String",
         "difficulty": "Easy",
-        "frequency": 50,
+        "frequency": 34,
         "url": "https://leetcode.com/problems/reverse-vowels-of-a-string",
         "topics": [
           "Two Pointers",
@@ -951,26 +955,47 @@
       },
       {
         "id": 39,
-        "title": "Super Ugly Number",
-        "difficulty": "Medium",
-        "frequency": 50,
-        "url": "https://leetcode.com/problems/super-ugly-number",
+        "title": "Remove All Adjacent Duplicates In String",
+        "difficulty": "Easy",
+        "frequency": 24,
+        "url": "https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string",
         "topics": [
-          "Array",
-          "Math",
-          "Dynamic Programming"
+          "String",
+          "Stack"
         ]
       },
       {
         "id": 40,
-        "title": "Asteroid Collision",
-        "difficulty": "Medium",
-        "frequency": 50,
-        "url": "https://leetcode.com/problems/asteroid-collision",
+        "title": "Longest Common Prefix",
+        "difficulty": "Easy",
+        "frequency": 19,
+        "url": "https://leetcode.com/problems/longest-common-prefix",
         "topics": [
           "Array",
-          "Stack",
-          "Simulation"
+          "String",
+          "Trie"
+        ]
+      },
+      {
+        "id": 41,
+        "title": "Roman to Integer",
+        "difficulty": "Easy",
+        "frequency": 14,
+        "url": "https://leetcode.com/problems/roman-to-integer",
+        "topics": [
+          "Hash Table",
+          "Math",
+          "String"
+        ]
+      },
+      {
+        "id": 42,
+        "title": "Rising Temperature",
+        "difficulty": "Easy",
+        "frequency": 9,
+        "url": "https://leetcode.com/problems/rising-temperature",
+        "topics": [
+          "Database"
         ]
       }
     ]

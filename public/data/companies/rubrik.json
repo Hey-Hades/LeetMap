@@ -2,7 +2,7 @@
   "name": "Rubrik",
   "slug": "Rubrik",
   "dataKey": "rubrik",
-  "updatedAt": "2026-12-20T02:54:41.700Z",
+  "updatedAt": "2026-12-27T03:32:35.076Z",
   "problems": {
     "1. Thirty Days.csv": [],
     "2. Three Months.csv": [],
@@ -10,32 +10,20 @@
     "4. More Than Six Months.csv": [
       {
         "id": 1,
-        "title": "Maximize Subarray Sum After Removing All Occurrences of One Element",
-        "difficulty": "Hard",
+        "title": "Count Lattice Points Inside a Circle",
+        "difficulty": "Medium",
         "frequency": 100,
-        "url": "https://leetcode.com/problems/maximize-subarray-sum-after-removing-all-occurrences-of-one-element",
+        "url": "https://leetcode.com/problems/count-lattice-points-inside-a-circle",
         "topics": [
           "Array",
           "Hash Table",
-          "Divide and Conquer",
-          "Dynamic Programming",
-          "Segment Tree",
-          "Prefix Sum"
+          "Math",
+          "Geometry",
+          "Enumeration"
         ]
       },
       {
         "id": 2,
-        "title": "Manhattan Distances of All Arrangements of Pieces",
-        "difficulty": "Hard",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/manhattan-distances-of-all-arrangements-of-pieces",
-        "topics": [
-          "Math",
-          "Combinatorics"
-        ]
-      },
-      {
-        "id": 3,
         "title": "Find X Value of Array II",
         "difficulty": "Hard",
         "frequency": 100,
@@ -47,7 +35,7 @@
         ]
       },
       {
-        "id": 4,
+        "id": 3,
         "title": "Find X Value of Array I",
         "difficulty": "Medium",
         "frequency": 100,
@@ -59,24 +47,36 @@
         ]
       },
       {
+        "id": 4,
+        "title": "Manhattan Distances of All Arrangements of Pieces",
+        "difficulty": "Hard",
+        "frequency": 94,
+        "url": "https://leetcode.com/problems/manhattan-distances-of-all-arrangements-of-pieces",
+        "topics": [
+          "Math",
+          "Combinatorics"
+        ]
+      },
+      {
         "id": 5,
-        "title": "Count Lattice Points Inside a Circle",
-        "difficulty": "Medium",
-        "frequency": 91,
-        "url": "https://leetcode.com/problems/count-lattice-points-inside-a-circle",
+        "title": "Maximize Subarray Sum After Removing All Occurrences of One Element",
+        "difficulty": "Hard",
+        "frequency": 94,
+        "url": "https://leetcode.com/problems/maximize-subarray-sum-after-removing-all-occurrences-of-one-element",
         "topics": [
           "Array",
           "Hash Table",
-          "Math",
-          "Geometry",
-          "Enumeration"
+          "Divide and Conquer",
+          "Dynamic Programming",
+          "Segment Tree",
+          "Prefix Sum"
         ]
       },
       {
         "id": 6,
         "title": "LRU Cache",
         "difficulty": "Medium",
-        "frequency": 83,
+        "frequency": 79,
         "url": "https://leetcode.com/problems/lru-cache",
         "topics": [
           "Hash Table",
@@ -87,23 +87,21 @@
       },
       {
         "id": 7,
-        "title": "Snapshot Array",
+        "title": "Web Crawler Multithreaded",
         "difficulty": "Medium",
-        "frequency": 77,
-        "url": "https://leetcode.com/problems/snapshot-array",
+        "frequency": 73,
+        "url": "https://leetcode.com/problems/web-crawler-multithreaded",
         "topics": [
-          "Array",
-          "Hash Table",
-          "Binary Search",
-          "Design",
-          "Persistent Data Structure"
+          "Depth-First Search",
+          "Breadth-First Search",
+          "Concurrency"
         ]
       },
       {
         "id": 8,
         "title": "Minimum Number of Moves to Make Palindrome",
         "difficulty": "Hard",
-        "frequency": 77,
+        "frequency": 70,
         "url": "https://leetcode.com/problems/minimum-number-of-moves-to-make-palindrome",
         "topics": [
           "Two Pointers",
@@ -114,45 +112,25 @@
       },
       {
         "id": 9,
-        "title": "Next Permutation",
+        "title": "Smallest String With Swaps",
         "difficulty": "Medium",
-        "frequency": 70,
-        "url": "https://leetcode.com/problems/next-permutation",
+        "frequency": 68,
+        "url": "https://leetcode.com/problems/smallest-string-with-swaps",
         "topics": [
           "Array",
-          "Two Pointers"
+          "Hash Table",
+          "String",
+          "Depth-First Search",
+          "Breadth-First Search",
+          "Union-Find",
+          "Sorting"
         ]
       },
       {
         "id": 10,
-        "title": "Stamping the Grid",
-        "difficulty": "Hard",
-        "frequency": 70,
-        "url": "https://leetcode.com/problems/stamping-the-grid",
-        "topics": [
-          "Array",
-          "Greedy",
-          "Matrix",
-          "Prefix Sum"
-        ]
-      },
-      {
-        "id": 11,
-        "title": "Web Crawler Multithreaded",
-        "difficulty": "Medium",
-        "frequency": 70,
-        "url": "https://leetcode.com/problems/web-crawler-multithreaded",
-        "topics": [
-          "Depth-First Search",
-          "Breadth-First Search",
-          "Concurrency"
-        ]
-      },
-      {
-        "id": 12,
         "title": "Task Scheduler II",
         "difficulty": "Medium",
-        "frequency": 70,
+        "frequency": 68,
         "url": "https://leetcode.com/problems/task-scheduler-ii",
         "topics": [
           "Array",
@@ -161,10 +139,92 @@
         ]
       },
       {
+        "id": 11,
+        "title": "Paint Fence",
+        "difficulty": "Medium",
+        "frequency": 68,
+        "url": "https://leetcode.com/problems/paint-fence",
+        "topics": [
+          "Dynamic Programming"
+        ]
+      },
+      {
+        "id": 12,
+        "title": "Count Zero Request Servers",
+        "difficulty": "Medium",
+        "frequency": 65,
+        "url": "https://leetcode.com/problems/count-zero-request-servers",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "Sliding Window",
+          "Sorting"
+        ]
+      },
+      {
         "id": 13,
+        "title": "Remove Invalid Parentheses",
+        "difficulty": "Hard",
+        "frequency": 64,
+        "url": "https://leetcode.com/problems/remove-invalid-parentheses",
+        "topics": [
+          "String",
+          "Backtracking",
+          "Breadth-First Search"
+        ]
+      },
+      {
+        "id": 14,
+        "title": "Range Module",
+        "difficulty": "Hard",
+        "frequency": 64,
+        "url": "https://leetcode.com/problems/range-module",
+        "topics": [
+          "Design",
+          "Segment Tree",
+          "Ordered Set"
+        ]
+      },
+      {
+        "id": 15,
+        "title": "Maximum Points After Enemy Battles",
+        "difficulty": "Medium",
+        "frequency": 58,
+        "url": "https://leetcode.com/problems/maximum-points-after-enemy-battles",
+        "topics": [
+          "Array",
+          "Greedy"
+        ]
+      },
+      {
+        "id": 16,
+        "title": "Design Circular Queue",
+        "difficulty": "Medium",
+        "frequency": 58,
+        "url": "https://leetcode.com/problems/design-circular-queue",
+        "topics": [
+          "Array",
+          "Linked List",
+          "Design",
+          "Queue"
+        ]
+      },
+      {
+        "id": 17,
+        "title": "Next Permutation",
+        "difficulty": "Medium",
+        "frequency": 54,
+        "url": "https://leetcode.com/problems/next-permutation",
+        "topics": [
+          "Array",
+          "Two Pointers"
+        ]
+      },
+      {
+        "id": 18,
         "title": "Task Scheduler",
         "difficulty": "Medium",
-        "frequency": 60,
+        "frequency": 53,
         "url": "https://leetcode.com/problems/task-scheduler",
         "topics": [
           "Array",
@@ -176,33 +236,24 @@
         ]
       },
       {
-        "id": 14,
-        "title": "Maximum Points After Enemy Battles",
+        "id": 19,
+        "title": "Snapshot Array",
         "difficulty": "Medium",
-        "frequency": 60,
-        "url": "https://leetcode.com/problems/maximum-points-after-enemy-battles",
+        "frequency": 52,
+        "url": "https://leetcode.com/problems/snapshot-array",
         "topics": [
           "Array",
-          "Greedy"
+          "Hash Table",
+          "Binary Search",
+          "Design",
+          "Persistent Data Structure"
         ]
       },
       {
-        "id": 15,
-        "title": "Remove Invalid Parentheses",
-        "difficulty": "Hard",
-        "frequency": 60,
-        "url": "https://leetcode.com/problems/remove-invalid-parentheses",
-        "topics": [
-          "String",
-          "Backtracking",
-          "Breadth-First Search"
-        ]
-      },
-      {
-        "id": 16,
+        "id": 20,
         "title": "Web Crawler",
         "difficulty": "Medium",
-        "frequency": 60,
+        "frequency": 36,
         "url": "https://leetcode.com/problems/web-crawler",
         "topics": [
           "String",
@@ -212,10 +263,10 @@
         ]
       },
       {
-        "id": 17,
+        "id": 21,
         "title": "Design Memory Allocator",
         "difficulty": "Medium",
-        "frequency": 60,
+        "frequency": 33,
         "url": "https://leetcode.com/problems/design-memory-allocator",
         "topics": [
           "Array",
@@ -225,23 +276,10 @@
         ]
       },
       {
-        "id": 18,
-        "title": "Design Circular Queue",
-        "difficulty": "Medium",
-        "frequency": 60,
-        "url": "https://leetcode.com/problems/design-circular-queue",
-        "topics": [
-          "Array",
-          "Linked List",
-          "Design",
-          "Queue"
-        ]
-      },
-      {
-        "id": 19,
+        "id": 22,
         "title": "Special Binary String",
         "difficulty": "Hard",
-        "frequency": 60,
+        "frequency": 31,
         "url": "https://leetcode.com/problems/special-binary-string",
         "topics": [
           "String",
@@ -250,75 +288,50 @@
         ]
       },
       {
-        "id": 20,
-        "title": "3Sum",
-        "difficulty": "Medium",
-        "frequency": 60,
-        "url": "https://leetcode.com/problems/3sum",
-        "topics": [
-          "Array",
-          "Two Pointers",
-          "Sorting"
-        ]
-      },
-      {
-        "id": 21,
-        "title": "Range Module",
-        "difficulty": "Hard",
-        "frequency": 60,
-        "url": "https://leetcode.com/problems/range-module",
-        "topics": [
-          "Design",
-          "Segment Tree",
-          "Ordered Set"
-        ]
-      },
-      {
-        "id": 22,
-        "title": "Count Zero Request Servers",
-        "difficulty": "Medium",
-        "frequency": 60,
-        "url": "https://leetcode.com/problems/count-zero-request-servers",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "Sliding Window",
-          "Sorting"
-        ]
-      },
-      {
         "id": 23,
-        "title": "Paint Fence",
-        "difficulty": "Medium",
-        "frequency": 60,
-        "url": "https://leetcode.com/problems/paint-fence",
-        "topics": [
-          "Dynamic Programming"
-        ]
-      },
-      {
-        "id": 24,
-        "title": "Smallest String With Swaps",
-        "difficulty": "Medium",
-        "frequency": 60,
-        "url": "https://leetcode.com/problems/smallest-string-with-swaps",
+        "title": "Stamping the Grid",
+        "difficulty": "Hard",
+        "frequency": 27,
+        "url": "https://leetcode.com/problems/stamping-the-grid",
         "topics": [
           "Array",
-          "Hash Table",
-          "String",
-          "Depth-First Search",
-          "Breadth-First Search",
-          "Union-Find",
-          "Sorting"
+          "Greedy",
+          "Matrix",
+          "Prefix Sum"
         ]
       }
     ],
     "5. All.csv": [
       {
         "id": 1,
+        "title": "Count Lattice Points Inside a Circle",
+        "difficulty": "Medium",
+        "frequency": 100,
+        "url": "https://leetcode.com/problems/count-lattice-points-inside-a-circle",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "Math",
+          "Geometry",
+          "Enumeration"
+        ]
+      },
+      {
+        "id": 2,
+        "title": "Manhattan Distances of All Arrangements of Pieces",
+        "difficulty": "Hard",
+        "frequency": 99,
+        "url": "https://leetcode.com/problems/manhattan-distances-of-all-arrangements-of-pieces",
+        "topics": [
+          "Math",
+          "Combinatorics"
+        ]
+      },
+      {
+        "id": 3,
         "title": "Maximize Subarray Sum After Removing All Occurrences of One Element",
         "difficulty": "Hard",
-        "frequency": 100,
+        "frequency": 99,
         "url": "https://leetcode.com/problems/maximize-subarray-sum-after-removing-all-occurrences-of-one-element",
         "topics": [
           "Array",
@@ -330,35 +343,20 @@
         ]
       },
       {
-        "id": 2,
-        "title": "Manhattan Distances of All Arrangements of Pieces",
-        "difficulty": "Hard",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/manhattan-distances-of-all-arrangements-of-pieces",
-        "topics": [
-          "Math",
-          "Combinatorics"
-        ]
-      },
-      {
-        "id": 3,
-        "title": "Count Lattice Points Inside a Circle",
-        "difficulty": "Medium",
-        "frequency": 96,
-        "url": "https://leetcode.com/problems/count-lattice-points-inside-a-circle",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "Math",
-          "Geometry",
-          "Enumeration"
-        ]
-      },
-      {
         "id": 4,
+        "title": "Alice and Bob Playing Flower Game",
+        "difficulty": "Medium",
+        "frequency": 93,
+        "url": "https://leetcode.com/problems/alice-and-bob-playing-flower-game",
+        "topics": [
+          "Math"
+        ]
+      },
+      {
+        "id": 5,
         "title": "Stamping the Grid",
         "difficulty": "Hard",
-        "frequency": 89,
+        "frequency": 93,
         "url": "https://leetcode.com/problems/stamping-the-grid",
         "topics": [
           "Array",
@@ -368,44 +366,10 @@
         ]
       },
       {
-        "id": 5,
-        "title": "Find X Value of Array II",
-        "difficulty": "Hard",
-        "frequency": 89,
-        "url": "https://leetcode.com/problems/find-x-value-of-array-ii",
-        "topics": [
-          "Array",
-          "Math",
-          "Segment Tree"
-        ]
-      },
-      {
         "id": 6,
-        "title": "Find X Value of Array I",
-        "difficulty": "Medium",
-        "frequency": 87,
-        "url": "https://leetcode.com/problems/find-x-value-of-array-i",
-        "topics": [
-          "Array",
-          "Math",
-          "Dynamic Programming"
-        ]
-      },
-      {
-        "id": 7,
-        "title": "Alice and Bob Playing Flower Game",
-        "difficulty": "Medium",
-        "frequency": 84,
-        "url": "https://leetcode.com/problems/alice-and-bob-playing-flower-game",
-        "topics": [
-          "Math"
-        ]
-      },
-      {
-        "id": 8,
         "title": "Distribute Candies Among Children I",
         "difficulty": "Easy",
-        "frequency": 82,
+        "frequency": 92,
         "url": "https://leetcode.com/problems/distribute-candies-among-children-i",
         "topics": [
           "Math",
@@ -414,10 +378,10 @@
         ]
       },
       {
-        "id": 9,
+        "id": 7,
         "title": "Distribute Candies Among Children II",
         "difficulty": "Medium",
-        "frequency": 82,
+        "frequency": 92,
         "url": "https://leetcode.com/problems/distribute-candies-among-children-ii",
         "topics": [
           "Math",
@@ -426,10 +390,10 @@
         ]
       },
       {
-        "id": 10,
+        "id": 8,
         "title": "Distribute Candies Among Children III",
         "difficulty": "Hard",
-        "frequency": 82,
+        "frequency": 92,
         "url": "https://leetcode.com/problems/distribute-candies-among-children-iii",
         "topics": [
           "Math",
@@ -437,10 +401,10 @@
         ]
       },
       {
-        "id": 11,
+        "id": 9,
         "title": "Candy Crush",
         "difficulty": "Medium",
-        "frequency": 82,
+        "frequency": 92,
         "url": "https://leetcode.com/problems/candy-crush",
         "topics": [
           "Array",
@@ -450,10 +414,10 @@
         ]
       },
       {
-        "id": 12,
+        "id": 10,
         "title": "Find the Sum of Subsequence Powers",
         "difficulty": "Hard",
-        "frequency": 82,
+        "frequency": 92,
         "url": "https://leetcode.com/problems/find-the-sum-of-subsequence-powers",
         "topics": [
           "Array",
@@ -462,10 +426,10 @@
         ]
       },
       {
-        "id": 13,
+        "id": 11,
         "title": "Existence of a Substring in a String and Its Reverse",
         "difficulty": "Easy",
-        "frequency": 82,
+        "frequency": 92,
         "url": "https://leetcode.com/problems/existence-of-a-substring-in-a-string-and-its-reverse",
         "topics": [
           "Hash Table",
@@ -473,10 +437,10 @@
         ]
       },
       {
-        "id": 14,
+        "id": 12,
         "title": "Random Pick with Weight",
         "difficulty": "Medium",
-        "frequency": 82,
+        "frequency": 92,
         "url": "https://leetcode.com/problems/random-pick-with-weight",
         "topics": [
           "Array",
@@ -487,174 +451,34 @@
         ]
       },
       {
+        "id": 13,
+        "title": "Find X Value of Array II",
+        "difficulty": "Hard",
+        "frequency": 75,
+        "url": "https://leetcode.com/problems/find-x-value-of-array-ii",
+        "topics": [
+          "Array",
+          "Math",
+          "Segment Tree"
+        ]
+      },
+      {
+        "id": 14,
+        "title": "Find X Value of Array I",
+        "difficulty": "Medium",
+        "frequency": 70,
+        "url": "https://leetcode.com/problems/find-x-value-of-array-i",
+        "topics": [
+          "Array",
+          "Math",
+          "Dynamic Programming"
+        ]
+      },
+      {
         "id": 15,
-        "title": "LRU Cache",
-        "difficulty": "Medium",
-        "frequency": 71,
-        "url": "https://leetcode.com/problems/lru-cache",
-        "topics": [
-          "Hash Table",
-          "Linked List",
-          "Design",
-          "Doubly-Linked List"
-        ]
-      },
-      {
-        "id": 16,
-        "title": "Snapshot Array",
-        "difficulty": "Medium",
-        "frequency": 66,
-        "url": "https://leetcode.com/problems/snapshot-array",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "Binary Search",
-          "Design",
-          "Persistent Data Structure"
-        ]
-      },
-      {
-        "id": 17,
-        "title": "Minimum Number of Moves to Make Palindrome",
-        "difficulty": "Hard",
-        "frequency": 66,
-        "url": "https://leetcode.com/problems/minimum-number-of-moves-to-make-palindrome",
-        "topics": [
-          "Two Pointers",
-          "String",
-          "Greedy",
-          "Binary Indexed Tree"
-        ]
-      },
-      {
-        "id": 18,
-        "title": "Next Permutation",
-        "difficulty": "Medium",
-        "frequency": 59,
-        "url": "https://leetcode.com/problems/next-permutation",
-        "topics": [
-          "Array",
-          "Two Pointers"
-        ]
-      },
-      {
-        "id": 19,
-        "title": "Web Crawler Multithreaded",
-        "difficulty": "Medium",
-        "frequency": 59,
-        "url": "https://leetcode.com/problems/web-crawler-multithreaded",
-        "topics": [
-          "Depth-First Search",
-          "Breadth-First Search",
-          "Concurrency"
-        ]
-      },
-      {
-        "id": 20,
-        "title": "Task Scheduler II",
-        "difficulty": "Medium",
-        "frequency": 59,
-        "url": "https://leetcode.com/problems/task-scheduler-ii",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "Simulation"
-        ]
-      },
-      {
-        "id": 21,
-        "title": "Task Scheduler",
-        "difficulty": "Medium",
-        "frequency": 50,
-        "url": "https://leetcode.com/problems/task-scheduler",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "Greedy",
-          "Sorting",
-          "Heap (Priority Queue)",
-          "Counting"
-        ]
-      },
-      {
-        "id": 22,
-        "title": "Maximum Points After Enemy Battles",
-        "difficulty": "Medium",
-        "frequency": 50,
-        "url": "https://leetcode.com/problems/maximum-points-after-enemy-battles",
-        "topics": [
-          "Array",
-          "Greedy"
-        ]
-      },
-      {
-        "id": 23,
-        "title": "Remove Invalid Parentheses",
-        "difficulty": "Hard",
-        "frequency": 50,
-        "url": "https://leetcode.com/problems/remove-invalid-parentheses",
-        "topics": [
-          "String",
-          "Backtracking",
-          "Breadth-First Search"
-        ]
-      },
-      {
-        "id": 24,
-        "title": "Web Crawler",
-        "difficulty": "Medium",
-        "frequency": 50,
-        "url": "https://leetcode.com/problems/web-crawler",
-        "topics": [
-          "String",
-          "Depth-First Search",
-          "Breadth-First Search",
-          "Interactive"
-        ]
-      },
-      {
-        "id": 25,
-        "title": "Design Memory Allocator",
-        "difficulty": "Medium",
-        "frequency": 50,
-        "url": "https://leetcode.com/problems/design-memory-allocator",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "Design",
-          "Simulation"
-        ]
-      },
-      {
-        "id": 26,
-        "title": "Design Circular Queue",
-        "difficulty": "Medium",
-        "frequency": 50,
-        "url": "https://leetcode.com/problems/design-circular-queue",
-        "topics": [
-          "Array",
-          "Linked List",
-          "Design",
-          "Queue"
-        ]
-      },
-      {
-        "id": 27,
-        "title": "Special Binary String",
-        "difficulty": "Hard",
-        "frequency": 50,
-        "url": "https://leetcode.com/problems/special-binary-string",
-        "topics": [
-          "String",
-          "Divide and Conquer",
-          "Sorting"
-        ]
-      },
-      {
-        "id": 28,
         "title": "Count Zero Request Servers",
         "difficulty": "Medium",
-        "frequency": 50,
+        "frequency": 57,
         "url": "https://leetcode.com/problems/count-zero-request-servers",
         "topics": [
           "Array",
@@ -664,20 +488,60 @@
         ]
       },
       {
-        "id": 29,
-        "title": "Paint Fence",
-        "difficulty": "Medium",
-        "frequency": 50,
-        "url": "https://leetcode.com/problems/paint-fence",
+        "id": 16,
+        "title": "Remove Invalid Parentheses",
+        "difficulty": "Hard",
+        "frequency": 57,
+        "url": "https://leetcode.com/problems/remove-invalid-parentheses",
         "topics": [
-          "Dynamic Programming"
+          "String",
+          "Backtracking",
+          "Breadth-First Search"
         ]
       },
       {
-        "id": 30,
+        "id": 17,
+        "title": "LRU Cache",
+        "difficulty": "Medium",
+        "frequency": 52,
+        "url": "https://leetcode.com/problems/lru-cache",
+        "topics": [
+          "Hash Table",
+          "Linked List",
+          "Design",
+          "Doubly-Linked List"
+        ]
+      },
+      {
+        "id": 18,
+        "title": "Web Crawler Multithreaded",
+        "difficulty": "Medium",
+        "frequency": 47,
+        "url": "https://leetcode.com/problems/web-crawler-multithreaded",
+        "topics": [
+          "Depth-First Search",
+          "Breadth-First Search",
+          "Concurrency"
+        ]
+      },
+      {
+        "id": 19,
+        "title": "Minimum Number of Moves to Make Palindrome",
+        "difficulty": "Hard",
+        "frequency": 45,
+        "url": "https://leetcode.com/problems/minimum-number-of-moves-to-make-palindrome",
+        "topics": [
+          "Two Pointers",
+          "String",
+          "Greedy",
+          "Binary Indexed Tree"
+        ]
+      },
+      {
+        "id": 20,
         "title": "Smallest String With Swaps",
         "difficulty": "Medium",
-        "frequency": 50,
+        "frequency": 43,
         "url": "https://leetcode.com/problems/smallest-string-with-swaps",
         "topics": [
           "Array",
@@ -690,27 +554,149 @@
         ]
       },
       {
-        "id": 31,
-        "title": "3Sum",
+        "id": 21,
+        "title": "Task Scheduler II",
         "difficulty": "Medium",
-        "frequency": 50,
-        "url": "https://leetcode.com/problems/3sum",
+        "frequency": 43,
+        "url": "https://leetcode.com/problems/task-scheduler-ii",
         "topics": [
           "Array",
-          "Two Pointers",
-          "Sorting"
+          "Hash Table",
+          "Simulation"
         ]
       },
       {
-        "id": 32,
+        "id": 22,
+        "title": "Paint Fence",
+        "difficulty": "Medium",
+        "frequency": 43,
+        "url": "https://leetcode.com/problems/paint-fence",
+        "topics": [
+          "Dynamic Programming"
+        ]
+      },
+      {
+        "id": 23,
         "title": "Range Module",
         "difficulty": "Hard",
-        "frequency": 50,
+        "frequency": 40,
         "url": "https://leetcode.com/problems/range-module",
         "topics": [
           "Design",
           "Segment Tree",
           "Ordered Set"
+        ]
+      },
+      {
+        "id": 24,
+        "title": "Building H2O",
+        "difficulty": "Medium",
+        "frequency": 39,
+        "url": "https://leetcode.com/problems/building-h2o",
+        "topics": [
+          "Concurrency"
+        ]
+      },
+      {
+        "id": 25,
+        "title": "Maximum Points After Enemy Battles",
+        "difficulty": "Medium",
+        "frequency": 35,
+        "url": "https://leetcode.com/problems/maximum-points-after-enemy-battles",
+        "topics": [
+          "Array",
+          "Greedy"
+        ]
+      },
+      {
+        "id": 26,
+        "title": "Design Circular Queue",
+        "difficulty": "Medium",
+        "frequency": 35,
+        "url": "https://leetcode.com/problems/design-circular-queue",
+        "topics": [
+          "Array",
+          "Linked List",
+          "Design",
+          "Queue"
+        ]
+      },
+      {
+        "id": 27,
+        "title": "Next Permutation",
+        "difficulty": "Medium",
+        "frequency": 32,
+        "url": "https://leetcode.com/problems/next-permutation",
+        "topics": [
+          "Array",
+          "Two Pointers"
+        ]
+      },
+      {
+        "id": 28,
+        "title": "Task Scheduler",
+        "difficulty": "Medium",
+        "frequency": 31,
+        "url": "https://leetcode.com/problems/task-scheduler",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "Greedy",
+          "Sorting",
+          "Heap (Priority Queue)",
+          "Counting"
+        ]
+      },
+      {
+        "id": 29,
+        "title": "Snapshot Array",
+        "difficulty": "Medium",
+        "frequency": 30,
+        "url": "https://leetcode.com/problems/snapshot-array",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "Binary Search",
+          "Design",
+          "Persistent Data Structure"
+        ]
+      },
+      {
+        "id": 30,
+        "title": "Web Crawler",
+        "difficulty": "Medium",
+        "frequency": 18,
+        "url": "https://leetcode.com/problems/web-crawler",
+        "topics": [
+          "String",
+          "Depth-First Search",
+          "Breadth-First Search",
+          "Interactive"
+        ]
+      },
+      {
+        "id": 31,
+        "title": "Design Memory Allocator",
+        "difficulty": "Medium",
+        "frequency": 16,
+        "url": "https://leetcode.com/problems/design-memory-allocator",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "Design",
+          "Simulation"
+        ]
+      },
+      {
+        "id": 32,
+        "title": "Special Binary String",
+        "difficulty": "Hard",
+        "frequency": 15,
+        "url": "https://leetcode.com/problems/special-binary-string",
+        "topics": [
+          "String",
+          "Divide and Conquer",
+          "Sorting"
         ]
       }
     ]

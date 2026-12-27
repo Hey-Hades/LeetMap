@@ -2,10 +2,38 @@
   "name": "Revolut",
   "slug": "Revolut",
   "dataKey": "revolut",
-  "updatedAt": "2026-12-20T02:54:41.698Z",
+  "updatedAt": "2026-12-27T03:32:35.072Z",
   "problems": {
     "1. Thirty Days.csv": [],
-    "2. Three Months.csv": [],
+    "2. Three Months.csv": [
+      {
+        "id": 1,
+        "title": "Design HashSet",
+        "difficulty": "Easy",
+        "frequency": 100,
+        "url": "https://leetcode.com/problems/design-hashset",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "Linked List",
+          "Design",
+          "Hash Function"
+        ]
+      },
+      {
+        "id": 2,
+        "title": "Subarray Product Less Than K",
+        "difficulty": "Medium",
+        "frequency": 82,
+        "url": "https://leetcode.com/problems/subarray-product-less-than-k",
+        "topics": [
+          "Array",
+          "Binary Search",
+          "Sliding Window",
+          "Prefix Sum"
+        ]
+      }
+    ],
     "3. Six Months.csv": [
       {
         "id": 1,
@@ -22,6 +50,20 @@
       },
       {
         "id": 2,
+        "title": "Design HashSet",
+        "difficulty": "Easy",
+        "frequency": 94,
+        "url": "https://leetcode.com/problems/design-hashset",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "Linked List",
+          "Design",
+          "Hash Function"
+        ]
+      },
+      {
+        "id": 3,
         "title": "Subarray Product Less Than K",
         "difficulty": "Medium",
         "frequency": 91,
@@ -51,7 +93,7 @@
         "id": 2,
         "title": "Perfect Squares",
         "difficulty": "Medium",
-        "frequency": 94,
+        "frequency": 100,
         "url": "https://leetcode.com/problems/perfect-squares",
         "topics": [
           "Math",
@@ -65,7 +107,7 @@
         "id": 3,
         "title": "Reverse Linked List II",
         "difficulty": "Medium",
-        "frequency": 89,
+        "frequency": 91,
         "url": "https://leetcode.com/problems/reverse-linked-list-ii",
         "topics": [
           "Linked List"
@@ -75,7 +117,7 @@
         "id": 4,
         "title": "Binary Tree Paths",
         "difficulty": "Easy",
-        "frequency": 89,
+        "frequency": 84,
         "url": "https://leetcode.com/problems/binary-tree-paths",
         "topics": [
           "String",
@@ -89,7 +131,7 @@
         "id": 5,
         "title": "Find All Anagrams in a String",
         "difficulty": "Medium",
-        "frequency": 78,
+        "frequency": 80,
         "url": "https://leetcode.com/problems/find-all-anagrams-in-a-string",
         "topics": [
           "Hash Table",
@@ -101,7 +143,7 @@
         "id": 6,
         "title": "Restaurant Growth",
         "difficulty": "Medium",
-        "frequency": 78,
+        "frequency": 75,
         "url": "https://leetcode.com/problems/restaurant-growth",
         "topics": [
           "Database"
@@ -111,7 +153,7 @@
         "id": 7,
         "title": "Missing Number",
         "difficulty": "Easy",
-        "frequency": 69,
+        "frequency": 70,
         "url": "https://leetcode.com/problems/missing-number",
         "topics": [
           "Array",
@@ -121,27 +163,27 @@
           "Bit Manipulation",
           "Sorting"
         ]
-      },
-      {
-        "id": 8,
-        "title": "Simple Bank System",
-        "difficulty": "Medium",
-        "frequency": 69,
-        "url": "https://leetcode.com/problems/simple-bank-system",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "Design",
-          "Simulation"
-        ]
       }
     ],
     "5. All.csv": [
       {
         "id": 1,
+        "title": "Longest Increasing Subsequence",
+        "difficulty": "Medium",
+        "frequency": 100,
+        "url": "https://leetcode.com/problems/longest-increasing-subsequence",
+        "topics": [
+          "Array",
+          "Binary Search",
+          "Dynamic Programming",
+          "Longest Increasing Subsequence"
+        ]
+      },
+      {
+        "id": 2,
         "title": "Longest Common Prefix",
         "difficulty": "Easy",
-        "frequency": 100,
+        "frequency": 93,
         "url": "https://leetcode.com/problems/longest-common-prefix",
         "topics": [
           "Array",
@@ -150,7 +192,7 @@
         ]
       },
       {
-        "id": 2,
+        "id": 3,
         "title": "Perfect Squares",
         "difficulty": "Medium",
         "frequency": 93,
@@ -164,20 +206,47 @@
         ]
       },
       {
-        "id": 3,
+        "id": 4,
+        "title": "Design HashSet",
+        "difficulty": "Easy",
+        "frequency": 88,
+        "url": "https://leetcode.com/problems/design-hashset",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "Linked List",
+          "Design",
+          "Hash Function"
+        ]
+      },
+      {
+        "id": 5,
+        "title": "Subarray Product Less Than K",
+        "difficulty": "Medium",
+        "frequency": 85,
+        "url": "https://leetcode.com/problems/subarray-product-less-than-k",
+        "topics": [
+          "Array",
+          "Binary Search",
+          "Sliding Window",
+          "Prefix Sum"
+        ]
+      },
+      {
+        "id": 6,
         "title": "Reverse Linked List II",
         "difficulty": "Medium",
-        "frequency": 89,
+        "frequency": 84,
         "url": "https://leetcode.com/problems/reverse-linked-list-ii",
         "topics": [
           "Linked List"
         ]
       },
       {
-        "id": 4,
+        "id": 7,
         "title": "Binary Tree Paths",
         "difficulty": "Easy",
-        "frequency": 89,
+        "frequency": 78,
         "url": "https://leetcode.com/problems/binary-tree-paths",
         "topics": [
           "String",
@@ -188,23 +257,10 @@
         ]
       },
       {
-        "id": 5,
-        "title": "Longest Increasing Subsequence",
-        "difficulty": "Medium",
-        "frequency": 84,
-        "url": "https://leetcode.com/problems/longest-increasing-subsequence",
-        "topics": [
-          "Array",
-          "Binary Search",
-          "Dynamic Programming",
-          "Longest Increasing Subsequence"
-        ]
-      },
-      {
-        "id": 6,
+        "id": 8,
         "title": "Find All Anagrams in a String",
         "difficulty": "Medium",
-        "frequency": 77,
+        "frequency": 74,
         "url": "https://leetcode.com/problems/find-all-anagrams-in-a-string",
         "topics": [
           "Hash Table",
@@ -213,33 +269,20 @@
         ]
       },
       {
-        "id": 7,
+        "id": 9,
         "title": "Restaurant Growth",
         "difficulty": "Medium",
-        "frequency": 77,
+        "frequency": 68,
         "url": "https://leetcode.com/problems/restaurant-growth",
         "topics": [
           "Database"
         ]
       },
       {
-        "id": 8,
-        "title": "Subarray Product Less Than K",
-        "difficulty": "Medium",
-        "frequency": 77,
-        "url": "https://leetcode.com/problems/subarray-product-less-than-k",
-        "topics": [
-          "Array",
-          "Binary Search",
-          "Sliding Window",
-          "Prefix Sum"
-        ]
-      },
-      {
-        "id": 9,
+        "id": 10,
         "title": "Missing Number",
         "difficulty": "Easy",
-        "frequency": 68,
+        "frequency": 63,
         "url": "https://leetcode.com/problems/missing-number",
         "topics": [
           "Array",
@@ -248,19 +291,6 @@
           "Binary Search",
           "Bit Manipulation",
           "Sorting"
-        ]
-      },
-      {
-        "id": 10,
-        "title": "Simple Bank System",
-        "difficulty": "Medium",
-        "frequency": 68,
-        "url": "https://leetcode.com/problems/simple-bank-system",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "Design",
-          "Simulation"
         ]
       }
     ]

@@ -2,7 +2,7 @@
   "name": "Robinhood",
   "slug": "Robinhood",
   "dataKey": "robinhood",
-  "updatedAt": "2026-12-20T02:54:41.699Z",
+  "updatedAt": "2026-12-27T03:32:35.074Z",
   "problems": {
     "1. Thirty Days.csv": [],
     "2. Three Months.csv": [],
@@ -59,7 +59,7 @@
         "id": 2,
         "title": "Text Justification",
         "difficulty": "Hard",
-        "frequency": 87,
+        "frequency": 90,
         "url": "https://leetcode.com/problems/text-justification",
         "topics": [
           "Array",
@@ -71,7 +71,7 @@
         "id": 3,
         "title": "Minesweeper",
         "difficulty": "Medium",
-        "frequency": 76,
+        "frequency": 80,
         "url": "https://leetcode.com/problems/minesweeper",
         "topics": [
           "Array",
@@ -82,9 +82,34 @@
       },
       {
         "id": 4,
+        "title": "Employee Importance",
+        "difficulty": "Medium",
+        "frequency": 74,
+        "url": "https://leetcode.com/problems/employee-importance",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "Tree",
+          "Depth-First Search",
+          "Breadth-First Search"
+        ]
+      },
+      {
+        "id": 5,
+        "title": "Best Time to Buy and Sell Stock",
+        "difficulty": "Easy",
+        "frequency": 63,
+        "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock",
+        "topics": [
+          "Array",
+          "Dynamic Programming"
+        ]
+      },
+      {
+        "id": 6,
         "title": "Top K Frequent Elements",
         "difficulty": "Medium",
-        "frequency": 76,
+        "frequency": 60,
         "url": "https://leetcode.com/problems/top-k-frequent-elements",
         "topics": [
           "Array",
@@ -98,47 +123,121 @@
         ]
       },
       {
-        "id": 5,
+        "id": 7,
         "title": "Defanging an IP Address",
         "difficulty": "Easy",
-        "frequency": 68,
+        "frequency": 31,
         "url": "https://leetcode.com/problems/defanging-an-ip-address",
         "topics": [
           "String"
-        ]
-      },
-      {
-        "id": 6,
-        "title": "Employee Importance",
-        "difficulty": "Medium",
-        "frequency": 68,
-        "url": "https://leetcode.com/problems/employee-importance",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "Tree",
-          "Depth-First Search",
-          "Breadth-First Search"
-        ]
-      },
-      {
-        "id": 7,
-        "title": "Best Time to Buy and Sell Stock",
-        "difficulty": "Easy",
-        "frequency": 68,
-        "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock",
-        "topics": [
-          "Array",
-          "Dynamic Programming"
         ]
       }
     ],
     "5. All.csv": [
       {
         "id": 1,
-        "title": "Top K Frequent Words",
+        "title": "Ways to Split Array Into Three Subarrays",
         "difficulty": "Medium",
         "frequency": 100,
+        "url": "https://leetcode.com/problems/ways-to-split-array-into-three-subarrays",
+        "topics": [
+          "Array",
+          "Two Pointers",
+          "Binary Search",
+          "Prefix Sum"
+        ]
+      },
+      {
+        "id": 2,
+        "title": "Restore the Array From Adjacent Pairs",
+        "difficulty": "Medium",
+        "frequency": 100,
+        "url": "https://leetcode.com/problems/restore-the-array-from-adjacent-pairs",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "Depth-First Search"
+        ]
+      },
+      {
+        "id": 3,
+        "title": "Brightest Position on Street",
+        "difficulty": "Medium",
+        "frequency": 99,
+        "url": "https://leetcode.com/problems/brightest-position-on-street",
+        "topics": [
+          "Array",
+          "Sorting",
+          "Prefix Sum",
+          "Ordered Set"
+        ]
+      },
+      {
+        "id": 4,
+        "title": "Count Good Meals",
+        "difficulty": "Medium",
+        "frequency": 99,
+        "url": "https://leetcode.com/problems/count-good-meals",
+        "topics": [
+          "Array",
+          "Hash Table"
+        ]
+      },
+      {
+        "id": 5,
+        "title": "Number of Orders in the Backlog",
+        "difficulty": "Medium",
+        "frequency": 99,
+        "url": "https://leetcode.com/problems/number-of-orders-in-the-backlog",
+        "topics": [
+          "Array",
+          "Heap (Priority Queue)",
+          "Simulation"
+        ]
+      },
+      {
+        "id": 6,
+        "title": "Check if There is a Valid Path in a Grid",
+        "difficulty": "Medium",
+        "frequency": 99,
+        "url": "https://leetcode.com/problems/check-if-there-is-a-valid-path-in-a-grid",
+        "topics": [
+          "Array",
+          "Depth-First Search",
+          "Breadth-First Search",
+          "Union-Find",
+          "Matrix"
+        ]
+      },
+      {
+        "id": 7,
+        "title": "Capital Gain/Loss",
+        "difficulty": "Medium",
+        "frequency": 99,
+        "url": "https://leetcode.com/problems/capital-gainloss",
+        "topics": [
+          "Database"
+        ]
+      },
+      {
+        "id": 8,
+        "title": "Count the Number of Consistent Strings",
+        "difficulty": "Easy",
+        "frequency": 99,
+        "url": "https://leetcode.com/problems/count-the-number-of-consistent-strings",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "String",
+          "Bit Manipulation",
+          "Counting"
+        ]
+      },
+      {
+        "id": 9,
+        "title": "Top K Frequent Words",
+        "difficulty": "Medium",
+        "frequency": 86,
         "url": "https://leetcode.com/problems/top-k-frequent-words",
         "topics": [
           "Array",
@@ -152,109 +251,10 @@
         ]
       },
       {
-        "id": 2,
-        "title": "Ways to Split Array Into Three Subarrays",
-        "difficulty": "Medium",
-        "frequency": 95,
-        "url": "https://leetcode.com/problems/ways-to-split-array-into-three-subarrays",
-        "topics": [
-          "Array",
-          "Two Pointers",
-          "Binary Search",
-          "Prefix Sum"
-        ]
-      },
-      {
-        "id": 3,
-        "title": "Restore the Array From Adjacent Pairs",
-        "difficulty": "Medium",
-        "frequency": 95,
-        "url": "https://leetcode.com/problems/restore-the-array-from-adjacent-pairs",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "Depth-First Search"
-        ]
-      },
-      {
-        "id": 4,
-        "title": "Brightest Position on Street",
-        "difficulty": "Medium",
-        "frequency": 93,
-        "url": "https://leetcode.com/problems/brightest-position-on-street",
-        "topics": [
-          "Array",
-          "Sorting",
-          "Prefix Sum",
-          "Ordered Set"
-        ]
-      },
-      {
-        "id": 5,
-        "title": "Count Good Meals",
-        "difficulty": "Medium",
-        "frequency": 93,
-        "url": "https://leetcode.com/problems/count-good-meals",
-        "topics": [
-          "Array",
-          "Hash Table"
-        ]
-      },
-      {
-        "id": 6,
-        "title": "Number of Orders in the Backlog",
-        "difficulty": "Medium",
-        "frequency": 93,
-        "url": "https://leetcode.com/problems/number-of-orders-in-the-backlog",
-        "topics": [
-          "Array",
-          "Heap (Priority Queue)",
-          "Simulation"
-        ]
-      },
-      {
-        "id": 7,
-        "title": "Check if There is a Valid Path in a Grid",
-        "difficulty": "Medium",
-        "frequency": 93,
-        "url": "https://leetcode.com/problems/check-if-there-is-a-valid-path-in-a-grid",
-        "topics": [
-          "Array",
-          "Depth-First Search",
-          "Breadth-First Search",
-          "Union-Find",
-          "Matrix"
-        ]
-      },
-      {
-        "id": 8,
-        "title": "Capital Gain/Loss",
-        "difficulty": "Medium",
-        "frequency": 93,
-        "url": "https://leetcode.com/problems/capital-gainloss",
-        "topics": [
-          "Database"
-        ]
-      },
-      {
-        "id": 9,
-        "title": "Count the Number of Consistent Strings",
-        "difficulty": "Easy",
-        "frequency": 93,
-        "url": "https://leetcode.com/problems/count-the-number-of-consistent-strings",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "String",
-          "Bit Manipulation",
-          "Counting"
-        ]
-      },
-      {
         "id": 10,
         "title": "Text Justification",
         "difficulty": "Hard",
-        "frequency": 90,
+        "frequency": 71,
         "url": "https://leetcode.com/problems/text-justification",
         "topics": [
           "Array",
@@ -266,7 +266,7 @@
         "id": 11,
         "title": "Minesweeper",
         "difficulty": "Medium",
-        "frequency": 77,
+        "frequency": 60,
         "url": "https://leetcode.com/problems/minesweeper",
         "topics": [
           "Array",
@@ -279,7 +279,7 @@
         "id": 12,
         "title": "Top K Frequent Elements",
         "difficulty": "Medium",
-        "frequency": 77,
+        "frequency": 59,
         "url": "https://leetcode.com/problems/top-k-frequent-elements",
         "topics": [
           "Array",
@@ -296,7 +296,7 @@
         "id": 13,
         "title": "Employee Importance",
         "difficulty": "Medium",
-        "frequency": 70,
+        "frequency": 55,
         "url": "https://leetcode.com/problems/employee-importance",
         "topics": [
           "Array",
@@ -310,7 +310,7 @@
         "id": 14,
         "title": "Best Time to Buy and Sell Stock",
         "difficulty": "Easy",
-        "frequency": 60,
+        "frequency": 43,
         "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock",
         "topics": [
           "Array",
@@ -321,7 +321,7 @@
         "id": 15,
         "title": "Defanging an IP Address",
         "difficulty": "Easy",
-        "frequency": 60,
+        "frequency": 15,
         "url": "https://leetcode.com/problems/defanging-an-ip-address",
         "topics": [
           "String"

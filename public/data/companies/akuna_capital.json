@@ -2,7 +2,7 @@
   "name": "Akuna Capital",
   "slug": "Akuna Capital",
   "dataKey": "akuna_capital",
-  "updatedAt": "2026-12-20T02:54:41.513Z",
+  "updatedAt": "2026-12-27T03:32:34.771Z",
   "problems": {
     "1. Thirty Days.csv": [
       {
@@ -24,23 +24,9 @@
     "2. Three Months.csv": [
       {
         "id": 1,
-        "title": "Maximum Star Sum of a Graph",
-        "difficulty": "Medium",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/maximum-star-sum-of-a-graph",
-        "topics": [
-          "Array",
-          "Greedy",
-          "Graph Theory",
-          "Sorting",
-          "Heap (Priority Queue)"
-        ]
-      },
-      {
-        "id": 2,
         "title": "Minimize Malware Spread",
         "difficulty": "Hard",
-        "frequency": 90,
+        "frequency": 100,
         "url": "https://leetcode.com/problems/minimize-malware-spread",
         "topics": [
           "Array",
@@ -49,6 +35,18 @@
           "Breadth-First Search",
           "Union-Find",
           "Graph Theory"
+        ]
+      },
+      {
+        "id": 2,
+        "title": "Sort Array by Increasing Frequency",
+        "difficulty": "Easy",
+        "frequency": 99,
+        "url": "https://leetcode.com/problems/sort-array-by-increasing-frequency",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "Sorting"
         ]
       }
     ],
@@ -71,7 +69,7 @@
         "id": 2,
         "title": "Minimize Malware Spread",
         "difficulty": "Hard",
-        "frequency": 100,
+        "frequency": 93,
         "url": "https://leetcode.com/problems/minimize-malware-spread",
         "topics": [
           "Array",
@@ -80,6 +78,18 @@
           "Breadth-First Search",
           "Union-Find",
           "Graph Theory"
+        ]
+      },
+      {
+        "id": 3,
+        "title": "Sort Array by Increasing Frequency",
+        "difficulty": "Easy",
+        "frequency": 92,
+        "url": "https://leetcode.com/problems/sort-array-by-increasing-frequency",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "Sorting"
         ]
       }
     ],
@@ -102,7 +112,7 @@
         "id": 2,
         "title": "Critical Connections in a Network",
         "difficulty": "Hard",
-        "frequency": 89,
+        "frequency": 70,
         "url": "https://leetcode.com/problems/critical-connections-in-a-network",
         "topics": [
           "Depth-First Search",
@@ -115,6 +125,86 @@
     "5. All.csv": [
       {
         "id": 1,
+        "title": "Map Sum Pairs",
+        "difficulty": "Medium",
+        "frequency": 100,
+        "url": "https://leetcode.com/problems/map-sum-pairs",
+        "topics": [
+          "Hash Table",
+          "String",
+          "Design",
+          "Trie"
+        ]
+      },
+      {
+        "id": 2,
+        "title": "Delete and Earn",
+        "difficulty": "Medium",
+        "frequency": 100,
+        "url": "https://leetcode.com/problems/delete-and-earn",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "Dynamic Programming"
+        ]
+      },
+      {
+        "id": 3,
+        "title": "Cherry Pickup",
+        "difficulty": "Hard",
+        "frequency": 100,
+        "url": "https://leetcode.com/problems/cherry-pickup",
+        "topics": [
+          "Array",
+          "Dynamic Programming",
+          "Matrix"
+        ]
+      },
+      {
+        "id": 4,
+        "title": "Network Delay Time",
+        "difficulty": "Medium",
+        "frequency": 100,
+        "url": "https://leetcode.com/problems/network-delay-time",
+        "topics": [
+          "Depth-First Search",
+          "Breadth-First Search",
+          "Graph Theory",
+          "Heap (Priority Queue)",
+          "Shortest Path",
+          "Dijkstra's Algorithm"
+        ]
+      },
+      {
+        "id": 5,
+        "title": "Create Sorted Array through Instructions",
+        "difficulty": "Hard",
+        "frequency": 100,
+        "url": "https://leetcode.com/problems/create-sorted-array-through-instructions",
+        "topics": [
+          "Array",
+          "Binary Search",
+          "Divide and Conquer",
+          "Binary Indexed Tree",
+          "Segment Tree",
+          "Merge Sort",
+          "Ordered Set"
+        ]
+      },
+      {
+        "id": 6,
+        "title": "Minimum Initial Energy to Finish Tasks",
+        "difficulty": "Hard",
+        "frequency": 100,
+        "url": "https://leetcode.com/problems/minimum-initial-energy-to-finish-tasks",
+        "topics": [
+          "Array",
+          "Greedy",
+          "Sorting"
+        ]
+      },
+      {
+        "id": 7,
         "title": "Can Make Palindrome from Substring",
         "difficulty": "Medium",
         "frequency": 100,
@@ -128,90 +218,10 @@
         ]
       },
       {
-        "id": 2,
-        "title": "Map Sum Pairs",
-        "difficulty": "Medium",
-        "frequency": 97,
-        "url": "https://leetcode.com/problems/map-sum-pairs",
-        "topics": [
-          "Hash Table",
-          "String",
-          "Design",
-          "Trie"
-        ]
-      },
-      {
-        "id": 3,
-        "title": "Delete and Earn",
-        "difficulty": "Medium",
-        "frequency": 97,
-        "url": "https://leetcode.com/problems/delete-and-earn",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "Dynamic Programming"
-        ]
-      },
-      {
-        "id": 4,
-        "title": "Cherry Pickup",
-        "difficulty": "Hard",
-        "frequency": 97,
-        "url": "https://leetcode.com/problems/cherry-pickup",
-        "topics": [
-          "Array",
-          "Dynamic Programming",
-          "Matrix"
-        ]
-      },
-      {
-        "id": 5,
-        "title": "Network Delay Time",
-        "difficulty": "Medium",
-        "frequency": 97,
-        "url": "https://leetcode.com/problems/network-delay-time",
-        "topics": [
-          "Depth-First Search",
-          "Breadth-First Search",
-          "Graph Theory",
-          "Heap (Priority Queue)",
-          "Shortest Path",
-          "Dijkstra's Algorithm"
-        ]
-      },
-      {
-        "id": 6,
-        "title": "Create Sorted Array through Instructions",
-        "difficulty": "Hard",
-        "frequency": 97,
-        "url": "https://leetcode.com/problems/create-sorted-array-through-instructions",
-        "topics": [
-          "Array",
-          "Binary Search",
-          "Divide and Conquer",
-          "Binary Indexed Tree",
-          "Segment Tree",
-          "Merge Sort",
-          "Ordered Set"
-        ]
-      },
-      {
-        "id": 7,
-        "title": "Minimum Initial Energy to Finish Tasks",
-        "difficulty": "Hard",
-        "frequency": 97,
-        "url": "https://leetcode.com/problems/minimum-initial-energy-to-finish-tasks",
-        "topics": [
-          "Array",
-          "Greedy",
-          "Sorting"
-        ]
-      },
-      {
         "id": 8,
         "title": "Constrained Subsequence Sum",
         "difficulty": "Hard",
-        "frequency": 97,
+        "frequency": 100,
         "url": "https://leetcode.com/problems/constrained-subsequence-sum",
         "topics": [
           "Array",
@@ -226,7 +236,7 @@
         "id": 9,
         "title": "Dice Roll Simulation",
         "difficulty": "Hard",
-        "frequency": 97,
+        "frequency": 100,
         "url": "https://leetcode.com/problems/dice-roll-simulation",
         "topics": [
           "Array",
@@ -237,7 +247,7 @@
         "id": 10,
         "title": "Number of Different Subsequences GCDs",
         "difficulty": "Hard",
-        "frequency": 97,
+        "frequency": 100,
         "url": "https://leetcode.com/problems/number-of-different-subsequences-gcds",
         "topics": [
           "Array",
@@ -252,7 +262,7 @@
         "id": 11,
         "title": "Number of Operations to Make Network Connected",
         "difficulty": "Medium",
-        "frequency": 97,
+        "frequency": 100,
         "url": "https://leetcode.com/problems/number-of-operations-to-make-network-connected",
         "topics": [
           "Depth-First Search",
@@ -265,7 +275,7 @@
         "id": 12,
         "title": "Minimum Number of Taps to Open to Water a Garden",
         "difficulty": "Hard",
-        "frequency": 97,
+        "frequency": 100,
         "url": "https://leetcode.com/problems/minimum-number-of-taps-to-open-to-water-a-garden",
         "topics": [
           "Array",
@@ -277,7 +287,7 @@
         "id": 13,
         "title": "Reduce Array Size to The Half",
         "difficulty": "Medium",
-        "frequency": 97,
+        "frequency": 100,
         "url": "https://leetcode.com/problems/reduce-array-size-to-the-half",
         "topics": [
           "Array",
@@ -291,7 +301,7 @@
         "id": 14,
         "title": "Increasing Decreasing String",
         "difficulty": "Easy",
-        "frequency": 97,
+        "frequency": 100,
         "url": "https://leetcode.com/problems/increasing-decreasing-string",
         "topics": [
           "Hash Table",
@@ -303,7 +313,7 @@
         "id": 15,
         "title": "Maximum Star Sum of a Graph",
         "difficulty": "Medium",
-        "frequency": 90,
+        "frequency": 76,
         "url": "https://leetcode.com/problems/maximum-star-sum-of-a-graph",
         "topics": [
           "Array",
@@ -317,7 +327,7 @@
         "id": 16,
         "title": "Minimize Malware Spread",
         "difficulty": "Hard",
-        "frequency": 72,
+        "frequency": 61,
         "url": "https://leetcode.com/problems/minimize-malware-spread",
         "topics": [
           "Array",
@@ -330,26 +340,38 @@
       },
       {
         "id": 17,
-        "title": "Critical Connections in a Network",
-        "difficulty": "Hard",
-        "frequency": 62,
-        "url": "https://leetcode.com/problems/critical-connections-in-a-network",
+        "title": "Sort Array by Increasing Frequency",
+        "difficulty": "Easy",
+        "frequency": 60,
+        "url": "https://leetcode.com/problems/sort-array-by-increasing-frequency",
         "topics": [
-          "Depth-First Search",
-          "Graph Theory",
-          "Biconnected Component",
-          "Bridge (Graph)"
+          "Array",
+          "Hash Table",
+          "Sorting"
         ]
       },
       {
         "id": 18,
         "title": "Shortest and Lexicographically Smallest Beautiful String",
         "difficulty": "Medium",
-        "frequency": 62,
+        "frequency": 48,
         "url": "https://leetcode.com/problems/shortest-and-lexicographically-smallest-beautiful-string",
         "topics": [
           "String",
           "Sliding Window"
+        ]
+      },
+      {
+        "id": 19,
+        "title": "Critical Connections in a Network",
+        "difficulty": "Hard",
+        "frequency": 21,
+        "url": "https://leetcode.com/problems/critical-connections-in-a-network",
+        "topics": [
+          "Depth-First Search",
+          "Graph Theory",
+          "Biconnected Component",
+          "Bridge (Graph)"
         ]
       }
     ]

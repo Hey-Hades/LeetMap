@@ -2,108 +2,61 @@
   "name": "jio",
   "slug": "jio",
   "dataKey": "jio",
-  "updatedAt": "2026-12-20T02:54:41.735Z",
+  "updatedAt": "2026-12-27T03:32:35.153Z",
   "problems": {
     "1. Thirty Days.csv": [],
     "2. Three Months.csv": [],
-    "3. Six Months.csv": [],
+    "3. Six Months.csv": [
+      {
+        "id": 1,
+        "title": "Subarray Product Less Than K",
+        "difficulty": "Medium",
+        "frequency": 100,
+        "url": "https://leetcode.com/problems/subarray-product-less-than-k",
+        "topics": [
+          "Array",
+          "Binary Search",
+          "Sliding Window",
+          "Prefix Sum"
+        ]
+      }
+    ],
     "4. More Than Six Months.csv": [
       {
         "id": 1,
-        "title": "Maximize the Number of Target Nodes After Connecting Trees I",
-        "difficulty": "Medium",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/maximize-the-number-of-target-nodes-after-connecting-trees-i",
-        "topics": [
-          "Tree",
-          "Depth-First Search",
-          "Breadth-First Search"
-        ]
-      },
-      {
-        "id": 2,
-        "title": "Maximize the Number of Target Nodes After Connecting Trees II",
-        "difficulty": "Hard",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/maximize-the-number-of-target-nodes-after-connecting-trees-ii",
-        "topics": [
-          "Tree",
-          "Depth-First Search",
-          "Breadth-First Search"
-        ]
-      },
-      {
-        "id": 3,
         "title": "Reverse Linked List",
         "difficulty": "Easy",
-        "frequency": 65,
+        "frequency": 100,
         "url": "https://leetcode.com/problems/reverse-linked-list",
         "topics": [
           "Linked List",
           "Recursion"
-        ]
-      },
-      {
-        "id": 4,
-        "title": "Group Anagrams",
-        "difficulty": "Medium",
-        "frequency": 65,
-        "url": "https://leetcode.com/problems/group-anagrams",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "String",
-          "Sorting"
         ]
       }
     ],
     "5. All.csv": [
       {
         "id": 1,
-        "title": "Maximize the Number of Target Nodes After Connecting Trees I",
+        "title": "Subarray Product Less Than K",
         "difficulty": "Medium",
         "frequency": 100,
-        "url": "https://leetcode.com/problems/maximize-the-number-of-target-nodes-after-connecting-trees-i",
+        "url": "https://leetcode.com/problems/subarray-product-less-than-k",
         "topics": [
-          "Tree",
-          "Depth-First Search",
-          "Breadth-First Search"
+          "Array",
+          "Binary Search",
+          "Sliding Window",
+          "Prefix Sum"
         ]
       },
       {
         "id": 2,
-        "title": "Maximize the Number of Target Nodes After Connecting Trees II",
-        "difficulty": "Hard",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/maximize-the-number-of-target-nodes-after-connecting-trees-ii",
-        "topics": [
-          "Tree",
-          "Depth-First Search",
-          "Breadth-First Search"
-        ]
-      },
-      {
-        "id": 3,
         "title": "Reverse Linked List",
         "difficulty": "Easy",
-        "frequency": 65,
+        "frequency": 78,
         "url": "https://leetcode.com/problems/reverse-linked-list",
         "topics": [
           "Linked List",
           "Recursion"
-        ]
-      },
-      {
-        "id": 4,
-        "title": "Group Anagrams",
-        "difficulty": "Medium",
-        "frequency": 65,
-        "url": "https://leetcode.com/problems/group-anagrams",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "String",
-          "Sorting"
         ]
       }
     ]

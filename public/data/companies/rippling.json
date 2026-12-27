@@ -2,68 +2,20 @@
   "name": "Rippling",
   "slug": "Rippling",
   "dataKey": "rippling",
-  "updatedAt": "2026-12-20T02:54:41.699Z",
+  "updatedAt": "2026-12-27T03:32:35.073Z",
   "problems": {
     "1. Thirty Days.csv": [],
     "2. Three Months.csv": [
       {
         "id": 1,
-        "title": "Median of Two Sorted Arrays",
-        "difficulty": "Hard",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/median-of-two-sorted-arrays",
-        "topics": [
-          "Array",
-          "Binary Search",
-          "Divide and Conquer"
-        ]
-      },
-      {
-        "id": 2,
-        "title": "Count Pairs of Connectable Servers in a Weighted Tree Network",
-        "difficulty": "Medium",
-        "frequency": 95,
-        "url": "https://leetcode.com/problems/count-pairs-of-connectable-servers-in-a-weighted-tree-network",
-        "topics": [
-          "Array",
-          "Tree",
-          "Depth-First Search"
-        ]
-      },
-      {
-        "id": 3,
         "title": "Maximum Nesting Depth of the Parentheses",
         "difficulty": "Easy",
-        "frequency": 88,
+        "frequency": 100,
         "url": "https://leetcode.com/problems/maximum-nesting-depth-of-the-parentheses",
         "topics": [
           "String",
           "Stack",
           "Bracket Sequences"
-        ]
-      },
-      {
-        "id": 4,
-        "title": "Using a Robot to Print the Lexicographically Smallest String",
-        "difficulty": "Medium",
-        "frequency": 78,
-        "url": "https://leetcode.com/problems/using-a-robot-to-print-the-lexicographically-smallest-string",
-        "topics": [
-          "Hash Table",
-          "String",
-          "Stack",
-          "Greedy"
-        ]
-      },
-      {
-        "id": 5,
-        "title": "Longest Substring Of All Vowels in Order",
-        "difficulty": "Medium",
-        "frequency": 78,
-        "url": "https://leetcode.com/problems/longest-substring-of-all-vowels-in-order",
-        "topics": [
-          "String",
-          "Sliding Window"
         ]
       }
     ],
@@ -82,9 +34,21 @@
       },
       {
         "id": 2,
+        "title": "Maximum Nesting Depth of the Parentheses",
+        "difficulty": "Easy",
+        "frequency": 91,
+        "url": "https://leetcode.com/problems/maximum-nesting-depth-of-the-parentheses",
+        "topics": [
+          "String",
+          "Stack",
+          "Bracket Sequences"
+        ]
+      },
+      {
+        "id": 3,
         "title": "Count Pairs of Connectable Servers in a Weighted Tree Network",
         "difficulty": "Medium",
-        "frequency": 82,
+        "frequency": 88,
         "url": "https://leetcode.com/problems/count-pairs-of-connectable-servers-in-a-weighted-tree-network",
         "topics": [
           "Array",
@@ -93,10 +57,10 @@
         ]
       },
       {
-        "id": 3,
+        "id": 4,
         "title": "Beautiful Arrangement",
         "difficulty": "Medium",
-        "frequency": 76,
+        "frequency": 81,
         "url": "https://leetcode.com/problems/beautiful-arrangement",
         "topics": [
           "Array",
@@ -107,59 +71,10 @@
         ]
       },
       {
-        "id": 4,
-        "title": "Maximum Nesting Depth of the Parentheses",
-        "difficulty": "Easy",
-        "frequency": 76,
-        "url": "https://leetcode.com/problems/maximum-nesting-depth-of-the-parentheses",
-        "topics": [
-          "String",
-          "Stack",
-          "Bracket Sequences"
-        ]
-      },
-      {
         "id": 5,
-        "title": "Using a Robot to Print the Lexicographically Smallest String",
-        "difficulty": "Medium",
-        "frequency": 67,
-        "url": "https://leetcode.com/problems/using-a-robot-to-print-the-lexicographically-smallest-string",
-        "topics": [
-          "Hash Table",
-          "String",
-          "Stack",
-          "Greedy"
-        ]
-      },
-      {
-        "id": 6,
-        "title": "Design Ride Sharing System",
-        "difficulty": "Medium",
-        "frequency": 67,
-        "url": "https://leetcode.com/problems/design-ride-sharing-system",
-        "topics": [
-          "Hash Table",
-          "Design",
-          "Queue",
-          "Data Stream"
-        ]
-      },
-      {
-        "id": 7,
-        "title": "Longest Substring Of All Vowels in Order",
-        "difficulty": "Medium",
-        "frequency": 67,
-        "url": "https://leetcode.com/problems/longest-substring-of-all-vowels-in-order",
-        "topics": [
-          "String",
-          "Sliding Window"
-        ]
-      },
-      {
-        "id": 8,
         "title": "Number of Islands",
         "difficulty": "Medium",
-        "frequency": 67,
+        "frequency": 72,
         "url": "https://leetcode.com/problems/number-of-islands",
         "topics": [
           "Array",
@@ -167,6 +82,30 @@
           "Breadth-First Search",
           "Union-Find",
           "Matrix"
+        ]
+      },
+      {
+        "id": 6,
+        "title": "Longest Substring Of All Vowels in Order",
+        "difficulty": "Medium",
+        "frequency": 71,
+        "url": "https://leetcode.com/problems/longest-substring-of-all-vowels-in-order",
+        "topics": [
+          "String",
+          "Sliding Window"
+        ]
+      },
+      {
+        "id": 7,
+        "title": "Using a Robot to Print the Lexicographically Smallest String",
+        "difficulty": "Medium",
+        "frequency": 71,
+        "url": "https://leetcode.com/problems/using-a-robot-to-print-the-lexicographically-smallest-string",
+        "topics": [
+          "Hash Table",
+          "String",
+          "Stack",
+          "Greedy"
         ]
       }
     ],
@@ -185,23 +124,9 @@
       },
       {
         "id": 2,
-        "title": "Design Spreadsheet",
-        "difficulty": "Medium",
-        "frequency": 82,
-        "url": "https://leetcode.com/problems/design-spreadsheet",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "String",
-          "Design",
-          "Matrix"
-        ]
-      },
-      {
-        "id": 3,
         "title": "Merge k Sorted Lists",
         "difficulty": "Hard",
-        "frequency": 77,
+        "frequency": 79,
         "url": "https://leetcode.com/problems/merge-k-sorted-lists",
         "topics": [
           "Linked List",
@@ -212,26 +137,24 @@
         ]
       },
       {
-        "id": 4,
-        "title": "Design Excel Sum Formula",
-        "difficulty": "Hard",
-        "frequency": 72,
-        "url": "https://leetcode.com/problems/design-excel-sum-formula",
+        "id": 3,
+        "title": "Design Spreadsheet",
+        "difficulty": "Medium",
+        "frequency": 77,
+        "url": "https://leetcode.com/problems/design-spreadsheet",
         "topics": [
           "Array",
           "Hash Table",
           "String",
-          "Graph Theory",
           "Design",
-          "Topological Sort",
           "Matrix"
         ]
       },
       {
-        "id": 5,
+        "id": 4,
         "title": "Merge Two Sorted Lists",
         "difficulty": "Easy",
-        "frequency": 68,
+        "frequency": 71,
         "url": "https://leetcode.com/problems/merge-two-sorted-lists",
         "topics": [
           "Linked List",
@@ -239,54 +162,10 @@
         ]
       },
       {
-        "id": 6,
-        "title": "Number of Visible People in a Queue",
-        "difficulty": "Hard",
-        "frequency": 64,
-        "url": "https://leetcode.com/problems/number-of-visible-people-in-a-queue",
-        "topics": [
-          "Array",
-          "Stack",
-          "Monotonic Stack"
-        ]
-      },
-      {
-        "id": 7,
-        "title": "Evaluate Division",
-        "difficulty": "Medium",
-        "frequency": 58,
-        "url": "https://leetcode.com/problems/evaluate-division",
-        "topics": [
-          "Array",
-          "String",
-          "Depth-First Search",
-          "Breadth-First Search",
-          "Union-Find",
-          "Graph Theory",
-          "Shortest Path",
-          "Bellman–Ford Algorithm",
-          "Floyd–Warshall Algorithm"
-        ]
-      },
-      {
-        "id": 8,
-        "title": "Maximize Amount After Two Days of Conversions",
-        "difficulty": "Medium",
-        "frequency": 58,
-        "url": "https://leetcode.com/problems/maximize-amount-after-two-days-of-conversions",
-        "topics": [
-          "Array",
-          "String",
-          "Depth-First Search",
-          "Breadth-First Search",
-          "Graph Theory"
-        ]
-      },
-      {
-        "id": 9,
+        "id": 5,
         "title": "Maximum Xor Product",
         "difficulty": "Medium",
-        "frequency": 58,
+        "frequency": 55,
         "url": "https://leetcode.com/problems/maximum-xor-product",
         "topics": [
           "Math",
@@ -295,27 +174,23 @@
         ]
       },
       {
-        "id": 10,
-        "title": "Accounts Merge",
+        "id": 6,
+        "title": "Longest Substring Without Repeating Characters",
         "difficulty": "Medium",
-        "frequency": 50,
-        "url": "https://leetcode.com/problems/accounts-merge",
+        "frequency": 52,
+        "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters",
         "topics": [
-          "Array",
           "Hash Table",
           "String",
-          "Depth-First Search",
-          "Breadth-First Search",
-          "Union-Find",
-          "Sorting"
+          "Sliding Window"
         ]
       },
       {
-        "id": 11,
-        "title": "LFU Cache",
-        "difficulty": "Hard",
-        "frequency": 50,
-        "url": "https://leetcode.com/problems/lfu-cache",
+        "id": 7,
+        "title": "LRU Cache",
+        "difficulty": "Medium",
+        "frequency": 51,
+        "url": "https://leetcode.com/problems/lru-cache",
         "topics": [
           "Hash Table",
           "Linked List",
@@ -324,22 +199,10 @@
         ]
       },
       {
-        "id": 12,
-        "title": "Merge Intervals",
-        "difficulty": "Medium",
-        "frequency": 50,
-        "url": "https://leetcode.com/problems/merge-intervals",
-        "topics": [
-          "Array",
-          "Sorting",
-          "Quicksort"
-        ]
-      },
-      {
-        "id": 13,
+        "id": 8,
         "title": "Synonymous Sentences",
         "difficulty": "Medium",
-        "frequency": 50,
+        "frequency": 51,
         "url": "https://leetcode.com/problems/synonymous-sentences",
         "topics": [
           "Array",
@@ -351,22 +214,25 @@
         ]
       },
       {
-        "id": 14,
-        "title": "Design Underground System",
-        "difficulty": "Medium",
-        "frequency": 50,
-        "url": "https://leetcode.com/problems/design-underground-system",
+        "id": 9,
+        "title": "Design a Text Editor",
+        "difficulty": "Hard",
+        "frequency": 49,
+        "url": "https://leetcode.com/problems/design-a-text-editor",
         "topics": [
-          "Hash Table",
+          "Linked List",
           "String",
-          "Design"
+          "Stack",
+          "Design",
+          "Simulation",
+          "Doubly-Linked List"
         ]
       },
       {
-        "id": 15,
+        "id": 10,
         "title": "Top K Frequent Elements",
         "difficulty": "Medium",
-        "frequency": 50,
+        "frequency": 49,
         "url": "https://leetcode.com/problems/top-k-frequent-elements",
         "topics": [
           "Array",
@@ -380,40 +246,38 @@
         ]
       },
       {
-        "id": 16,
-        "title": "Sentence Similarity II",
-        "difficulty": "Medium",
-        "frequency": 50,
-        "url": "https://leetcode.com/problems/sentence-similarity-ii",
+        "id": 11,
+        "title": "Design Excel Sum Formula",
+        "difficulty": "Hard",
+        "frequency": 48,
+        "url": "https://leetcode.com/problems/design-excel-sum-formula",
         "topics": [
           "Array",
           "Hash Table",
           "String",
-          "Depth-First Search",
-          "Breadth-First Search",
-          "Union-Find"
-        ]
-      },
-      {
-        "id": 17,
-        "title": "Design a Text Editor",
-        "difficulty": "Hard",
-        "frequency": 50,
-        "url": "https://leetcode.com/problems/design-a-text-editor",
-        "topics": [
-          "Linked List",
-          "String",
-          "Stack",
+          "Graph Theory",
           "Design",
-          "Simulation",
-          "Doubly-Linked List"
+          "Topological Sort",
+          "Matrix"
         ]
       },
       {
-        "id": 18,
+        "id": 12,
+        "title": "Number of Visible People in a Queue",
+        "difficulty": "Hard",
+        "frequency": 46,
+        "url": "https://leetcode.com/problems/number-of-visible-people-in-a-queue",
+        "topics": [
+          "Array",
+          "Stack",
+          "Monotonic Stack"
+        ]
+      },
+      {
+        "id": 13,
         "title": "Top K Frequent Words",
         "difficulty": "Medium",
-        "frequency": 50,
+        "frequency": 46,
         "url": "https://leetcode.com/problems/top-k-frequent-words",
         "topics": [
           "Array",
@@ -427,28 +291,43 @@
         ]
       },
       {
-        "id": 19,
-        "title": "Longest Substring Without Repeating Characters",
+        "id": 14,
+        "title": "Merge Intervals",
         "difficulty": "Medium",
-        "frequency": 50,
-        "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters",
+        "frequency": 44,
+        "url": "https://leetcode.com/problems/merge-intervals",
         "topics": [
-          "Hash Table",
-          "String",
-          "Sliding Window"
+          "Array",
+          "Sorting",
+          "Quicksort"
         ]
       },
       {
-        "id": 20,
-        "title": "LRU Cache",
+        "id": 15,
+        "title": "Design Ride Sharing System",
         "difficulty": "Medium",
-        "frequency": 50,
-        "url": "https://leetcode.com/problems/lru-cache",
+        "frequency": 43,
+        "url": "https://leetcode.com/problems/design-ride-sharing-system",
         "topics": [
           "Hash Table",
-          "Linked List",
           "Design",
-          "Doubly-Linked List"
+          "Queue",
+          "Data Stream"
+        ]
+      },
+      {
+        "id": 16,
+        "title": "Sentence Similarity II",
+        "difficulty": "Medium",
+        "frequency": 35,
+        "url": "https://leetcode.com/problems/sentence-similarity-ii",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "String",
+          "Depth-First Search",
+          "Breadth-First Search",
+          "Union-Find"
         ]
       }
     ],
@@ -467,20 +346,6 @@
       },
       {
         "id": 2,
-        "title": "Design Spreadsheet",
-        "difficulty": "Medium",
-        "frequency": 77,
-        "url": "https://leetcode.com/problems/design-spreadsheet",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "String",
-          "Design",
-          "Matrix"
-        ]
-      },
-      {
-        "id": 3,
         "title": "Merge k Sorted Lists",
         "difficulty": "Hard",
         "frequency": 75,
@@ -494,81 +359,22 @@
         ]
       },
       {
-        "id": 4,
-        "title": "Design Excel Sum Formula",
-        "difficulty": "Hard",
-        "frequency": 67,
-        "url": "https://leetcode.com/problems/design-excel-sum-formula",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "String",
-          "Graph Theory",
-          "Design",
-          "Topological Sort",
-          "Matrix"
-        ]
-      },
-      {
-        "id": 5,
-        "title": "Merge Two Sorted Lists",
+        "id": 3,
+        "title": "Maximum Nesting Depth of the Parentheses",
         "difficulty": "Easy",
-        "frequency": 63,
-        "url": "https://leetcode.com/problems/merge-two-sorted-lists",
+        "frequency": 70,
+        "url": "https://leetcode.com/problems/maximum-nesting-depth-of-the-parentheses",
         "topics": [
-          "Linked List",
-          "Recursion"
-        ]
-      },
-      {
-        "id": 6,
-        "title": "Evaluate Division",
-        "difficulty": "Medium",
-        "frequency": 59,
-        "url": "https://leetcode.com/problems/evaluate-division",
-        "topics": [
-          "Array",
           "String",
-          "Depth-First Search",
-          "Breadth-First Search",
-          "Union-Find",
-          "Graph Theory",
-          "Shortest Path",
-          "Bellman–Ford Algorithm",
-          "Floyd–Warshall Algorithm"
-        ]
-      },
-      {
-        "id": 7,
-        "title": "Number of Visible People in a Queue",
-        "difficulty": "Hard",
-        "frequency": 59,
-        "url": "https://leetcode.com/problems/number-of-visible-people-in-a-queue",
-        "topics": [
-          "Array",
           "Stack",
-          "Monotonic Stack"
+          "Bracket Sequences"
         ]
       },
       {
-        "id": 8,
-        "title": "Maximize Amount After Two Days of Conversions",
-        "difficulty": "Medium",
-        "frequency": 59,
-        "url": "https://leetcode.com/problems/maximize-amount-after-two-days-of-conversions",
-        "topics": [
-          "Array",
-          "String",
-          "Depth-First Search",
-          "Breadth-First Search",
-          "Graph Theory"
-        ]
-      },
-      {
-        "id": 9,
+        "id": 4,
         "title": "Count Pairs of Connectable Servers in a Weighted Tree Network",
         "difficulty": "Medium",
-        "frequency": 59,
+        "frequency": 68,
         "url": "https://leetcode.com/problems/count-pairs-of-connectable-servers-in-a-weighted-tree-network",
         "topics": [
           "Array",
@@ -577,19 +383,59 @@
         ]
       },
       {
-        "id": 10,
-        "title": "Maximum Xor Product",
+        "id": 5,
+        "title": "Design Spreadsheet",
         "difficulty": "Medium",
-        "frequency": 54,
-        "url": "https://leetcode.com/problems/maximum-xor-product",
+        "frequency": 68,
+        "url": "https://leetcode.com/problems/design-spreadsheet",
         "topics": [
-          "Math",
-          "Greedy",
-          "Bit Manipulation"
+          "Array",
+          "Hash Table",
+          "String",
+          "Design",
+          "Matrix"
         ]
       },
       {
-        "id": 11,
+        "id": 6,
+        "title": "Merge Two Sorted Lists",
+        "difficulty": "Easy",
+        "frequency": 62,
+        "url": "https://leetcode.com/problems/merge-two-sorted-lists",
+        "topics": [
+          "Linked List",
+          "Recursion"
+        ]
+      },
+      {
+        "id": 7,
+        "title": "Beautiful Arrangement",
+        "difficulty": "Medium",
+        "frequency": 62,
+        "url": "https://leetcode.com/problems/beautiful-arrangement",
+        "topics": [
+          "Array",
+          "Dynamic Programming",
+          "Backtracking",
+          "Bit Manipulation",
+          "Bitmask"
+        ]
+      },
+      {
+        "id": 8,
+        "title": "Using a Robot to Print the Lexicographically Smallest String",
+        "difficulty": "Medium",
+        "frequency": 60,
+        "url": "https://leetcode.com/problems/using-a-robot-to-print-the-lexicographically-smallest-string",
+        "topics": [
+          "Hash Table",
+          "String",
+          "Stack",
+          "Greedy"
+        ]
+      },
+      {
+        "id": 9,
         "title": "Top K Frequent Elements",
         "difficulty": "Medium",
         "frequency": 54,
@@ -606,19 +452,7 @@
         ]
       },
       {
-        "id": 12,
-        "title": "Merge Intervals",
-        "difficulty": "Medium",
-        "frequency": 54,
-        "url": "https://leetcode.com/problems/merge-intervals",
-        "topics": [
-          "Array",
-          "Sorting",
-          "Quicksort"
-        ]
-      },
-      {
-        "id": 13,
+        "id": 10,
         "title": "Number of Islands",
         "difficulty": "Medium",
         "frequency": 54,
@@ -632,120 +466,10 @@
         ]
       },
       {
-        "id": 14,
-        "title": "Beautiful Arrangement",
-        "difficulty": "Medium",
-        "frequency": 54,
-        "url": "https://leetcode.com/problems/beautiful-arrangement",
-        "topics": [
-          "Array",
-          "Dynamic Programming",
-          "Backtracking",
-          "Bit Manipulation",
-          "Bitmask"
-        ]
-      },
-      {
-        "id": 15,
-        "title": "Using a Robot to Print the Lexicographically Smallest String",
-        "difficulty": "Medium",
-        "frequency": 54,
-        "url": "https://leetcode.com/problems/using-a-robot-to-print-the-lexicographically-smallest-string",
-        "topics": [
-          "Hash Table",
-          "String",
-          "Stack",
-          "Greedy"
-        ]
-      },
-      {
-        "id": 16,
-        "title": "Maximum Nesting Depth of the Parentheses",
-        "difficulty": "Easy",
-        "frequency": 54,
-        "url": "https://leetcode.com/problems/maximum-nesting-depth-of-the-parentheses",
-        "topics": [
-          "String",
-          "Stack",
-          "Bracket Sequences"
-        ]
-      },
-      {
-        "id": 17,
-        "title": "Synonymous Sentences",
-        "difficulty": "Medium",
-        "frequency": 46,
-        "url": "https://leetcode.com/problems/synonymous-sentences",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "String",
-          "Backtracking",
-          "Sort",
-          "Union-Find"
-        ]
-      },
-      {
-        "id": 18,
-        "title": "Accounts Merge",
-        "difficulty": "Medium",
-        "frequency": 46,
-        "url": "https://leetcode.com/problems/accounts-merge",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "String",
-          "Depth-First Search",
-          "Breadth-First Search",
-          "Union-Find",
-          "Sorting"
-        ]
-      },
-      {
-        "id": 19,
-        "title": "LFU Cache",
-        "difficulty": "Hard",
-        "frequency": 46,
-        "url": "https://leetcode.com/problems/lfu-cache",
-        "topics": [
-          "Hash Table",
-          "Linked List",
-          "Design",
-          "Doubly-Linked List"
-        ]
-      },
-      {
-        "id": 20,
-        "title": "Design Underground System",
-        "difficulty": "Medium",
-        "frequency": 46,
-        "url": "https://leetcode.com/problems/design-underground-system",
-        "topics": [
-          "Hash Table",
-          "String",
-          "Design"
-        ]
-      },
-      {
-        "id": 21,
-        "title": "Sentence Similarity II",
-        "difficulty": "Medium",
-        "frequency": 46,
-        "url": "https://leetcode.com/problems/sentence-similarity-ii",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "String",
-          "Depth-First Search",
-          "Breadth-First Search",
-          "Union-Find"
-        ]
-      },
-      {
-        "id": 22,
+        "id": 11,
         "title": "Top K Frequent Words",
         "difficulty": "Medium",
-        "frequency": 46,
+        "frequency": 54,
         "url": "https://leetcode.com/problems/top-k-frequent-words",
         "topics": [
           "Array",
@@ -759,10 +483,123 @@
         ]
       },
       {
-        "id": 23,
+        "id": 12,
+        "title": "Longest Substring Of All Vowels in Order",
+        "difficulty": "Medium",
+        "frequency": 53,
+        "url": "https://leetcode.com/problems/longest-substring-of-all-vowels-in-order",
+        "topics": [
+          "String",
+          "Sliding Window"
+        ]
+      },
+      {
+        "id": 13,
+        "title": "Merge Intervals",
+        "difficulty": "Medium",
+        "frequency": 52,
+        "url": "https://leetcode.com/problems/merge-intervals",
+        "topics": [
+          "Array",
+          "Sorting",
+          "Quicksort"
+        ]
+      },
+      {
+        "id": 14,
+        "title": "Minimum Window Substring",
+        "difficulty": "Hard",
+        "frequency": 50,
+        "url": "https://leetcode.com/problems/minimum-window-substring",
+        "topics": [
+          "Hash Table",
+          "String",
+          "Sliding Window"
+        ]
+      },
+      {
+        "id": 15,
+        "title": "Most Common Word",
+        "difficulty": "Easy",
+        "frequency": 50,
+        "url": "https://leetcode.com/problems/most-common-word",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "String",
+          "Counting"
+        ]
+      },
+      {
+        "id": 16,
+        "title": "Find Median from Data Stream",
+        "difficulty": "Hard",
+        "frequency": 48,
+        "url": "https://leetcode.com/problems/find-median-from-data-stream",
+        "topics": [
+          "Two Pointers",
+          "Design",
+          "Sorting",
+          "Heap (Priority Queue)",
+          "Data Stream"
+        ]
+      },
+      {
+        "id": 17,
+        "title": "Maximize Amount After Two Days of Conversions",
+        "difficulty": "Medium",
+        "frequency": 47,
+        "url": "https://leetcode.com/problems/maximize-amount-after-two-days-of-conversions",
+        "topics": [
+          "Array",
+          "String",
+          "Depth-First Search",
+          "Breadth-First Search",
+          "Graph Theory"
+        ]
+      },
+      {
+        "id": 18,
+        "title": "Time Based Key-Value Store",
+        "difficulty": "Medium",
+        "frequency": 47,
+        "url": "https://leetcode.com/problems/time-based-key-value-store",
+        "topics": [
+          "Hash Table",
+          "String",
+          "Binary Search",
+          "Design"
+        ]
+      },
+      {
+        "id": 19,
+        "title": "Maximum Xor Product",
+        "difficulty": "Medium",
+        "frequency": 47,
+        "url": "https://leetcode.com/problems/maximum-xor-product",
+        "topics": [
+          "Math",
+          "Greedy",
+          "Bit Manipulation"
+        ]
+      },
+      {
+        "id": 20,
+        "title": "Longest Substring Without Repeating Characters",
+        "difficulty": "Medium",
+        "frequency": 43,
+        "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters",
+        "topics": [
+          "Hash Table",
+          "String",
+          "Sliding Window"
+        ]
+      },
+      {
+        "id": 21,
         "title": "LRU Cache",
         "difficulty": "Medium",
-        "frequency": 46,
+        "frequency": 43,
         "url": "https://leetcode.com/problems/lru-cache",
         "topics": [
           "Hash Table",
@@ -772,10 +609,25 @@
         ]
       },
       {
-        "id": 24,
+        "id": 22,
+        "title": "Synonymous Sentences",
+        "difficulty": "Medium",
+        "frequency": 43,
+        "url": "https://leetcode.com/problems/synonymous-sentences",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "String",
+          "Backtracking",
+          "Sort",
+          "Union-Find"
+        ]
+      },
+      {
+        "id": 23,
         "title": "Design a Text Editor",
         "difficulty": "Hard",
-        "frequency": 46,
+        "frequency": 41,
         "url": "https://leetcode.com/problems/design-a-text-editor",
         "topics": [
           "Linked List",
@@ -787,33 +639,38 @@
         ]
       },
       {
-        "id": 25,
-        "title": "Longest Substring Without Repeating Characters",
-        "difficulty": "Medium",
-        "frequency": 46,
-        "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters",
+        "id": 24,
+        "title": "Design Excel Sum Formula",
+        "difficulty": "Hard",
+        "frequency": 40,
+        "url": "https://leetcode.com/problems/design-excel-sum-formula",
         "topics": [
+          "Array",
           "Hash Table",
           "String",
-          "Sliding Window"
+          "Graph Theory",
+          "Design",
+          "Topological Sort",
+          "Matrix"
+        ]
+      },
+      {
+        "id": 25,
+        "title": "Number of Visible People in a Queue",
+        "difficulty": "Hard",
+        "frequency": 38,
+        "url": "https://leetcode.com/problems/number-of-visible-people-in-a-queue",
+        "topics": [
+          "Array",
+          "Stack",
+          "Monotonic Stack"
         ]
       },
       {
         "id": 26,
-        "title": "Longest Substring Of All Vowels in Order",
-        "difficulty": "Medium",
-        "frequency": 46,
-        "url": "https://leetcode.com/problems/longest-substring-of-all-vowels-in-order",
-        "topics": [
-          "String",
-          "Sliding Window"
-        ]
-      },
-      {
-        "id": 27,
         "title": "Design Ride Sharing System",
         "difficulty": "Medium",
-        "frequency": 46,
+        "frequency": 35,
         "url": "https://leetcode.com/problems/design-ride-sharing-system",
         "topics": [
           "Hash Table",
@@ -823,42 +680,18 @@
         ]
       },
       {
-        "id": 28,
-        "title": "Find Median from Data Stream",
-        "difficulty": "Hard",
-        "frequency": 46,
-        "url": "https://leetcode.com/problems/find-median-from-data-stream",
-        "topics": [
-          "Two Pointers",
-          "Design",
-          "Sorting",
-          "Heap (Priority Queue)",
-          "Data Stream"
-        ]
-      },
-      {
-        "id": 29,
-        "title": "Length of Longest Subarray With at Most K Frequency",
+        "id": 27,
+        "title": "Sentence Similarity II",
         "difficulty": "Medium",
-        "frequency": 46,
-        "url": "https://leetcode.com/problems/length-of-longest-subarray-with-at-most-k-frequency",
+        "frequency": 28,
+        "url": "https://leetcode.com/problems/sentence-similarity-ii",
         "topics": [
           "Array",
           "Hash Table",
-          "Sliding Window"
-        ]
-      },
-      {
-        "id": 30,
-        "title": "Time Based Key-Value Store",
-        "difficulty": "Medium",
-        "frequency": 46,
-        "url": "https://leetcode.com/problems/time-based-key-value-store",
-        "topics": [
-          "Hash Table",
           "String",
-          "Binary Search",
-          "Design"
+          "Depth-First Search",
+          "Breadth-First Search",
+          "Union-Find"
         ]
       }
     ]

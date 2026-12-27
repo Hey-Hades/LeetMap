@@ -2,7 +2,7 @@
   "name": "Verily",
   "slug": "Verily",
   "dataKey": "verily",
-  "updatedAt": "2026-12-20T02:54:41.720Z",
+  "updatedAt": "2026-12-27T03:32:35.121Z",
   "problems": {
     "1. Thirty Days.csv": [],
     "2. Three Months.csv": [
@@ -42,20 +42,6 @@
     "4. More Than Six Months.csv": [
       {
         "id": 1,
-        "title": "Minimum Area Rectangle",
-        "difficulty": "Medium",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/minimum-area-rectangle",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "Math",
-          "Geometry",
-          "Sorting"
-        ]
-      },
-      {
-        "id": 2,
         "title": "Logger Rate Limiter",
         "difficulty": "Easy",
         "frequency": 100,
@@ -67,10 +53,10 @@
         ]
       },
       {
-        "id": 3,
+        "id": 2,
         "title": "LRU Cache",
         "difficulty": "Medium",
-        "frequency": 90,
+        "frequency": 98,
         "url": "https://leetcode.com/problems/lru-cache",
         "topics": [
           "Hash Table",
@@ -80,10 +66,10 @@
         ]
       },
       {
-        "id": 4,
+        "id": 3,
         "title": "Russian Doll Envelopes",
         "difficulty": "Hard",
-        "frequency": 90,
+        "frequency": 97,
         "url": "https://leetcode.com/problems/russian-doll-envelopes",
         "topics": [
           "Array",
@@ -92,26 +78,12 @@
           "Sorting",
           "Longest Increasing Subsequence"
         ]
-      }
-    ],
-    "5. All.csv": [
-      {
-        "id": 1,
-        "title": "Logger Rate Limiter",
-        "difficulty": "Easy",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/logger-rate-limiter",
-        "topics": [
-          "Hash Table",
-          "Design",
-          "Data Stream"
-        ]
       },
       {
-        "id": 2,
+        "id": 4,
         "title": "Minimum Area Rectangle",
         "difficulty": "Medium",
-        "frequency": 93,
+        "frequency": 95,
         "url": "https://leetcode.com/problems/minimum-area-rectangle",
         "topics": [
           "Array",
@@ -120,12 +92,14 @@
           "Geometry",
           "Sorting"
         ]
-      },
+      }
+    ],
+    "5. All.csv": [
       {
-        "id": 3,
+        "id": 1,
         "title": "Russian Doll Envelopes",
         "difficulty": "Hard",
-        "frequency": 93,
+        "frequency": 100,
         "url": "https://leetcode.com/problems/russian-doll-envelopes",
         "topics": [
           "Array",
@@ -136,10 +110,40 @@
         ]
       },
       {
+        "id": 2,
+        "title": "Longest Increasing Path in a Matrix",
+        "difficulty": "Hard",
+        "frequency": 94,
+        "url": "https://leetcode.com/problems/longest-increasing-path-in-a-matrix",
+        "topics": [
+          "Array",
+          "Dynamic Programming",
+          "Depth-First Search",
+          "Breadth-First Search",
+          "Graph Theory",
+          "Topological Sort",
+          "Memoization",
+          "Matrix",
+          "Directed Acyclic Graph"
+        ]
+      },
+      {
+        "id": 3,
+        "title": "Logger Rate Limiter",
+        "difficulty": "Easy",
+        "frequency": 86,
+        "url": "https://leetcode.com/problems/logger-rate-limiter",
+        "topics": [
+          "Hash Table",
+          "Design",
+          "Data Stream"
+        ]
+      },
+      {
         "id": 4,
         "title": "LRU Cache",
         "difficulty": "Medium",
-        "frequency": 83,
+        "frequency": 84,
         "url": "https://leetcode.com/problems/lru-cache",
         "topics": [
           "Hash Table",
@@ -150,9 +154,23 @@
       },
       {
         "id": 5,
+        "title": "Minimum Area Rectangle",
+        "difficulty": "Medium",
+        "frequency": 82,
+        "url": "https://leetcode.com/problems/minimum-area-rectangle",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "Math",
+          "Geometry",
+          "Sorting"
+        ]
+      },
+      {
+        "id": 6,
         "title": "Sliding Window Maximum",
         "difficulty": "Hard",
-        "frequency": 83,
+        "frequency": 74,
         "url": "https://leetcode.com/problems/sliding-window-maximum",
         "topics": [
           "Array",

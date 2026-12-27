@@ -2,7 +2,7 @@
   "name": "Upstart",
   "slug": "Upstart",
   "dataKey": "upstart",
-  "updatedAt": "2026-12-20T02:54:41.719Z",
+  "updatedAt": "2026-12-27T03:32:35.117Z",
   "problems": {
     "1. Thirty Days.csv": [],
     "2. Three Months.csv": [
@@ -48,20 +48,21 @@
       },
       {
         "id": 2,
-        "title": "Simplify Path",
+        "title": "Valid Sudoku",
         "difficulty": "Medium",
-        "frequency": 65,
-        "url": "https://leetcode.com/problems/simplify-path",
+        "frequency": 74,
+        "url": "https://leetcode.com/problems/valid-sudoku",
         "topics": [
-          "String",
-          "Stack"
+          "Array",
+          "Hash Table",
+          "Matrix"
         ]
       },
       {
         "id": 3,
         "title": "Range Sum Query 2D - Immutable",
         "difficulty": "Medium",
-        "frequency": 65,
+        "frequency": 66,
         "url": "https://leetcode.com/problems/range-sum-query-2d-immutable",
         "topics": [
           "Array",
@@ -72,38 +73,26 @@
       },
       {
         "id": 4,
-        "title": "Valid Sudoku",
-        "difficulty": "Medium",
-        "frequency": 65,
-        "url": "https://leetcode.com/problems/valid-sudoku",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "Matrix"
-        ]
-      },
-      {
-        "id": 5,
-        "title": "Triangle",
-        "difficulty": "Medium",
-        "frequency": 58,
-        "url": "https://leetcode.com/problems/triangle",
-        "topics": [
-          "Array",
-          "Dynamic Programming"
-        ]
-      },
-      {
-        "id": 6,
         "title": "Group Anagrams",
         "difficulty": "Medium",
-        "frequency": 58,
+        "frequency": 49,
         "url": "https://leetcode.com/problems/group-anagrams",
         "topics": [
           "Array",
           "Hash Table",
           "String",
           "Sorting"
+        ]
+      },
+      {
+        "id": 5,
+        "title": "Triangle",
+        "difficulty": "Medium",
+        "frequency": 34,
+        "url": "https://leetcode.com/problems/triangle",
+        "topics": [
+          "Array",
+          "Dynamic Programming"
         ]
       }
     ],
@@ -124,7 +113,7 @@
         "id": 2,
         "title": "Valid Sudoku",
         "difficulty": "Medium",
-        "frequency": 67,
+        "frequency": 66,
         "url": "https://leetcode.com/problems/valid-sudoku",
         "topics": [
           "Array",
@@ -134,20 +123,9 @@
       },
       {
         "id": 3,
-        "title": "Simplify Path",
-        "difficulty": "Medium",
-        "frequency": 61,
-        "url": "https://leetcode.com/problems/simplify-path",
-        "topics": [
-          "String",
-          "Stack"
-        ]
-      },
-      {
-        "id": 4,
         "title": "Range Sum Query 2D - Immutable",
         "difficulty": "Medium",
-        "frequency": 61,
+        "frequency": 58,
         "url": "https://leetcode.com/problems/range-sum-query-2d-immutable",
         "topics": [
           "Array",
@@ -157,27 +135,27 @@
         ]
       },
       {
-        "id": 5,
-        "title": "Triangle",
-        "difficulty": "Medium",
-        "frequency": 54,
-        "url": "https://leetcode.com/problems/triangle",
-        "topics": [
-          "Array",
-          "Dynamic Programming"
-        ]
-      },
-      {
-        "id": 6,
+        "id": 4,
         "title": "Group Anagrams",
         "difficulty": "Medium",
-        "frequency": 54,
+        "frequency": 42,
         "url": "https://leetcode.com/problems/group-anagrams",
         "topics": [
           "Array",
           "Hash Table",
           "String",
           "Sorting"
+        ]
+      },
+      {
+        "id": 5,
+        "title": "Triangle",
+        "difficulty": "Medium",
+        "frequency": 28,
+        "url": "https://leetcode.com/problems/triangle",
+        "topics": [
+          "Array",
+          "Dynamic Programming"
         ]
       }
     ]

@@ -2,7 +2,7 @@
   "name": "Intel",
   "slug": "Intel",
   "dataKey": "intel",
-  "updatedAt": "2026-12-20T02:54:41.644Z",
+  "updatedAt": "2026-12-27T03:32:34.967Z",
   "problems": {
     "1. Thirty Days.csv": [],
     "2. Three Months.csv": [],
@@ -10,20 +10,9 @@
     "4. More Than Six Months.csv": [
       {
         "id": 1,
-        "title": "Two Sum",
-        "difficulty": "Easy",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/two-sum",
-        "topics": [
-          "Array",
-          "Hash Table"
-        ]
-      },
-      {
-        "id": 2,
         "title": "Valid Parentheses",
         "difficulty": "Easy",
-        "frequency": 89,
+        "frequency": 100,
         "url": "https://leetcode.com/problems/valid-parentheses",
         "topics": [
           "String",
@@ -32,10 +21,57 @@
         ]
       },
       {
+        "id": 2,
+        "title": "Two Sum",
+        "difficulty": "Easy",
+        "frequency": 92,
+        "url": "https://leetcode.com/problems/two-sum",
+        "topics": [
+          "Array",
+          "Hash Table"
+        ]
+      },
+      {
         "id": 3,
+        "title": "LRU Cache",
+        "difficulty": "Medium",
+        "frequency": 75,
+        "url": "https://leetcode.com/problems/lru-cache",
+        "topics": [
+          "Hash Table",
+          "Linked List",
+          "Design",
+          "Doubly-Linked List"
+        ]
+      },
+      {
+        "id": 4,
+        "title": "Copy List with Random Pointer",
+        "difficulty": "Medium",
+        "frequency": 71,
+        "url": "https://leetcode.com/problems/copy-list-with-random-pointer",
+        "topics": [
+          "Hash Table",
+          "Linked List"
+        ]
+      },
+      {
+        "id": 5,
+        "title": "Longest Substring Without Repeating Characters",
+        "difficulty": "Medium",
+        "frequency": 70,
+        "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters",
+        "topics": [
+          "Hash Table",
+          "String",
+          "Sliding Window"
+        ]
+      },
+      {
+        "id": 6,
         "title": "Number of Islands",
         "difficulty": "Medium",
-        "frequency": 76,
+        "frequency": 65,
         "url": "https://leetcode.com/problems/number-of-islands",
         "topics": [
           "Array",
@@ -46,81 +82,23 @@
         ]
       },
       {
-        "id": 4,
-        "title": "Container With Most Water",
-        "difficulty": "Medium",
-        "frequency": 76,
-        "url": "https://leetcode.com/problems/container-with-most-water",
-        "topics": [
-          "Array",
-          "Two Pointers",
-          "Greedy"
-        ]
-      },
-      {
-        "id": 5,
-        "title": "Trapping Rain Water",
-        "difficulty": "Hard",
-        "frequency": 67,
-        "url": "https://leetcode.com/problems/trapping-rain-water",
-        "topics": [
-          "Array",
-          "Two Pointers",
-          "Dynamic Programming",
-          "Stack",
-          "Monotonic Stack"
-        ]
-      },
-      {
-        "id": 6,
-        "title": "Copy List with Random Pointer",
-        "difficulty": "Medium",
-        "frequency": 67,
-        "url": "https://leetcode.com/problems/copy-list-with-random-pointer",
-        "topics": [
-          "Hash Table",
-          "Linked List"
-        ]
-      },
-      {
         "id": 7,
-        "title": "LRU Cache",
-        "difficulty": "Medium",
-        "frequency": 67,
-        "url": "https://leetcode.com/problems/lru-cache",
+        "title": "Linked List Cycle",
+        "difficulty": "Easy",
+        "frequency": 64,
+        "url": "https://leetcode.com/problems/linked-list-cycle",
         "topics": [
           "Hash Table",
           "Linked List",
-          "Design",
-          "Doubly-Linked List"
+          "Two Pointers",
+          "Floyd's Cycle Finding Algorithm"
         ]
       },
       {
         "id": 8,
-        "title": "Palindrome Number",
-        "difficulty": "Easy",
-        "frequency": 67,
-        "url": "https://leetcode.com/problems/palindrome-number",
-        "topics": [
-          "Math"
-        ]
-      },
-      {
-        "id": 9,
-        "title": "Min Stack",
-        "difficulty": "Medium",
-        "frequency": 67,
-        "url": "https://leetcode.com/problems/min-stack",
-        "topics": [
-          "Stack",
-          "Design"
-        ]
-      },
-      {
-        "id": 10,
         "title": "Maximum Subarray",
         "difficulty": "Medium",
-        "frequency": 67,
+        "frequency": 63,
         "url": "https://leetcode.com/problems/maximum-subarray",
         "topics": [
           "Array",
@@ -129,46 +107,21 @@
         ]
       },
       {
-        "id": 11,
-        "title": "Majority Element II",
+        "id": 9,
+        "title": "Container With Most Water",
         "difficulty": "Medium",
-        "frequency": 67,
-        "url": "https://leetcode.com/problems/majority-element-ii",
+        "frequency": 37,
+        "url": "https://leetcode.com/problems/container-with-most-water",
         "topics": [
           "Array",
-          "Hash Table",
-          "Sorting",
-          "Counting",
-          "Boyer–Moore Majority Vote Algorithm"
-        ]
-      },
-      {
-        "id": 12,
-        "title": "Longest Substring Without Repeating Characters",
-        "difficulty": "Medium",
-        "frequency": 67,
-        "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters",
-        "topics": [
-          "Hash Table",
-          "String",
-          "Sliding Window"
+          "Two Pointers",
+          "Greedy"
         ]
       }
     ],
     "5. All.csv": [
       {
         "id": 1,
-        "title": "Two Sum",
-        "difficulty": "Easy",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/two-sum",
-        "topics": [
-          "Array",
-          "Hash Table"
-        ]
-      },
-      {
-        "id": 2,
         "title": "Find Consecutive Integers from a Data Stream",
         "difficulty": "Medium",
         "frequency": 100,
@@ -182,7 +135,7 @@
         ]
       },
       {
-        "id": 3,
+        "id": 2,
         "title": "Maximum Nesting Depth of the Parentheses",
         "difficulty": "Easy",
         "frequency": 100,
@@ -194,10 +147,10 @@
         ]
       },
       {
-        "id": 4,
+        "id": 3,
         "title": "Valid Parentheses",
         "difficulty": "Easy",
-        "frequency": 88,
+        "frequency": 66,
         "url": "https://leetcode.com/problems/valid-parentheses",
         "topics": [
           "String",
@@ -206,10 +159,34 @@
         ]
       },
       {
+        "id": 4,
+        "title": "LRU Cache",
+        "difficulty": "Medium",
+        "frequency": 65,
+        "url": "https://leetcode.com/problems/lru-cache",
+        "topics": [
+          "Hash Table",
+          "Linked List",
+          "Design",
+          "Doubly-Linked List"
+        ]
+      },
+      {
         "id": 5,
+        "title": "Two Sum",
+        "difficulty": "Easy",
+        "frequency": 60,
+        "url": "https://leetcode.com/problems/two-sum",
+        "topics": [
+          "Array",
+          "Hash Table"
+        ]
+      },
+      {
+        "id": 6,
         "title": "Copy List with Random Pointer",
         "difficulty": "Medium",
-        "frequency": 76,
+        "frequency": 45,
         "url": "https://leetcode.com/problems/copy-list-with-random-pointer",
         "topics": [
           "Hash Table",
@@ -217,10 +194,22 @@
         ]
       },
       {
-        "id": 6,
+        "id": 7,
+        "title": "Longest Substring Without Repeating Characters",
+        "difficulty": "Medium",
+        "frequency": 44,
+        "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters",
+        "topics": [
+          "Hash Table",
+          "String",
+          "Sliding Window"
+        ]
+      },
+      {
+        "id": 8,
         "title": "Number of Islands",
         "difficulty": "Medium",
-        "frequency": 76,
+        "frequency": 41,
         "url": "https://leetcode.com/problems/number-of-islands",
         "topics": [
           "Array",
@@ -231,71 +220,23 @@
         ]
       },
       {
-        "id": 7,
-        "title": "Container With Most Water",
-        "difficulty": "Medium",
-        "frequency": 76,
-        "url": "https://leetcode.com/problems/container-with-most-water",
-        "topics": [
-          "Array",
-          "Two Pointers",
-          "Greedy"
-        ]
-      },
-      {
-        "id": 8,
-        "title": "Longest Substring Without Repeating Characters",
-        "difficulty": "Medium",
-        "frequency": 66,
-        "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters",
+        "id": 9,
+        "title": "Linked List Cycle",
+        "difficulty": "Easy",
+        "frequency": 40,
+        "url": "https://leetcode.com/problems/linked-list-cycle",
         "topics": [
           "Hash Table",
-          "String",
-          "Sliding Window"
-        ]
-      },
-      {
-        "id": 9,
-        "title": "Trapping Rain Water",
-        "difficulty": "Hard",
-        "frequency": 66,
-        "url": "https://leetcode.com/problems/trapping-rain-water",
-        "topics": [
-          "Array",
+          "Linked List",
           "Two Pointers",
-          "Dynamic Programming",
-          "Stack",
-          "Monotonic Stack"
+          "Floyd's Cycle Finding Algorithm"
         ]
       },
       {
         "id": 10,
-        "title": "LRU Cache",
-        "difficulty": "Medium",
-        "frequency": 66,
-        "url": "https://leetcode.com/problems/lru-cache",
-        "topics": [
-          "Hash Table",
-          "Linked List",
-          "Design",
-          "Doubly-Linked List"
-        ]
-      },
-      {
-        "id": 11,
-        "title": "Palindrome Number",
-        "difficulty": "Easy",
-        "frequency": 66,
-        "url": "https://leetcode.com/problems/palindrome-number",
-        "topics": [
-          "Math"
-        ]
-      },
-      {
-        "id": 12,
         "title": "Maximum Subarray",
         "difficulty": "Medium",
-        "frequency": 66,
+        "frequency": 39,
         "url": "https://leetcode.com/problems/maximum-subarray",
         "topics": [
           "Array",
@@ -304,41 +245,15 @@
         ]
       },
       {
-        "id": 13,
-        "title": "Min Stack",
+        "id": 11,
+        "title": "Container With Most Water",
         "difficulty": "Medium",
-        "frequency": 66,
-        "url": "https://leetcode.com/problems/min-stack",
-        "topics": [
-          "Stack",
-          "Design"
-        ]
-      },
-      {
-        "id": 14,
-        "title": "Majority Element II",
-        "difficulty": "Medium",
-        "frequency": 66,
-        "url": "https://leetcode.com/problems/majority-element-ii",
+        "frequency": 21,
+        "url": "https://leetcode.com/problems/container-with-most-water",
         "topics": [
           "Array",
-          "Hash Table",
-          "Sorting",
-          "Counting",
-          "Boyer–Moore Majority Vote Algorithm"
-        ]
-      },
-      {
-        "id": 15,
-        "title": "Linked List Cycle",
-        "difficulty": "Easy",
-        "frequency": 66,
-        "url": "https://leetcode.com/problems/linked-list-cycle",
-        "topics": [
-          "Hash Table",
-          "Linked List",
           "Two Pointers",
-          "Floyd's Cycle Finding Algorithm"
+          "Greedy"
         ]
       }
     ]

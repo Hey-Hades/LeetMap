@@ -2,7 +2,7 @@
   "name": "Mastercard",
   "slug": "Mastercard",
   "dataKey": "mastercard",
-  "updatedAt": "2026-12-20T02:54:41.650Z",
+  "updatedAt": "2026-12-27T03:32:34.982Z",
   "problems": {
     "1. Thirty Days.csv": [],
     "2. Three Months.csv": [
@@ -61,7 +61,7 @@
         "id": 2,
         "title": "Contain Virus",
         "difficulty": "Hard",
-        "frequency": 88,
+        "frequency": 90,
         "url": "https://leetcode.com/problems/contain-virus",
         "topics": [
           "Array",
@@ -75,7 +75,7 @@
         "id": 3,
         "title": "Coin Change II",
         "difficulty": "Medium",
-        "frequency": 79,
+        "frequency": 76,
         "url": "https://leetcode.com/problems/coin-change-ii",
         "topics": [
           "Array",
@@ -88,31 +88,9 @@
     "4. More Than Six Months.csv": [
       {
         "id": 1,
-        "title": "Two Sum",
-        "difficulty": "Easy",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/two-sum",
-        "topics": [
-          "Array",
-          "Hash Table"
-        ]
-      },
-      {
-        "id": 2,
-        "title": "Best Time to Buy and Sell Stock",
-        "difficulty": "Easy",
-        "frequency": 94,
-        "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock",
-        "topics": [
-          "Array",
-          "Dynamic Programming"
-        ]
-      },
-      {
-        "id": 3,
         "title": "N-Queens",
         "difficulty": "Hard",
-        "frequency": 94,
+        "frequency": 100,
         "url": "https://leetcode.com/problems/n-queens",
         "topics": [
           "Array",
@@ -121,10 +99,33 @@
         ]
       },
       {
+        "id": 2,
+        "title": "Best Time to Buy and Sell Stock",
+        "difficulty": "Easy",
+        "frequency": 98,
+        "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock",
+        "topics": [
+          "Array",
+          "Dynamic Programming"
+        ]
+      },
+      {
+        "id": 3,
+        "title": "Maximum Subarray",
+        "difficulty": "Medium",
+        "frequency": 90,
+        "url": "https://leetcode.com/problems/maximum-subarray",
+        "topics": [
+          "Array",
+          "Divide and Conquer",
+          "Dynamic Programming"
+        ]
+      },
+      {
         "id": 4,
         "title": "Valid Parentheses",
         "difficulty": "Easy",
-        "frequency": 87,
+        "frequency": 86,
         "url": "https://leetcode.com/problems/valid-parentheses",
         "topics": [
           "String",
@@ -136,7 +137,7 @@
         "id": 5,
         "title": "Coin Change",
         "difficulty": "Medium",
-        "frequency": 87,
+        "frequency": 74,
         "url": "https://leetcode.com/problems/coin-change",
         "topics": [
           "Array",
@@ -150,7 +151,7 @@
         "id": 6,
         "title": "Fizz Buzz",
         "difficulty": "Easy",
-        "frequency": 87,
+        "frequency": 73,
         "url": "https://leetcode.com/problems/fizz-buzz",
         "topics": [
           "Math",
@@ -160,20 +161,21 @@
       },
       {
         "id": 7,
-        "title": "Gas Station",
+        "title": "Rotate Image",
         "difficulty": "Medium",
-        "frequency": 76,
-        "url": "https://leetcode.com/problems/gas-station",
+        "frequency": 71,
+        "url": "https://leetcode.com/problems/rotate-image",
         "topics": [
           "Array",
-          "Greedy"
+          "Math",
+          "Matrix"
         ]
       },
       {
         "id": 8,
         "title": "Word Search",
         "difficulty": "Medium",
-        "frequency": 76,
+        "frequency": 65,
         "url": "https://leetcode.com/problems/word-search",
         "topics": [
           "Array",
@@ -185,9 +187,20 @@
       },
       {
         "id": 9,
+        "title": "Two Sum",
+        "difficulty": "Easy",
+        "frequency": 63,
+        "url": "https://leetcode.com/problems/two-sum",
+        "topics": [
+          "Array",
+          "Hash Table"
+        ]
+      },
+      {
+        "id": 10,
         "title": "Coin Change II",
         "difficulty": "Medium",
-        "frequency": 76,
+        "frequency": 49,
         "url": "https://leetcode.com/problems/coin-change-ii",
         "topics": [
           "Array",
@@ -200,17 +213,6 @@
     "5. All.csv": [
       {
         "id": 1,
-        "title": "Two Sum",
-        "difficulty": "Easy",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/two-sum",
-        "topics": [
-          "Array",
-          "Hash Table"
-        ]
-      },
-      {
-        "id": 2,
         "title": "Strange Printer",
         "difficulty": "Hard",
         "frequency": 100,
@@ -221,81 +223,7 @@
         ]
       },
       {
-        "id": 3,
-        "title": "Best Time to Buy and Sell Stock",
-        "difficulty": "Easy",
-        "frequency": 94,
-        "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock",
-        "topics": [
-          "Array",
-          "Dynamic Programming"
-        ]
-      },
-      {
-        "id": 4,
-        "title": "Coin Change II",
-        "difficulty": "Medium",
-        "frequency": 94,
-        "url": "https://leetcode.com/problems/coin-change-ii",
-        "topics": [
-          "Array",
-          "Dynamic Programming",
-          "Knapsack Problem",
-          "Complete Knapsack"
-        ]
-      },
-      {
-        "id": 5,
-        "title": "N-Queens",
-        "difficulty": "Hard",
-        "frequency": 94,
-        "url": "https://leetcode.com/problems/n-queens",
-        "topics": [
-          "Array",
-          "Backtracking",
-          "Algorithm X"
-        ]
-      },
-      {
-        "id": 6,
-        "title": "Valid Parentheses",
-        "difficulty": "Easy",
-        "frequency": 86,
-        "url": "https://leetcode.com/problems/valid-parentheses",
-        "topics": [
-          "String",
-          "Stack",
-          "Bracket Sequences"
-        ]
-      },
-      {
-        "id": 7,
-        "title": "Coin Change",
-        "difficulty": "Medium",
-        "frequency": 86,
-        "url": "https://leetcode.com/problems/coin-change",
-        "topics": [
-          "Array",
-          "Dynamic Programming",
-          "Breadth-First Search",
-          "Knapsack Problem",
-          "Complete Knapsack"
-        ]
-      },
-      {
-        "id": 8,
-        "title": "Fizz Buzz",
-        "difficulty": "Easy",
-        "frequency": 86,
-        "url": "https://leetcode.com/problems/fizz-buzz",
-        "topics": [
-          "Math",
-          "String",
-          "Simulation"
-        ]
-      },
-      {
-        "id": 9,
+        "id": 2,
         "title": "Contain Virus",
         "difficulty": "Hard",
         "frequency": 86,
@@ -309,21 +237,120 @@
         ]
       },
       {
-        "id": 10,
-        "title": "Gas Station",
+        "id": 3,
+        "title": "Coin Change II",
         "difficulty": "Medium",
         "frequency": 75,
-        "url": "https://leetcode.com/problems/gas-station",
+        "url": "https://leetcode.com/problems/coin-change-ii",
         "topics": [
           "Array",
+          "Dynamic Programming",
+          "Knapsack Problem",
+          "Complete Knapsack"
+        ]
+      },
+      {
+        "id": 4,
+        "title": "N-Queens",
+        "difficulty": "Hard",
+        "frequency": 74,
+        "url": "https://leetcode.com/problems/n-queens",
+        "topics": [
+          "Array",
+          "Backtracking",
+          "Algorithm X"
+        ]
+      },
+      {
+        "id": 5,
+        "title": "Best Time to Buy and Sell Stock",
+        "difficulty": "Easy",
+        "frequency": 72,
+        "url": "https://leetcode.com/problems/best-time-to-buy-and-sell-stock",
+        "topics": [
+          "Array",
+          "Dynamic Programming"
+        ]
+      },
+      {
+        "id": 6,
+        "title": "Maximum Subarray",
+        "difficulty": "Medium",
+        "frequency": 66,
+        "url": "https://leetcode.com/problems/maximum-subarray",
+        "topics": [
+          "Array",
+          "Divide and Conquer",
+          "Dynamic Programming"
+        ]
+      },
+      {
+        "id": 7,
+        "title": "Valid Parentheses",
+        "difficulty": "Easy",
+        "frequency": 63,
+        "url": "https://leetcode.com/problems/valid-parentheses",
+        "topics": [
+          "String",
+          "Stack",
+          "Bracket Sequences"
+        ]
+      },
+      {
+        "id": 8,
+        "title": "Jump Game",
+        "difficulty": "Medium",
+        "frequency": 61,
+        "url": "https://leetcode.com/problems/jump-game",
+        "topics": [
+          "Array",
+          "Dynamic Programming",
           "Greedy"
         ]
       },
       {
+        "id": 9,
+        "title": "Coin Change",
+        "difficulty": "Medium",
+        "frequency": 54,
+        "url": "https://leetcode.com/problems/coin-change",
+        "topics": [
+          "Array",
+          "Dynamic Programming",
+          "Breadth-First Search",
+          "Knapsack Problem",
+          "Complete Knapsack"
+        ]
+      },
+      {
+        "id": 10,
+        "title": "Fizz Buzz",
+        "difficulty": "Easy",
+        "frequency": 52,
+        "url": "https://leetcode.com/problems/fizz-buzz",
+        "topics": [
+          "Math",
+          "String",
+          "Simulation"
+        ]
+      },
+      {
         "id": 11,
+        "title": "Rotate Image",
+        "difficulty": "Medium",
+        "frequency": 51,
+        "url": "https://leetcode.com/problems/rotate-image",
+        "topics": [
+          "Array",
+          "Math",
+          "Matrix"
+        ]
+      },
+      {
+        "id": 12,
         "title": "Word Search",
         "difficulty": "Medium",
-        "frequency": 75,
+        "frequency": 47,
         "url": "https://leetcode.com/problems/word-search",
         "topics": [
           "Array",
@@ -334,39 +361,14 @@
         ]
       },
       {
-        "id": 12,
-        "title": "Rotate Image",
-        "difficulty": "Medium",
-        "frequency": 75,
-        "url": "https://leetcode.com/problems/rotate-image",
-        "topics": [
-          "Array",
-          "Math",
-          "Matrix"
-        ]
-      },
-      {
         "id": 13,
-        "title": "Maximum Subarray",
-        "difficulty": "Medium",
-        "frequency": 75,
-        "url": "https://leetcode.com/problems/maximum-subarray",
+        "title": "Two Sum",
+        "difficulty": "Easy",
+        "frequency": 45,
+        "url": "https://leetcode.com/problems/two-sum",
         "topics": [
           "Array",
-          "Divide and Conquer",
-          "Dynamic Programming"
-        ]
-      },
-      {
-        "id": 14,
-        "title": "Jump Game",
-        "difficulty": "Medium",
-        "frequency": 75,
-        "url": "https://leetcode.com/problems/jump-game",
-        "topics": [
-          "Array",
-          "Dynamic Programming",
-          "Greedy"
+          "Hash Table"
         ]
       }
     ]

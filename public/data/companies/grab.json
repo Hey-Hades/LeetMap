@@ -2,23 +2,21 @@
   "name": "Grab",
   "slug": "Grab",
   "dataKey": "grab",
-  "updatedAt": "2026-12-20T02:54:41.631Z",
+  "updatedAt": "2026-12-27T03:32:34.943Z",
   "problems": {
     "1. Thirty Days.csv": [],
     "2. Three Months.csv": [],
     "3. Six Months.csv": [
       {
         "id": 1,
-        "title": "Coin Change",
-        "difficulty": "Medium",
+        "title": "Valid Parentheses",
+        "difficulty": "Easy",
         "frequency": 100,
-        "url": "https://leetcode.com/problems/coin-change",
+        "url": "https://leetcode.com/problems/valid-parentheses",
         "topics": [
-          "Array",
-          "Dynamic Programming",
-          "Breadth-First Search",
-          "Knapsack Problem",
-          "Complete Knapsack"
+          "String",
+          "Stack",
+          "Bracket Sequences"
         ]
       }
     ],
@@ -41,9 +39,35 @@
       },
       {
         "id": 2,
+        "title": "Number of Islands",
+        "difficulty": "Medium",
+        "frequency": 91,
+        "url": "https://leetcode.com/problems/number-of-islands",
+        "topics": [
+          "Array",
+          "Depth-First Search",
+          "Breadth-First Search",
+          "Union-Find",
+          "Matrix"
+        ]
+      },
+      {
+        "id": 3,
+        "title": "Jump Game II",
+        "difficulty": "Medium",
+        "frequency": 90,
+        "url": "https://leetcode.com/problems/jump-game-ii",
+        "topics": [
+          "Array",
+          "Dynamic Programming",
+          "Greedy"
+        ]
+      },
+      {
+        "id": 4,
         "title": "Daily Temperatures",
         "difficulty": "Medium",
-        "frequency": 92,
+        "frequency": 88,
         "url": "https://leetcode.com/problems/daily-temperatures",
         "topics": [
           "Array",
@@ -52,10 +76,10 @@
         ]
       },
       {
-        "id": 3,
+        "id": 5,
         "title": "Simplify Path",
         "difficulty": "Medium",
-        "frequency": 92,
+        "frequency": 81,
         "url": "https://leetcode.com/problems/simplify-path",
         "topics": [
           "String",
@@ -63,10 +87,10 @@
         ]
       },
       {
-        "id": 4,
+        "id": 6,
         "title": "House Robber",
         "difficulty": "Medium",
-        "frequency": 92,
+        "frequency": 80,
         "url": "https://leetcode.com/problems/house-robber",
         "topics": [
           "Array",
@@ -74,10 +98,22 @@
         ]
       },
       {
-        "id": 5,
+        "id": 7,
+        "title": "Number of Steps to Reduce a Number in Binary Representation to One",
+        "difficulty": "Medium",
+        "frequency": 78,
+        "url": "https://leetcode.com/problems/number-of-steps-to-reduce-a-number-in-binary-representation-to-one",
+        "topics": [
+          "String",
+          "Bit Manipulation",
+          "Simulation"
+        ]
+      },
+      {
+        "id": 8,
         "title": "Repeated Substring Pattern",
         "difficulty": "Easy",
-        "frequency": 92,
+        "frequency": 75,
         "url": "https://leetcode.com/problems/repeated-substring-pattern",
         "topics": [
           "String",
@@ -87,22 +123,10 @@
         ]
       },
       {
-        "id": 6,
-        "title": "Number of Steps to Reduce a Number in Binary Representation to One",
-        "difficulty": "Medium",
-        "frequency": 81,
-        "url": "https://leetcode.com/problems/number-of-steps-to-reduce-a-number-in-binary-representation-to-one",
-        "topics": [
-          "String",
-          "Bit Manipulation",
-          "Simulation"
-        ]
-      },
-      {
-        "id": 7,
+        "id": 9,
         "title": "Subarray Sum Equals K",
         "difficulty": "Medium",
-        "frequency": 81,
+        "frequency": 75,
         "url": "https://leetcode.com/problems/subarray-sum-equals-k",
         "topics": [
           "Array",
@@ -111,10 +135,21 @@
         ]
       },
       {
-        "id": 8,
+        "id": 10,
+        "title": "Two Sum",
+        "difficulty": "Easy",
+        "frequency": 70,
+        "url": "https://leetcode.com/problems/two-sum",
+        "topics": [
+          "Array",
+          "Hash Table"
+        ]
+      },
+      {
+        "id": 11,
         "title": "Longest Palindromic Substring",
         "difficulty": "Medium",
-        "frequency": 81,
+        "frequency": 62,
         "url": "https://leetcode.com/problems/longest-palindromic-substring",
         "topics": [
           "Two Pointers",
@@ -173,9 +208,35 @@
       },
       {
         "id": 5,
+        "title": "Valid Parentheses",
+        "difficulty": "Easy",
+        "frequency": 64,
+        "url": "https://leetcode.com/problems/valid-parentheses",
+        "topics": [
+          "String",
+          "Stack",
+          "Bracket Sequences"
+        ]
+      },
+      {
+        "id": 6,
+        "title": "Coin Change",
+        "difficulty": "Medium",
+        "frequency": 60,
+        "url": "https://leetcode.com/problems/coin-change",
+        "topics": [
+          "Array",
+          "Dynamic Programming",
+          "Breadth-First Search",
+          "Knapsack Problem",
+          "Complete Knapsack"
+        ]
+      },
+      {
+        "id": 7,
         "title": "Accounts Merge",
         "difficulty": "Medium",
-        "frequency": 83,
+        "frequency": 58,
         "url": "https://leetcode.com/problems/accounts-merge",
         "topics": [
           "Array",
@@ -188,129 +249,10 @@
         ]
       },
       {
-        "id": 6,
-        "title": "Simplify Path",
-        "difficulty": "Medium",
-        "frequency": 76,
-        "url": "https://leetcode.com/problems/simplify-path",
-        "topics": [
-          "String",
-          "Stack"
-        ]
-      },
-      {
-        "id": 7,
-        "title": "Daily Temperatures",
-        "difficulty": "Medium",
-        "frequency": 76,
-        "url": "https://leetcode.com/problems/daily-temperatures",
-        "topics": [
-          "Array",
-          "Stack",
-          "Monotonic Stack"
-        ]
-      },
-      {
         "id": 8,
-        "title": "House Robber",
-        "difficulty": "Medium",
-        "frequency": 76,
-        "url": "https://leetcode.com/problems/house-robber",
-        "topics": [
-          "Array",
-          "Dynamic Programming"
-        ]
-      },
-      {
-        "id": 9,
-        "title": "Repeated Substring Pattern",
-        "difficulty": "Easy",
-        "frequency": 76,
-        "url": "https://leetcode.com/problems/repeated-substring-pattern",
-        "topics": [
-          "String",
-          "String Matching",
-          "Z Algorithm",
-          "Knuth–Morris–Pratt Algorithm"
-        ]
-      },
-      {
-        "id": 10,
-        "title": "Two Sum",
-        "difficulty": "Easy",
-        "frequency": 66,
-        "url": "https://leetcode.com/problems/two-sum",
-        "topics": [
-          "Array",
-          "Hash Table"
-        ]
-      },
-      {
-        "id": 11,
-        "title": "Valid Parentheses",
-        "difficulty": "Easy",
-        "frequency": 66,
-        "url": "https://leetcode.com/problems/valid-parentheses",
-        "topics": [
-          "String",
-          "Stack",
-          "Bracket Sequences"
-        ]
-      },
-      {
-        "id": 12,
-        "title": "Number of Steps to Reduce a Number in Binary Representation to One",
-        "difficulty": "Medium",
-        "frequency": 66,
-        "url": "https://leetcode.com/problems/number-of-steps-to-reduce-a-number-in-binary-representation-to-one",
-        "topics": [
-          "String",
-          "Bit Manipulation",
-          "Simulation"
-        ]
-      },
-      {
-        "id": 13,
-        "title": "Subarray Sum Equals K",
-        "difficulty": "Medium",
-        "frequency": 66,
-        "url": "https://leetcode.com/problems/subarray-sum-equals-k",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "Prefix Sum"
-        ]
-      },
-      {
-        "id": 14,
-        "title": "Jump Game II",
-        "difficulty": "Medium",
-        "frequency": 66,
-        "url": "https://leetcode.com/problems/jump-game-ii",
-        "topics": [
-          "Array",
-          "Dynamic Programming",
-          "Greedy"
-        ]
-      },
-      {
-        "id": 15,
-        "title": "Longest Palindromic Substring",
-        "difficulty": "Medium",
-        "frequency": 66,
-        "url": "https://leetcode.com/problems/longest-palindromic-substring",
-        "topics": [
-          "Two Pointers",
-          "String",
-          "Dynamic Programming",
-          "Manacher"
-        ]
-      },
-      {
-        "id": 16,
         "title": "Group Anagrams",
         "difficulty": "Medium",
-        "frequency": 66,
+        "frequency": 53,
         "url": "https://leetcode.com/problems/group-anagrams",
         "topics": [
           "Array",
@@ -320,17 +262,124 @@
         ]
       },
       {
-        "id": 17,
-        "title": "Coin Change",
+        "id": 9,
+        "title": "Number of Islands",
         "difficulty": "Medium",
-        "frequency": 66,
-        "url": "https://leetcode.com/problems/coin-change",
+        "frequency": 52,
+        "url": "https://leetcode.com/problems/number-of-islands",
+        "topics": [
+          "Array",
+          "Depth-First Search",
+          "Breadth-First Search",
+          "Union-Find",
+          "Matrix"
+        ]
+      },
+      {
+        "id": 10,
+        "title": "Jump Game II",
+        "difficulty": "Medium",
+        "frequency": 52,
+        "url": "https://leetcode.com/problems/jump-game-ii",
         "topics": [
           "Array",
           "Dynamic Programming",
-          "Breadth-First Search",
-          "Knapsack Problem",
-          "Complete Knapsack"
+          "Greedy"
+        ]
+      },
+      {
+        "id": 11,
+        "title": "Daily Temperatures",
+        "difficulty": "Medium",
+        "frequency": 50,
+        "url": "https://leetcode.com/problems/daily-temperatures",
+        "topics": [
+          "Array",
+          "Stack",
+          "Monotonic Stack"
+        ]
+      },
+      {
+        "id": 12,
+        "title": "Simplify Path",
+        "difficulty": "Medium",
+        "frequency": 45,
+        "url": "https://leetcode.com/problems/simplify-path",
+        "topics": [
+          "String",
+          "Stack"
+        ]
+      },
+      {
+        "id": 13,
+        "title": "House Robber",
+        "difficulty": "Medium",
+        "frequency": 44,
+        "url": "https://leetcode.com/problems/house-robber",
+        "topics": [
+          "Array",
+          "Dynamic Programming"
+        ]
+      },
+      {
+        "id": 14,
+        "title": "Number of Steps to Reduce a Number in Binary Representation to One",
+        "difficulty": "Medium",
+        "frequency": 43,
+        "url": "https://leetcode.com/problems/number-of-steps-to-reduce-a-number-in-binary-representation-to-one",
+        "topics": [
+          "String",
+          "Bit Manipulation",
+          "Simulation"
+        ]
+      },
+      {
+        "id": 15,
+        "title": "Repeated Substring Pattern",
+        "difficulty": "Easy",
+        "frequency": 41,
+        "url": "https://leetcode.com/problems/repeated-substring-pattern",
+        "topics": [
+          "String",
+          "String Matching",
+          "Z Algorithm",
+          "Knuth–Morris–Pratt Algorithm"
+        ]
+      },
+      {
+        "id": 16,
+        "title": "Subarray Sum Equals K",
+        "difficulty": "Medium",
+        "frequency": 40,
+        "url": "https://leetcode.com/problems/subarray-sum-equals-k",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "Prefix Sum"
+        ]
+      },
+      {
+        "id": 17,
+        "title": "Two Sum",
+        "difficulty": "Easy",
+        "frequency": 38,
+        "url": "https://leetcode.com/problems/two-sum",
+        "topics": [
+          "Array",
+          "Hash Table"
+        ]
+      },
+      {
+        "id": 18,
+        "title": "Longest Palindromic Substring",
+        "difficulty": "Medium",
+        "frequency": 32,
+        "url": "https://leetcode.com/problems/longest-palindromic-substring",
+        "topics": [
+          "Two Pointers",
+          "String",
+          "Dynamic Programming",
+          "Manacher"
         ]
       }
     ]

@@ -2,10 +2,25 @@
   "name": "IMC",
   "slug": "IMC",
   "dataKey": "imc",
-  "updatedAt": "2026-12-20T02:54:41.638Z",
+  "updatedAt": "2026-12-27T03:32:34.959Z",
   "problems": {
     "1. Thirty Days.csv": [],
-    "2. Three Months.csv": [],
+    "2. Three Months.csv": [
+      {
+        "id": 1,
+        "title": "Design Tic-Tac-Toe",
+        "difficulty": "Medium",
+        "frequency": 100,
+        "url": "https://leetcode.com/problems/design-tic-tac-toe",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "Design",
+          "Matrix",
+          "Simulation"
+        ]
+      }
+    ],
     "3. Six Months.csv": [
       {
         "id": 1,
@@ -22,9 +37,37 @@
       },
       {
         "id": 2,
+        "title": "Design Tic-Tac-Toe",
+        "difficulty": "Medium",
+        "frequency": 83,
+        "url": "https://leetcode.com/problems/design-tic-tac-toe",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "Design",
+          "Matrix",
+          "Simulation"
+        ]
+      },
+      {
+        "id": 3,
+        "title": "Max Chunks To Make Sorted II",
+        "difficulty": "Hard",
+        "frequency": 83,
+        "url": "https://leetcode.com/problems/max-chunks-to-make-sorted-ii",
+        "topics": [
+          "Array",
+          "Stack",
+          "Greedy",
+          "Sorting",
+          "Monotonic Stack"
+        ]
+      },
+      {
+        "id": 4,
         "title": "Unique Paths II",
         "difficulty": "Medium",
-        "frequency": 80,
+        "frequency": 79,
         "url": "https://leetcode.com/problems/unique-paths-ii",
         "topics": [
           "Array",
@@ -51,7 +94,7 @@
         "id": 2,
         "title": "Trapping Rain Water",
         "difficulty": "Hard",
-        "frequency": 84,
+        "frequency": 78,
         "url": "https://leetcode.com/problems/trapping-rain-water",
         "topics": [
           "Array",
@@ -65,7 +108,7 @@
         "id": 3,
         "title": "Special Binary String",
         "difficulty": "Hard",
-        "frequency": 84,
+        "frequency": 71,
         "url": "https://leetcode.com/problems/special-binary-string",
         "topics": [
           "String",
@@ -77,22 +120,9 @@
     "5. All.csv": [
       {
         "id": 1,
-        "title": "Minimum Space Wasted From Packaging",
-        "difficulty": "Hard",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/minimum-space-wasted-from-packaging",
-        "topics": [
-          "Array",
-          "Binary Search",
-          "Sorting",
-          "Prefix Sum"
-        ]
-      },
-      {
-        "id": 2,
         "title": "LFU Cache",
         "difficulty": "Hard",
-        "frequency": 96,
+        "frequency": 100,
         "url": "https://leetcode.com/problems/lfu-cache",
         "topics": [
           "Hash Table",
@@ -102,22 +132,63 @@
         ]
       },
       {
-        "id": 3,
-        "title": "Special Binary String",
-        "difficulty": "Hard",
-        "frequency": 83,
-        "url": "https://leetcode.com/problems/special-binary-string",
+        "id": 2,
+        "title": "Design Tic-Tac-Toe",
+        "difficulty": "Medium",
+        "frequency": 82,
+        "url": "https://leetcode.com/problems/design-tic-tac-toe",
         "topics": [
-          "String",
-          "Divide and Conquer",
-          "Sorting"
+          "Array",
+          "Hash Table",
+          "Design",
+          "Matrix",
+          "Simulation"
+        ]
+      },
+      {
+        "id": 3,
+        "title": "Max Chunks To Make Sorted II",
+        "difficulty": "Hard",
+        "frequency": 81,
+        "url": "https://leetcode.com/problems/max-chunks-to-make-sorted-ii",
+        "topics": [
+          "Array",
+          "Stack",
+          "Greedy",
+          "Sorting",
+          "Monotonic Stack"
         ]
       },
       {
         "id": 4,
+        "title": "Minimum Space Wasted From Packaging",
+        "difficulty": "Hard",
+        "frequency": 81,
+        "url": "https://leetcode.com/problems/minimum-space-wasted-from-packaging",
+        "topics": [
+          "Array",
+          "Binary Search",
+          "Sorting",
+          "Prefix Sum"
+        ]
+      },
+      {
+        "id": 5,
+        "title": "Unique Paths II",
+        "difficulty": "Medium",
+        "frequency": 78,
+        "url": "https://leetcode.com/problems/unique-paths-ii",
+        "topics": [
+          "Array",
+          "Dynamic Programming",
+          "Matrix"
+        ]
+      },
+      {
+        "id": 6,
         "title": "Trapping Rain Water",
         "difficulty": "Hard",
-        "frequency": 83,
+        "frequency": 60,
         "url": "https://leetcode.com/problems/trapping-rain-water",
         "topics": [
           "Array",
@@ -128,15 +199,15 @@
         ]
       },
       {
-        "id": 5,
-        "title": "Unique Paths II",
-        "difficulty": "Medium",
-        "frequency": 74,
-        "url": "https://leetcode.com/problems/unique-paths-ii",
+        "id": 7,
+        "title": "Special Binary String",
+        "difficulty": "Hard",
+        "frequency": 54,
+        "url": "https://leetcode.com/problems/special-binary-string",
         "topics": [
-          "Array",
-          "Dynamic Programming",
-          "Matrix"
+          "String",
+          "Divide and Conquer",
+          "Sorting"
         ]
       }
     ]

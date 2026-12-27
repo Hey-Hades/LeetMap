@@ -2,7 +2,7 @@
   "name": "Spotify",
   "slug": "Spotify",
   "dataKey": "spotify",
-  "updatedAt": "2026-12-20T02:54:41.706Z",
+  "updatedAt": "2026-12-27T03:32:35.092Z",
   "problems": {
     "1. Thirty Days.csv": [],
     "2. Three Months.csv": [
@@ -24,48 +24,9 @@
     "3. Six Months.csv": [
       {
         "id": 1,
-        "title": "Longest Substring Without Repeating Characters",
-        "difficulty": "Medium",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters",
-        "topics": [
-          "Hash Table",
-          "String",
-          "Sliding Window"
-        ]
-      },
-      {
-        "id": 2,
-        "title": "Analyze User Website Visit Pattern",
-        "difficulty": "Medium",
-        "frequency": 85,
-        "url": "https://leetcode.com/problems/analyze-user-website-visit-pattern",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "String",
-          "Sorting"
-        ]
-      },
-      {
-        "id": 3,
-        "title": "Kth Largest Element in an Array",
-        "difficulty": "Medium",
-        "frequency": 85,
-        "url": "https://leetcode.com/problems/kth-largest-element-in-an-array",
-        "topics": [
-          "Array",
-          "Divide and Conquer",
-          "Sorting",
-          "Heap (Priority Queue)",
-          "Quickselect"
-        ]
-      },
-      {
-        "id": 4,
         "title": "Find Median from Data Stream",
         "difficulty": "Hard",
-        "frequency": 85,
+        "frequency": 100,
         "url": "https://leetcode.com/problems/find-median-from-data-stream",
         "topics": [
           "Two Pointers",
@@ -76,16 +37,17 @@
         ]
       },
       {
-        "id": 5,
-        "title": "Moving Average from Data Stream",
-        "difficulty": "Easy",
-        "frequency": 75,
-        "url": "https://leetcode.com/problems/moving-average-from-data-stream",
+        "id": 2,
+        "title": "Kth Largest Element in an Array",
+        "difficulty": "Medium",
+        "frequency": 97,
+        "url": "https://leetcode.com/problems/kth-largest-element-in-an-array",
         "topics": [
           "Array",
-          "Design",
-          "Queue",
-          "Data Stream"
+          "Divide and Conquer",
+          "Sorting",
+          "Heap (Priority Queue)",
+          "Quickselect"
         ]
       }
     ],
@@ -105,33 +67,9 @@
       },
       {
         "id": 2,
-        "title": "Analyze User Website Visit Pattern",
-        "difficulty": "Medium",
-        "frequency": 83,
-        "url": "https://leetcode.com/problems/analyze-user-website-visit-pattern",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "String",
-          "Sorting"
-        ]
-      },
-      {
-        "id": 3,
-        "title": "Two Sum",
-        "difficulty": "Easy",
-        "frequency": 78,
-        "url": "https://leetcode.com/problems/two-sum",
-        "topics": [
-          "Array",
-          "Hash Table"
-        ]
-      },
-      {
-        "id": 4,
         "title": "Longest Substring Without Repeating Characters",
         "difficulty": "Medium",
-        "frequency": 78,
+        "frequency": 88,
         "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters",
         "topics": [
           "Hash Table",
@@ -140,10 +78,10 @@
         ]
       },
       {
-        "id": 5,
+        "id": 3,
         "title": "Kth Largest Element in an Array",
         "difficulty": "Medium",
-        "frequency": 78,
+        "frequency": 85,
         "url": "https://leetcode.com/problems/kth-largest-element-in-an-array",
         "topics": [
           "Array",
@@ -154,22 +92,23 @@
         ]
       },
       {
-        "id": 6,
-        "title": "Valid Parentheses",
-        "difficulty": "Easy",
-        "frequency": 75,
-        "url": "https://leetcode.com/problems/valid-parentheses",
+        "id": 4,
+        "title": "Analyze User Website Visit Pattern",
+        "difficulty": "Medium",
+        "frequency": 80,
+        "url": "https://leetcode.com/problems/analyze-user-website-visit-pattern",
         "topics": [
+          "Array",
+          "Hash Table",
           "String",
-          "Stack",
-          "Bracket Sequences"
+          "Sorting"
         ]
       },
       {
-        "id": 7,
+        "id": 5,
         "title": "Sliding Window Median",
         "difficulty": "Hard",
-        "frequency": 72,
+        "frequency": 71,
         "url": "https://leetcode.com/problems/sliding-window-median",
         "topics": [
           "Array",
@@ -180,35 +119,22 @@
         ]
       },
       {
-        "id": 8,
-        "title": "Ransom Note",
+        "id": 6,
+        "title": "Valid Parentheses",
         "difficulty": "Easy",
-        "frequency": 61,
-        "url": "https://leetcode.com/problems/ransom-note",
+        "frequency": 69,
+        "url": "https://leetcode.com/problems/valid-parentheses",
         "topics": [
-          "Hash Table",
           "String",
-          "Counting"
+          "Stack",
+          "Bracket Sequences"
         ]
       },
       {
-        "id": 9,
-        "title": "Fibonacci Number",
-        "difficulty": "Easy",
-        "frequency": 61,
-        "url": "https://leetcode.com/problems/fibonacci-number",
-        "topics": [
-          "Math",
-          "Dynamic Programming",
-          "Recursion",
-          "Memoization"
-        ]
-      },
-      {
-        "id": 10,
+        "id": 7,
         "title": "Find Median from Data Stream",
         "difficulty": "Hard",
-        "frequency": 53,
+        "frequency": 65,
         "url": "https://leetcode.com/problems/find-median-from-data-stream",
         "topics": [
           "Two Pointers",
@@ -219,10 +145,45 @@
         ]
       },
       {
+        "id": 8,
+        "title": "Two Sum",
+        "difficulty": "Easy",
+        "frequency": 60,
+        "url": "https://leetcode.com/problems/two-sum",
+        "topics": [
+          "Array",
+          "Hash Table"
+        ]
+      },
+      {
+        "id": 9,
+        "title": "Fibonacci Number",
+        "difficulty": "Easy",
+        "frequency": 59,
+        "url": "https://leetcode.com/problems/fibonacci-number",
+        "topics": [
+          "Math",
+          "Dynamic Programming",
+          "Recursion",
+          "Memoization"
+        ]
+      },
+      {
+        "id": 10,
+        "title": "Valid Palindrome",
+        "difficulty": "Easy",
+        "frequency": 52,
+        "url": "https://leetcode.com/problems/valid-palindrome",
+        "topics": [
+          "Two Pointers",
+          "String"
+        ]
+      },
+      {
         "id": 11,
         "title": "Maximum Depth of Binary Tree",
         "difficulty": "Easy",
-        "frequency": 53,
+        "frequency": 50,
         "url": "https://leetcode.com/problems/maximum-depth-of-binary-tree",
         "topics": [
           "Tree",
@@ -233,13 +194,14 @@
       },
       {
         "id": 12,
-        "title": "Valid Palindrome",
+        "title": "Ransom Note",
         "difficulty": "Easy",
-        "frequency": 53,
-        "url": "https://leetcode.com/problems/valid-palindrome",
+        "frequency": 49,
+        "url": "https://leetcode.com/problems/ransom-note",
         "topics": [
-          "Two Pointers",
-          "String"
+          "Hash Table",
+          "String",
+          "Counting"
         ]
       }
     ],
@@ -259,34 +221,29 @@
       },
       {
         "id": 2,
-        "title": "Longest Substring Without Repeating Characters",
-        "difficulty": "Medium",
-        "frequency": 87,
-        "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters",
+        "title": "Leetcodify Friends Recommendations",
+        "difficulty": "Hard",
+        "frequency": 98,
+        "url": "https://leetcode.com/problems/leetcodify-friends-recommendations",
         "topics": [
-          "Hash Table",
-          "String",
-          "Sliding Window"
+          "Database"
         ]
       },
       {
         "id": 3,
-        "title": "Analyze User Website Visit Pattern",
-        "difficulty": "Medium",
-        "frequency": 87,
-        "url": "https://leetcode.com/problems/analyze-user-website-visit-pattern",
+        "title": "Leetcodify Similar Friends",
+        "difficulty": "Hard",
+        "frequency": 98,
+        "url": "https://leetcode.com/problems/leetcodify-similar-friends",
         "topics": [
-          "Array",
-          "Hash Table",
-          "String",
-          "Sorting"
+          "Database"
         ]
       },
       {
         "id": 4,
         "title": "Kth Largest Element in an Array",
         "difficulty": "Medium",
-        "frequency": 83,
+        "frequency": 86,
         "url": "https://leetcode.com/problems/kth-largest-element-in-an-array",
         "topics": [
           "Array",
@@ -298,66 +255,34 @@
       },
       {
         "id": 5,
-        "title": "Two Sum",
-        "difficulty": "Easy",
-        "frequency": 79,
-        "url": "https://leetcode.com/problems/two-sum",
+        "title": "Longest Substring Without Repeating Characters",
+        "difficulty": "Medium",
+        "frequency": 85,
+        "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters",
         "topics": [
-          "Array",
-          "Hash Table"
+          "Hash Table",
+          "String",
+          "Sliding Window"
         ]
       },
       {
         "id": 6,
-        "title": "Leetcodify Friends Recommendations",
-        "difficulty": "Hard",
-        "frequency": 79,
-        "url": "https://leetcode.com/problems/leetcodify-friends-recommendations",
+        "title": "Analyze User Website Visit Pattern",
+        "difficulty": "Medium",
+        "frequency": 81,
+        "url": "https://leetcode.com/problems/analyze-user-website-visit-pattern",
         "topics": [
-          "Database"
+          "Array",
+          "Hash Table",
+          "String",
+          "Sorting"
         ]
       },
       {
         "id": 7,
-        "title": "Leetcodify Similar Friends",
-        "difficulty": "Hard",
-        "frequency": 79,
-        "url": "https://leetcode.com/problems/leetcodify-similar-friends",
-        "topics": [
-          "Database"
-        ]
-      },
-      {
-        "id": 8,
-        "title": "Valid Parentheses",
-        "difficulty": "Easy",
-        "frequency": 73,
-        "url": "https://leetcode.com/problems/valid-parentheses",
-        "topics": [
-          "String",
-          "Stack",
-          "Bracket Sequences"
-        ]
-      },
-      {
-        "id": 9,
-        "title": "Sliding Window Median",
-        "difficulty": "Hard",
-        "frequency": 69,
-        "url": "https://leetcode.com/problems/sliding-window-median",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "Sliding Window",
-          "Heap (Priority Queue)",
-          "Treap"
-        ]
-      },
-      {
-        "id": 10,
         "title": "Find Median from Data Stream",
         "difficulty": "Hard",
-        "frequency": 69,
+        "frequency": 71,
         "url": "https://leetcode.com/problems/find-median-from-data-stream",
         "topics": [
           "Two Pointers",
@@ -368,22 +293,47 @@
         ]
       },
       {
-        "id": 11,
-        "title": "Ransom Note",
-        "difficulty": "Easy",
-        "frequency": 65,
-        "url": "https://leetcode.com/problems/ransom-note",
+        "id": 8,
+        "title": "Sliding Window Median",
+        "difficulty": "Hard",
+        "frequency": 68,
+        "url": "https://leetcode.com/problems/sliding-window-median",
         "topics": [
+          "Array",
           "Hash Table",
-          "String",
-          "Counting"
+          "Sliding Window",
+          "Heap (Priority Queue)",
+          "Treap"
         ]
       },
       {
-        "id": 12,
+        "id": 9,
+        "title": "Valid Parentheses",
+        "difficulty": "Easy",
+        "frequency": 66,
+        "url": "https://leetcode.com/problems/valid-parentheses",
+        "topics": [
+          "String",
+          "Stack",
+          "Bracket Sequences"
+        ]
+      },
+      {
+        "id": 10,
+        "title": "Two Sum",
+        "difficulty": "Easy",
+        "frequency": 62,
+        "url": "https://leetcode.com/problems/two-sum",
+        "topics": [
+          "Array",
+          "Hash Table"
+        ]
+      },
+      {
+        "id": 11,
         "title": "Fibonacci Number",
         "difficulty": "Easy",
-        "frequency": 59,
+        "frequency": 56,
         "url": "https://leetcode.com/problems/fibonacci-number",
         "topics": [
           "Math",
@@ -393,10 +343,33 @@
         ]
       },
       {
+        "id": 12,
+        "title": "Valid Anagram",
+        "difficulty": "Easy",
+        "frequency": 54,
+        "url": "https://leetcode.com/problems/valid-anagram",
+        "topics": [
+          "Hash Table",
+          "String",
+          "Sorting"
+        ]
+      },
+      {
         "id": 13,
+        "title": "Valid Palindrome",
+        "difficulty": "Easy",
+        "frequency": 49,
+        "url": "https://leetcode.com/problems/valid-palindrome",
+        "topics": [
+          "Two Pointers",
+          "String"
+        ]
+      },
+      {
+        "id": 14,
         "title": "Maximum Depth of Binary Tree",
         "difficulty": "Easy",
-        "frequency": 51,
+        "frequency": 47,
         "url": "https://leetcode.com/problems/maximum-depth-of-binary-tree",
         "topics": [
           "Tree",
@@ -406,26 +379,15 @@
         ]
       },
       {
-        "id": 14,
-        "title": "Valid Palindrome",
-        "difficulty": "Easy",
-        "frequency": 51,
-        "url": "https://leetcode.com/problems/valid-palindrome",
-        "topics": [
-          "Two Pointers",
-          "String"
-        ]
-      },
-      {
         "id": 15,
-        "title": "Valid Anagram",
+        "title": "Ransom Note",
         "difficulty": "Easy",
-        "frequency": 51,
-        "url": "https://leetcode.com/problems/valid-anagram",
+        "frequency": 45,
+        "url": "https://leetcode.com/problems/ransom-note",
         "topics": [
           "Hash Table",
           "String",
-          "Sorting"
+          "Counting"
         ]
       }
     ]

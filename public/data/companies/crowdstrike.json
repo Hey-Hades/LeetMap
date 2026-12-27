@@ -2,7 +2,7 @@
   "name": "CrowdStrike",
   "slug": "CrowdStrike",
   "dataKey": "crowdstrike",
-  "updatedAt": "2026-12-20T02:54:41.583Z",
+  "updatedAt": "2026-12-27T03:32:34.877Z",
   "problems": {
     "1. Thirty Days.csv": [],
     "2. Three Months.csv": [],
@@ -24,20 +24,9 @@
     "4. More Than Six Months.csv": [
       {
         "id": 1,
-        "title": "String Compression",
-        "difficulty": "Medium",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/string-compression",
-        "topics": [
-          "Two Pointers",
-          "String"
-        ]
-      },
-      {
-        "id": 2,
         "title": "Number of Islands",
         "difficulty": "Medium",
-        "frequency": 97,
+        "frequency": 100,
         "url": "https://leetcode.com/problems/number-of-islands",
         "topics": [
           "Array",
@@ -48,10 +37,10 @@
         ]
       },
       {
-        "id": 3,
+        "id": 2,
         "title": "Encode and Decode Strings",
         "difficulty": "Medium",
-        "frequency": 89,
+        "frequency": 86,
         "url": "https://leetcode.com/problems/encode-and-decode-strings",
         "topics": [
           "Array",
@@ -60,22 +49,34 @@
         ]
       },
       {
-        "id": 4,
-        "title": "Merge Intervals",
+        "id": 3,
+        "title": "String Compression",
         "difficulty": "Medium",
-        "frequency": 77,
-        "url": "https://leetcode.com/problems/merge-intervals",
+        "frequency": 78,
+        "url": "https://leetcode.com/problems/string-compression",
         "topics": [
-          "Array",
-          "Sorting",
-          "Quicksort"
+          "Two Pointers",
+          "String"
+        ]
+      },
+      {
+        "id": 4,
+        "title": "Clone Graph",
+        "difficulty": "Medium",
+        "frequency": 72,
+        "url": "https://leetcode.com/problems/clone-graph",
+        "topics": [
+          "Hash Table",
+          "Depth-First Search",
+          "Breadth-First Search",
+          "Graph Theory"
         ]
       },
       {
         "id": 5,
         "title": "Time Based Key-Value Store",
         "difficulty": "Medium",
-        "frequency": 67,
+        "frequency": 60,
         "url": "https://leetcode.com/problems/time-based-key-value-store",
         "topics": [
           "Hash Table",
@@ -88,7 +89,7 @@
         "id": 6,
         "title": "Squares of a Sorted Array",
         "difficulty": "Easy",
-        "frequency": 67,
+        "frequency": 53,
         "url": "https://leetcode.com/problems/squares-of-a-sorted-array",
         "topics": [
           "Array",
@@ -98,23 +99,9 @@
       },
       {
         "id": 7,
-        "title": "Trapping Rain Water",
-        "difficulty": "Hard",
-        "frequency": 67,
-        "url": "https://leetcode.com/problems/trapping-rain-water",
-        "topics": [
-          "Array",
-          "Two Pointers",
-          "Dynamic Programming",
-          "Stack",
-          "Monotonic Stack"
-        ]
-      },
-      {
-        "id": 8,
         "title": "Course Schedule",
         "difficulty": "Medium",
-        "frequency": 67,
+        "frequency": 43,
         "url": "https://leetcode.com/problems/course-schedule",
         "topics": [
           "Depth-First Search",
@@ -125,48 +112,26 @@
         ]
       },
       {
-        "id": 9,
-        "title": "Valid Parentheses",
-        "difficulty": "Easy",
-        "frequency": 67,
-        "url": "https://leetcode.com/problems/valid-parentheses",
+        "id": 8,
+        "title": "Trapping Rain Water",
+        "difficulty": "Hard",
+        "frequency": 33,
+        "url": "https://leetcode.com/problems/trapping-rain-water",
         "topics": [
-          "String",
+          "Array",
+          "Two Pointers",
+          "Dynamic Programming",
           "Stack",
-          "Bracket Sequences"
-        ]
-      },
-      {
-        "id": 10,
-        "title": "Clone Graph",
-        "difficulty": "Medium",
-        "frequency": 67,
-        "url": "https://leetcode.com/problems/clone-graph",
-        "topics": [
-          "Hash Table",
-          "Depth-First Search",
-          "Breadth-First Search",
-          "Graph Theory"
+          "Monotonic Stack"
         ]
       }
     ],
     "5. All.csv": [
       {
         "id": 1,
-        "title": "String Compression",
-        "difficulty": "Medium",
-        "frequency": 100,
-        "url": "https://leetcode.com/problems/string-compression",
-        "topics": [
-          "Two Pointers",
-          "String"
-        ]
-      },
-      {
-        "id": 2,
         "title": "Number of Islands",
         "difficulty": "Medium",
-        "frequency": 97,
+        "frequency": 100,
         "url": "https://leetcode.com/problems/number-of-islands",
         "topics": [
           "Array",
@@ -177,10 +142,10 @@
         ]
       },
       {
-        "id": 3,
+        "id": 2,
         "title": "Encode and Decode Strings",
         "difficulty": "Medium",
-        "frequency": 91,
+        "frequency": 90,
         "url": "https://leetcode.com/problems/encode-and-decode-strings",
         "topics": [
           "Array",
@@ -189,22 +154,21 @@
         ]
       },
       {
-        "id": 4,
-        "title": "Merge Intervals",
+        "id": 3,
+        "title": "String Compression",
         "difficulty": "Medium",
-        "frequency": 74,
-        "url": "https://leetcode.com/problems/merge-intervals",
+        "frequency": 85,
+        "url": "https://leetcode.com/problems/string-compression",
         "topics": [
-          "Array",
-          "Sorting",
-          "Quicksort"
+          "Two Pointers",
+          "String"
         ]
       },
       {
-        "id": 5,
+        "id": 4,
         "title": "Time Based Key-Value Store",
         "difficulty": "Medium",
-        "frequency": 65,
+        "frequency": 78,
         "url": "https://leetcode.com/problems/time-based-key-value-store",
         "topics": [
           "Hash Table",
@@ -214,75 +178,10 @@
         ]
       },
       {
-        "id": 6,
-        "title": "Trapping Rain Water",
-        "difficulty": "Hard",
-        "frequency": 65,
-        "url": "https://leetcode.com/problems/trapping-rain-water",
-        "topics": [
-          "Array",
-          "Two Pointers",
-          "Dynamic Programming",
-          "Stack",
-          "Monotonic Stack"
-        ]
-      },
-      {
-        "id": 7,
-        "title": "Squares of a Sorted Array",
-        "difficulty": "Easy",
-        "frequency": 65,
-        "url": "https://leetcode.com/problems/squares-of-a-sorted-array",
-        "topics": [
-          "Array",
-          "Two Pointers",
-          "Sorting"
-        ]
-      },
-      {
-        "id": 8,
-        "title": "Course Schedule",
-        "difficulty": "Medium",
-        "frequency": 65,
-        "url": "https://leetcode.com/problems/course-schedule",
-        "topics": [
-          "Depth-First Search",
-          "Breadth-First Search",
-          "Graph Theory",
-          "Topological Sort",
-          "Directed Acyclic Graph"
-        ]
-      },
-      {
-        "id": 9,
-        "title": "Valid Parentheses",
-        "difficulty": "Easy",
-        "frequency": 65,
-        "url": "https://leetcode.com/problems/valid-parentheses",
-        "topics": [
-          "String",
-          "Stack",
-          "Bracket Sequences"
-        ]
-      },
-      {
-        "id": 10,
-        "title": "Clone Graph",
-        "difficulty": "Medium",
-        "frequency": 65,
-        "url": "https://leetcode.com/problems/clone-graph",
-        "topics": [
-          "Hash Table",
-          "Depth-First Search",
-          "Breadth-First Search",
-          "Graph Theory"
-        ]
-      },
-      {
-        "id": 11,
+        "id": 5,
         "title": "Group Anagrams",
         "difficulty": "Medium",
-        "frequency": 65,
+        "frequency": 77,
         "url": "https://leetcode.com/problems/group-anagrams",
         "topics": [
           "Array",
@@ -292,16 +191,69 @@
         ]
       },
       {
-        "id": 12,
+        "id": 6,
+        "title": "Clone Graph",
+        "difficulty": "Medium",
+        "frequency": 66,
+        "url": "https://leetcode.com/problems/clone-graph",
+        "topics": [
+          "Hash Table",
+          "Depth-First Search",
+          "Breadth-First Search",
+          "Graph Theory"
+        ]
+      },
+      {
+        "id": 7,
         "title": "Design Auction System",
         "difficulty": "Medium",
-        "frequency": 65,
+        "frequency": 61,
         "url": "https://leetcode.com/problems/design-auction-system",
         "topics": [
           "Hash Table",
           "Design",
           "Heap (Priority Queue)",
           "Ordered Set"
+        ]
+      },
+      {
+        "id": 8,
+        "title": "Squares of a Sorted Array",
+        "difficulty": "Easy",
+        "frequency": 48,
+        "url": "https://leetcode.com/problems/squares-of-a-sorted-array",
+        "topics": [
+          "Array",
+          "Two Pointers",
+          "Sorting"
+        ]
+      },
+      {
+        "id": 9,
+        "title": "Course Schedule",
+        "difficulty": "Medium",
+        "frequency": 38,
+        "url": "https://leetcode.com/problems/course-schedule",
+        "topics": [
+          "Depth-First Search",
+          "Breadth-First Search",
+          "Graph Theory",
+          "Topological Sort",
+          "Directed Acyclic Graph"
+        ]
+      },
+      {
+        "id": 10,
+        "title": "Trapping Rain Water",
+        "difficulty": "Hard",
+        "frequency": 28,
+        "url": "https://leetcode.com/problems/trapping-rain-water",
+        "topics": [
+          "Array",
+          "Two Pointers",
+          "Dynamic Programming",
+          "Stack",
+          "Monotonic Stack"
         ]
       }
     ]

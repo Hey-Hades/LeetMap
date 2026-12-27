@@ -2,7 +2,7 @@
   "name": "Booking.com",
   "slug": "Booking.com",
   "dataKey": "booking_com",
-  "updatedAt": "2026-12-20T02:54:41.570Z",
+  "updatedAt": "2026-12-27T03:32:34.851Z",
   "problems": {
     "1. Thirty Days.csv": [],
     "2. Three Months.csv": [
@@ -53,7 +53,7 @@
         "id": 2,
         "title": "Group Anagrams",
         "difficulty": "Medium",
-        "frequency": 73,
+        "frequency": 56,
         "url": "https://leetcode.com/problems/group-anagrams",
         "topics": [
           "Array",
@@ -80,9 +80,20 @@
       },
       {
         "id": 2,
+        "title": "Permutations",
+        "difficulty": "Medium",
+        "frequency": 86,
+        "url": "https://leetcode.com/problems/permutations",
+        "topics": [
+          "Array",
+          "Backtracking"
+        ]
+      },
+      {
+        "id": 3,
         "title": "Sliding Window Maximum",
         "difficulty": "Hard",
-        "frequency": 86,
+        "frequency": 78,
         "url": "https://leetcode.com/problems/sliding-window-maximum",
         "topics": [
           "Array",
@@ -94,10 +105,83 @@
         ]
       },
       {
-        "id": 3,
+        "id": 4,
+        "title": "Reverse Linked List II",
+        "difficulty": "Medium",
+        "frequency": 77,
+        "url": "https://leetcode.com/problems/reverse-linked-list-ii",
+        "topics": [
+          "Linked List"
+        ]
+      },
+      {
+        "id": 5,
+        "title": "LRU Cache",
+        "difficulty": "Medium",
+        "frequency": 76,
+        "url": "https://leetcode.com/problems/lru-cache",
+        "topics": [
+          "Hash Table",
+          "Linked List",
+          "Design",
+          "Doubly-Linked List"
+        ]
+      },
+      {
+        "id": 6,
+        "title": "Maximal Square",
+        "difficulty": "Medium",
+        "frequency": 71,
+        "url": "https://leetcode.com/problems/maximal-square",
+        "topics": [
+          "Array",
+          "Dynamic Programming",
+          "Matrix"
+        ]
+      },
+      {
+        "id": 7,
+        "title": "Course Schedule",
+        "difficulty": "Medium",
+        "frequency": 64,
+        "url": "https://leetcode.com/problems/course-schedule",
+        "topics": [
+          "Depth-First Search",
+          "Breadth-First Search",
+          "Graph Theory",
+          "Topological Sort",
+          "Directed Acyclic Graph"
+        ]
+      },
+      {
+        "id": 8,
+        "title": "Roman to Integer",
+        "difficulty": "Easy",
+        "frequency": 45,
+        "url": "https://leetcode.com/problems/roman-to-integer",
+        "topics": [
+          "Hash Table",
+          "Math",
+          "String"
+        ]
+      },
+      {
+        "id": 9,
+        "title": "Integer to Roman",
+        "difficulty": "Medium",
+        "frequency": 44,
+        "url": "https://leetcode.com/problems/integer-to-roman",
+        "topics": [
+          "Hash Table",
+          "Math",
+          "String"
+        ]
+      },
+      {
+        "id": 10,
         "title": "Reconstruct Itinerary",
         "difficulty": "Hard",
-        "frequency": 86,
+        "frequency": 39,
         "url": "https://leetcode.com/problems/reconstruct-itinerary",
         "topics": [
           "Array",
@@ -109,93 +193,6 @@
           "Eulerian Circuit",
           "Eulerian Path",
           "Semi-Eulerian Graph"
-        ]
-      },
-      {
-        "id": 4,
-        "title": "Integer to Roman",
-        "difficulty": "Medium",
-        "frequency": 86,
-        "url": "https://leetcode.com/problems/integer-to-roman",
-        "topics": [
-          "Hash Table",
-          "Math",
-          "String"
-        ]
-      },
-      {
-        "id": 5,
-        "title": "Permutations",
-        "difficulty": "Medium",
-        "frequency": 86,
-        "url": "https://leetcode.com/problems/permutations",
-        "topics": [
-          "Array",
-          "Backtracking"
-        ]
-      },
-      {
-        "id": 6,
-        "title": "Roman to Integer",
-        "difficulty": "Easy",
-        "frequency": 79,
-        "url": "https://leetcode.com/problems/roman-to-integer",
-        "topics": [
-          "Hash Table",
-          "Math",
-          "String"
-        ]
-      },
-      {
-        "id": 7,
-        "title": "LRU Cache",
-        "difficulty": "Medium",
-        "frequency": 79,
-        "url": "https://leetcode.com/problems/lru-cache",
-        "topics": [
-          "Hash Table",
-          "Linked List",
-          "Design",
-          "Doubly-Linked List"
-        ]
-      },
-      {
-        "id": 8,
-        "title": "Maximal Square",
-        "difficulty": "Medium",
-        "frequency": 69,
-        "url": "https://leetcode.com/problems/maximal-square",
-        "topics": [
-          "Array",
-          "Dynamic Programming",
-          "Matrix"
-        ]
-      },
-      {
-        "id": 9,
-        "title": "Longest Valid Parentheses",
-        "difficulty": "Hard",
-        "frequency": 69,
-        "url": "https://leetcode.com/problems/longest-valid-parentheses",
-        "topics": [
-          "String",
-          "Dynamic Programming",
-          "Stack",
-          "Bracket Sequences"
-        ]
-      },
-      {
-        "id": 10,
-        "title": "Course Schedule",
-        "difficulty": "Medium",
-        "frequency": 69,
-        "url": "https://leetcode.com/problems/course-schedule",
-        "topics": [
-          "Depth-First Search",
-          "Breadth-First Search",
-          "Graph Theory",
-          "Topological Sort",
-          "Directed Acyclic Graph"
         ]
       }
     ],
@@ -218,7 +215,7 @@
         "id": 2,
         "title": "Two Out of Three",
         "difficulty": "Easy",
-        "frequency": 82,
+        "frequency": 88,
         "url": "https://leetcode.com/problems/two-out-of-three",
         "topics": [
           "Array",
@@ -230,7 +227,7 @@
         "id": 3,
         "title": "Delete Duplicate Folders in System",
         "difficulty": "Hard",
-        "frequency": 80,
+        "frequency": 86,
         "url": "https://leetcode.com/problems/delete-duplicate-folders-in-system",
         "topics": [
           "Array",
@@ -246,7 +243,7 @@
         "id": 4,
         "title": "Coloring A Border",
         "difficulty": "Medium",
-        "frequency": 80,
+        "frequency": 86,
         "url": "https://leetcode.com/problems/coloring-a-border",
         "topics": [
           "Array",
@@ -259,7 +256,7 @@
         "id": 5,
         "title": "K Highest Ranked Items Within a Price Range",
         "difficulty": "Medium",
-        "frequency": 80,
+        "frequency": 86,
         "url": "https://leetcode.com/problems/k-highest-ranked-items-within-a-price-range",
         "topics": [
           "Array",
@@ -273,7 +270,7 @@
         "id": 6,
         "title": "Order Two Columns Independently",
         "difficulty": "Medium",
-        "frequency": 80,
+        "frequency": 86,
         "url": "https://leetcode.com/problems/order-two-columns-independently",
         "topics": [
           "Database"
@@ -283,7 +280,7 @@
         "id": 7,
         "title": "Sliding Window Maximum",
         "difficulty": "Hard",
-        "frequency": 70,
+        "frequency": 57,
         "url": "https://leetcode.com/problems/sliding-window-maximum",
         "topics": [
           "Array",
@@ -296,9 +293,21 @@
       },
       {
         "id": 8,
+        "title": "Maximal Square",
+        "difficulty": "Medium",
+        "frequency": 56,
+        "url": "https://leetcode.com/problems/maximal-square",
+        "topics": [
+          "Array",
+          "Dynamic Programming",
+          "Matrix"
+        ]
+      },
+      {
+        "id": 9,
         "title": "Permutations",
         "difficulty": "Medium",
-        "frequency": 70,
+        "frequency": 54,
         "url": "https://leetcode.com/problems/permutations",
         "topics": [
           "Array",
@@ -306,10 +315,148 @@
         ]
       },
       {
-        "id": 9,
+        "id": 10,
+        "title": "Word Break",
+        "difficulty": "Medium",
+        "frequency": 50,
+        "url": "https://leetcode.com/problems/word-break",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "String",
+          "Dynamic Programming",
+          "Trie",
+          "Memoization",
+          "Brute-Force Search"
+        ]
+      },
+      {
+        "id": 11,
+        "title": "Coin Change",
+        "difficulty": "Medium",
+        "frequency": 48,
+        "url": "https://leetcode.com/problems/coin-change",
+        "topics": [
+          "Array",
+          "Dynamic Programming",
+          "Breadth-First Search",
+          "Knapsack Problem",
+          "Complete Knapsack"
+        ]
+      },
+      {
+        "id": 12,
+        "title": "Reverse Linked List II",
+        "difficulty": "Medium",
+        "frequency": 47,
+        "url": "https://leetcode.com/problems/reverse-linked-list-ii",
+        "topics": [
+          "Linked List"
+        ]
+      },
+      {
+        "id": 13,
+        "title": "Move Zeroes",
+        "difficulty": "Easy",
+        "frequency": 46,
+        "url": "https://leetcode.com/problems/move-zeroes",
+        "topics": [
+          "Array",
+          "Two Pointers"
+        ]
+      },
+      {
+        "id": 14,
+        "title": "LRU Cache",
+        "difficulty": "Medium",
+        "frequency": 46,
+        "url": "https://leetcode.com/problems/lru-cache",
+        "topics": [
+          "Hash Table",
+          "Linked List",
+          "Design",
+          "Doubly-Linked List"
+        ]
+      },
+      {
+        "id": 15,
+        "title": "Longest Substring Without Repeating Characters",
+        "difficulty": "Medium",
+        "frequency": 46,
+        "url": "https://leetcode.com/problems/longest-substring-without-repeating-characters",
+        "topics": [
+          "Hash Table",
+          "String",
+          "Sliding Window"
+        ]
+      },
+      {
+        "id": 16,
+        "title": "Course Schedule",
+        "difficulty": "Medium",
+        "frequency": 36,
+        "url": "https://leetcode.com/problems/course-schedule",
+        "topics": [
+          "Depth-First Search",
+          "Breadth-First Search",
+          "Graph Theory",
+          "Topological Sort",
+          "Directed Acyclic Graph"
+        ]
+      },
+      {
+        "id": 17,
+        "title": "Group Anagrams",
+        "difficulty": "Medium",
+        "frequency": 35,
+        "url": "https://leetcode.com/problems/group-anagrams",
+        "topics": [
+          "Array",
+          "Hash Table",
+          "String",
+          "Sorting"
+        ]
+      },
+      {
+        "id": 18,
+        "title": "Two Sum",
+        "difficulty": "Easy",
+        "frequency": 33,
+        "url": "https://leetcode.com/problems/two-sum",
+        "topics": [
+          "Array",
+          "Hash Table"
+        ]
+      },
+      {
+        "id": 19,
+        "title": "Roman to Integer",
+        "difficulty": "Easy",
+        "frequency": 22,
+        "url": "https://leetcode.com/problems/roman-to-integer",
+        "topics": [
+          "Hash Table",
+          "Math",
+          "String"
+        ]
+      },
+      {
+        "id": 20,
+        "title": "Integer to Roman",
+        "difficulty": "Medium",
+        "frequency": 21,
+        "url": "https://leetcode.com/problems/integer-to-roman",
+        "topics": [
+          "Hash Table",
+          "Math",
+          "String"
+        ]
+      },
+      {
+        "id": 21,
         "title": "Reconstruct Itinerary",
         "difficulty": "Hard",
-        "frequency": 65,
+        "frequency": 18,
         "url": "https://leetcode.com/problems/reconstruct-itinerary",
         "topics": [
           "Array",
@@ -321,107 +468,6 @@
           "Eulerian Circuit",
           "Eulerian Path",
           "Semi-Eulerian Graph"
-        ]
-      },
-      {
-        "id": 10,
-        "title": "Integer to Roman",
-        "difficulty": "Medium",
-        "frequency": 65,
-        "url": "https://leetcode.com/problems/integer-to-roman",
-        "topics": [
-          "Hash Table",
-          "Math",
-          "String"
-        ]
-      },
-      {
-        "id": 11,
-        "title": "LRU Cache",
-        "difficulty": "Medium",
-        "frequency": 59,
-        "url": "https://leetcode.com/problems/lru-cache",
-        "topics": [
-          "Hash Table",
-          "Linked List",
-          "Design",
-          "Doubly-Linked List"
-        ]
-      },
-      {
-        "id": 12,
-        "title": "Roman to Integer",
-        "difficulty": "Easy",
-        "frequency": 59,
-        "url": "https://leetcode.com/problems/roman-to-integer",
-        "topics": [
-          "Hash Table",
-          "Math",
-          "String"
-        ]
-      },
-      {
-        "id": 13,
-        "title": "Maximal Square",
-        "difficulty": "Medium",
-        "frequency": 50,
-        "url": "https://leetcode.com/problems/maximal-square",
-        "topics": [
-          "Array",
-          "Dynamic Programming",
-          "Matrix"
-        ]
-      },
-      {
-        "id": 14,
-        "title": "Longest Valid Parentheses",
-        "difficulty": "Hard",
-        "frequency": 50,
-        "url": "https://leetcode.com/problems/longest-valid-parentheses",
-        "topics": [
-          "String",
-          "Dynamic Programming",
-          "Stack",
-          "Bracket Sequences"
-        ]
-      },
-      {
-        "id": 15,
-        "title": "Course Schedule",
-        "difficulty": "Medium",
-        "frequency": 50,
-        "url": "https://leetcode.com/problems/course-schedule",
-        "topics": [
-          "Depth-First Search",
-          "Breadth-First Search",
-          "Graph Theory",
-          "Topological Sort",
-          "Directed Acyclic Graph"
-        ]
-      },
-      {
-        "id": 16,
-        "title": "Valid Parentheses",
-        "difficulty": "Easy",
-        "frequency": 50,
-        "url": "https://leetcode.com/problems/valid-parentheses",
-        "topics": [
-          "String",
-          "Stack",
-          "Bracket Sequences"
-        ]
-      },
-      {
-        "id": 17,
-        "title": "Group Anagrams",
-        "difficulty": "Medium",
-        "frequency": 50,
-        "url": "https://leetcode.com/problems/group-anagrams",
-        "topics": [
-          "Array",
-          "Hash Table",
-          "String",
-          "Sorting"
         ]
       }
     ]
